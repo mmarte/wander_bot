@@ -1,60 +1,5 @@
 [
   {
-    "title": "Sunrise Over Fairy Chimneys: Cappadocia Balloon Voyage",
-    "caption": "Float above ancient stone giants as the sun paints Göreme gold. ✨🌅 #MindfulTravel\n\n#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderWithZen #Turkey",
-    "hashtags": "#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderWithZen #Turkey",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over the valley at first light, revealing mist‑kissed fairy chimneys.",
-        "2️⃣ Close‑up of the balloon’s burner igniting, basket lifting gently.",
-        "3️⃣ POV from the basket: panoramic view of Göreme’s cave villages waking up.",
-        "4️⃣ Slow‑motion capture of the sunrise spilling gold over the stone formations.",
-        "5️⃣ Traveler in the basket taking a mindful breath, eyes closed, a soft smile."
-      ],
-      "mood": "Serene, awe‑inspiring, and quietly adventurous – a meditative escape that feels like a dream."
-    },
-    "cta": "Ready to rise? Book your sunrise balloon and share your zen moment with #WanderWithZen!",
-    "place": "Cappadocia",
-    "image_url": "https://images.pexels.com/photos/8321259/pexels-photo-8321259.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261116224720344977",
-    "status": "published",
-    "created_at": "2026-11-16T22:47:20.345011+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-16T22:47:24.906873+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131481715311662",
-          "post_id": "1135032983019547_122131481739311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aie0Ic-iiGDz-Vjpi1fl9k2\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Hallstatt Horizons: Walk the Whispering Shore",
     "caption": "From ferry to footpath, let the lake’s mirror and Dachstein’s peaks guide your mindful steps. 🌊⛰️\n\n#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #Dachstein #TravelInspiration",
     "hashtags": "#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #Dachstein #TravelInspiration",
@@ -2743,6 +2688,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmK5SD9iTkrYssAhxLqiUbD\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Trails: Discover Semuc Champey",
+    "caption": "From jungle footfall to crystal‑blue cascades – follow our 5‑minute trek to Guatemala’s hidden oasis. 🌿💧 #WanderWithZen\n\n#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
+    "hashtags": "#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Opening aerial drone sweep over the limestone bridge at sunrise.",
+        "2️⃣ Close‑up of feet crunching on the mossy trail, hand‑held POV.",
+        "3️⃣ Slow‑motion splash as a traveler dives into a turquoise pool.",
+        "4️⃣ Underwater glide revealing the river’s emerald floor.",
+        "5️⃣ Wide shot of the cascading waterfalls framing the pools.",
+        "6️⃣ Sunset timelapse over the bridge, silhouettes of hikers.",
+        "7️⃣ Final frame: a peaceful breath‑in, breath‑out moment on a rock edge."
+      ],
+      "mood": "Serene yet adventurous – a blend of awe‑inspiring wonder and mindful presence, with gentle ambient forest sounds and a subtle uplifting acoustic track."
+    },
+    "cta": "Tap ‘Learn More’ to download our free 3‑day eco‑itinerary for Semuc Champey and start planning your mindful escape today!",
+    "place": "Semuc Champey",
+    "image_url": "https://images.pexels.com/photos/23657775/pexels-photo-23657775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261129014537621224",
+    "status": "published",
+    "created_at": "2026-11-29T01:45:37.621261+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-11-29T01:45:49.832270+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133319263311662",
+          "post_id": "1135032983019547_122133319293311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxyKhJJtccv-6kPKDHJW9Po\"}}"
       },
       "x": {
         "status": "skipped",
