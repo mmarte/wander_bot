@@ -1,61 +1,5 @@
 [
   {
-    "title": "Hallstatt: Whispering Waters & Alpine Echoes",
-    "caption": "Stroll the shore, breathe in mountain air, and let the lake’s reflections guide your next mindful adventure. 🌊🏔️\n\n#Hallstatt #Austria #LakeLife #Dachstein #MindfulTravel #WanderWithZen #TravelInspo",
-    "hashtags": "#Hallstatt #Austria #LakeLife #Dachstein #MindfulTravel #WanderWithZen #TravelInspo",
-    "video_idea": {
-      "shot_list": [
-        "0-3s: Drone sweep over Hallstatt’s pastel rooftops hugging the lake at sunrise.",
-        "4-6s: Close‑up of ferry wheels gently rippling the water as it pulls into the pier.",
-        "7-10s: Slow‑motion footstep tracking along the shore, sand glistening with dew.",
-        "11-13s: Hand‑held pan up to the towering Dachstein peaks, clouds drifting past.",
-        "14-16s: POV of a wooden bench by the water, a journal open with a pen hovering.",
-        "17-20s: Sunset timelapse – sky shifting from gold to lavender, lights flickering in the village."
-      ],
-      "mood": "Calm yet awe‑inspiring; a meditative blend of gentle motion and grand alpine grandeur."
-    },
-    "cta": "Ready to feel the lake’s serenity? Click to explore mindful journeys to Hallstatt today!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/36183115/pexels-photo-36183115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261117031738852120",
-    "status": "published",
-    "created_at": "2026-11-17T03:17:38.852165+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-17T03:17:43.336246+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131503345311662",
-          "post_id": "1135032983019547_122131503375311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUDjNdRet4e9L2oKgJF7Pjq\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Hallstatt Serenity: A Lakeside Walk",
     "caption": "From sunrise ferry to mountain whispers—discover Hallstatt’s tranquil trail.\n\n#Hallstatt #Austria #LakeLife #MindfulTravel #WanderWithZen",
     "hashtags": "#Hallstatt #Austria #LakeLife #MindfulTravel #WanderWithZen",
@@ -2745,6 +2689,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Anx20uQuJ0I_lx45gH2HUvc\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Trails: The Magic of Semuc Champey",
+    "caption": "Step off the jungle path into a hidden paradise where limestone bridges cradle crystal‑blue pools over the roaring Cahabón. 🌿💙 Feel the rush, breathe the mist, and let nature’s wonder reset your soul.\n\n#SemucChampey #Guatemala #NatureEscape #MindfulTravel #JungleAdventure #TurquoiseWaters",
+    "hashtags": "#SemucChampey #Guatemala #NatureEscape #MindfulTravel #JungleAdventure #TurquoiseWaters",
+    "video_idea": {
+      "mood": "Enchanting & Refreshing – a blend of awe‑inspiring wonder and tranquil mindfulness.",
+      "shot_list": [
+        "1. Drone fly‑over: sweeping reveal of the turquoise pools framed by limestone arches.",
+        "2. Close‑up: water ripples catching sunlight, with a hand dipping in.",
+        "3. POV trek: boots crunching on the jungle trail, vines swaying overhead.",
+        "4. Slow‑motion splash: a traveler jumps into a pool, droplets suspended.",
+        "5. Riverside perspective: the Cahabón River’s white‑water rush beneath the bridge.",
+        "6. Sunset timelapse: pools glowing gold as the sky shifts.",
+        "7. Final frame: a peaceful seated pose on a rock, eyes closed, breathing deeply."
+      ]
+    },
+    "cta": "Ready to chase the turquoise? 🌊 Pack your shoes, tag a fellow explorer, and share your own Semuc Champey moments with #WanderwithZen!",
+    "place": "Semuc Champey",
+    "image_url": "https://images.pexels.com/photos/31811966/pexels-photo-31811966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261129211139402654",
+    "status": "published",
+    "created_at": "2026-11-29T21:11:39.402692+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-11-29T21:11:46.680171+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133427695311662",
+          "post_id": "1135032983019547_122133427719311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfUg1IZdfM06pzl1QQ5WJI4\"}}"
       },
       "x": {
         "status": "skipped",
