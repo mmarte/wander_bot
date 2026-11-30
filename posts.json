@@ -1,51 +1,5 @@
 [
   {
-    "title": "Hallstatt: Lakeside Serenity Under Dachstein",
-    "caption": "From the ferry pier to the whispering shoreline, watch Hallstatt awaken. 🌊🏔️ #MindfulTravel\n\n#Hallstatt #Austria #LakeHallstatt #Dachstein #TravelMindfully #NatureLovers #WanderWithZen",
-    "hashtags": "#Hallstatt #Austria #LakeHallstatt #Dachstein #TravelMindfully #NatureLovers #WanderWithZen",
-    "video_idea": "1️⃣ Drone sweep over the towering Dachstein peaks.\n2️⃣ Ferry glides in, feet step onto the wooden pier.\n3️⃣ Slow‑motion walk along the crystal‑clear lake edge, hand grazing the water.\n4️⃣ Close‑up of pastel houses mirrored in the lake.\n5️⃣ Sunset golden‑hour glow, silhouette of a traveler meditating on a rock.\n6️⃣ Quick map‑pin flash: “Your next mindful escape”.\nMood: calm, awe‑inspiring, meditative with soft ambient piano.",
-    "cta": "Tap “Learn More” to start planning your Hallstatt adventure today!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/36183115/pexels-photo-36183115.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261117213315340167",
-    "status": "published",
-    "created_at": "2026-11-17T21:33:15.340202+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-17T21:33:20.024608+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131595973311662",
-          "post_id": "1135032983019547_122131595997311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"An9nLi05Yxmxw7vzfSMybqH\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Hallstatt: Lakeside Serenity in 30 Seconds",
     "caption": "From the gentle ripple of the ferry pier to the towering Dachstein peaks—walk with us along Hallstatt’s crystal‑clear shore and feel the calm of alpine wonder. 🌊🏔️ #MindfulTravel\n\n#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #TravelInspo #NatureLovers",
     "hashtags": "#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #TravelInspo #NatureLovers",
@@ -2734,6 +2688,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxbH6ofRJlPrGBcVjZgREx-\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cobbled Charms Under Agua's Gaze",
+    "caption": "Stroll Antigua’s pastel streets, breathe the volcano’s calm, and let every step whisper history. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "video_idea": {
+      "mood": "tranquil yet awe‑inspiring, inviting viewers to pause and feel the pulse of the city",
+      "shot_list": [
+        "1️⃣ Drone sweep over Agua volcano at sunrise, golden light spilling over rooftops",
+        "2️⃣ Close‑up of weathered cobblestones as feet (barefoot or simple sandals) gently step forward",
+        "3️⃣ Slow pan across colorful colonial facades, balconies blooming with bougainvillea",
+        "4️⃣ Quick cut to a local market stall – fresh fruit, fragrant coffee beans, smiling vendor",
+        "5️⃣ Time‑lapse of a street lantern flickering as dusk settles, candles lighting a quiet courtyard",
+        "6️⃣ Final wide shot: the city nestled in the volcano’s shadow, caption overlay: “Find your mindful adventure.”"
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to start planning your mindful escape to Antigua today!",
+    "place": "Antigua Guatemala",
+    "image_url": "https://images.pexels.com/photos/36041796/pexels-photo-36041796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261130021932804823",
+    "status": "published",
+    "created_at": "2026-11-30T02:19:32.804882+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-11-30T02:19:39.525837+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133450015311662",
+          "post_id": "1135032983019547_122133450039311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG-rj8gfQTXIKHqZ2acuhOj\"}}"
       },
       "x": {
         "status": "skipped",
