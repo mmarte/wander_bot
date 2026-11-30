@@ -1,64 +1,5 @@
 [
   {
-    "title": "Hallstatt: Lakeside Serenity in 30 Seconds",
-    "caption": "From the gentle ripple of the ferry pier to the towering Dachstein peaks—walk with us along Hallstatt’s crystal‑clear shore and feel the calm of alpine wonder. 🌊🏔️ #MindfulTravel\n\n#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #TravelInspo #NatureLovers",
-    "hashtags": "#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #TravelInspo #NatureLovers",
-    "video_idea": {
-      "mood": "Peaceful yet awe‑inspiring, with soft natural light and a meditative soundtrack of distant water lapping and mountain breezes.",
-      "shot_list": [
-        "0‑2s: Drone rise over Hallstatt, revealing the village hugging the lake.",
-        "2‑5s: Close‑up of ferry dock feet stepping onto the wooden pier.",
-        "5‑9s: Slow‑motion of feet walking along the water’s edge, reflections of mountains shimmering.",
-        "9‑12s: Pan up to the Dachstein peaks, clouds drifting lazily.",
-        "12‑15s: Hand‑held glide past pastel houses, doorways, and blooming balcony flowers.",
-        "15‑18s: Quick cut to a local café table, steaming coffee beside a view of the lake.",
-        "18‑22s: Sunset glow on the water; lens flare accentuates the golden hour.",
-        "22‑27s: Silhouette of a lone wanderer (the viewer) pausing, inhaling, eyes closed.",
-        "27‑30s: Fade to Wanderwithzen logo with overlay text: \"Find your calm in Hallstatt\"."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to discover how to plan your mindful escape to Hallstatt today!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/12114211/pexels-photo-12114211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261117234938468175",
-    "status": "published",
-    "created_at": "2026-11-17T23:49:38.468209+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-17T23:49:42.086280+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131608207311662",
-          "post_id": "1135032983019547_122131608231311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdDTOR_x4jq91BALQKIAqXw\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Fjord & Fjord: Faroe Islands in 60 Seconds",
     "caption": "From wind‑kissed cliffs to cozy grass‑roofed hamlets, discover why the Faroe Islands feel like a hidden breath of the North Atlantic. 🌊🏞️\n\n['#FaroeIslands', '#TravelMindfully', '#SeaCliffs', '#GrassRoofs', '#AdventureAwaits', '#WanderWithZen'] #Denmark",
     "hashtags": "['#FaroeIslands', '#TravelMindfully', '#SeaCliffs', '#GrassRoofs', '#AdventureAwaits', '#WanderWithZen'] #Denmark",
@@ -2744,6 +2685,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG-rj8gfQTXIKHqZ2acuhOj\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cobbled Charms Under the Volcano",
+    "caption": "Step into Antigua’s pastel streets, feel the heartbeat of centuries, and let the volcano’s whisper guide your soul. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "video_idea": {
+      "mood": "Serene yet adventurous – warm golden light, gentle ambient sounds of church bells and distant wind.",
+      "shot_list": [
+        "1️⃣ Opening aerial sweep over Agua Volcano at sunrise, slowly descending to reveal Antigua’s rooftops.",
+        "2️⃣ Close‑up of hands feeling the texture of a cobblestone as a traveler walks slowly.",
+        "3️⃣ Slow‑motion of colorful colonial façades, doors opening to a quiet courtyard with blooming bougainvillea.",
+        "4️⃣ Time‑lapse of a local market stall – fresh fruit, woven bags, friendly smiles.",
+        "5️⃣ Sunset silhouette of the volcano behind the city’s skyline, ending with a lingering view of the candle‑lit street.",
+        "6️⃣ Quick cut to a mindful pause: traveler sitting on a stone step, eyes closed, breathing in the mountain air."
+      ]
+    },
+    "cta": "Tap to explore the full Antigua guide and start your mindful adventure today! 🌍💚",
+    "place": "Antigua Guatemala",
+    "image_url": "https://images.pexels.com/photos/36041796/pexels-photo-36041796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261130094107683439",
+    "status": "published",
+    "created_at": "2026-11-30T09:41:07.683474+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-11-30T09:41:12.040970+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133482079311662",
+          "post_id": "1135032983019547_122133482103311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AljzbDVg4b_mLKJpaIGcG28\"}}"
       },
       "x": {
         "status": "skipped",
