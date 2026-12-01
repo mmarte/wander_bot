@@ -1,61 +1,5 @@
 [
   {
-    "title": "Cliffside Calm: Faroe Islands Journey",
-    "caption": "From mist‑kissed sea cliffs to emerald‑topped villages, glide through tunnels and fjords while the North Atlantic whispers mindfulness. 🌊🏞️\n\n#WanderWithZen #FaroeIslands #SeaCliffs #GrassRoof #MindfulTravel #AtlanticAdventure #Denmark",
-    "hashtags": "#WanderWithZen #FaroeIslands #SeaCliffs #GrassRoof #MindfulTravel #AtlanticAdventure #Denmark",
-    "video_idea": {
-      "mood": "Serene yet adventurous – soft ambient music with natural ocean sounds, warm golden‑hour lighting.",
-      "shot_list": [
-        "1️⃣ Drone sweep over towering sea cliffs at sunrise, clouds rolling below.",
-        "2️⃣ Close‑up of a grass‑roofed cottage with a gentle breeze moving the grass.",
-        "3️⃣ POV drive through a narrow tunnel, lights flickering, emerging into a dramatic fjord.",
-        "4️⃣ Slow‑motion of waves crashing against basalt rocks, seagulls soaring.",
-        "5️⃣ Time‑lapse of sunset over the fjord, colors shifting from gold to deep violet.",
-        "6️⃣ Final frame: a traveler (silhouette) meditating on a cliff edge, breath syncing with the sea."
-      ]
-    },
-    "cta": "Tap to watch the full journey and start planning your own mindful adventure to the Faroe Islands today!",
-    "place": "Faroe Islands",
-    "image_url": "https://images.pexels.com/photos/38771664/pexels-photo-38771664.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261118082401268159",
-    "status": "published",
-    "created_at": "2026-11-18T08:24:01.268198+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-18T08:24:05.535917+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131656063311662",
-          "post_id": "1135032983019547_122131656087311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArAXjRWTI201F3h7HhzO7Ea\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cliffs & Calm: Faroe Islands in 45 Seconds",
     "caption": "From soaring sea cliffs to snug grass‑roofed villages, feel the pulse of the North Atlantic and breathe in pure adventure. 🌊🏔️✨ #FaroeIslands #Denmark",
     "hashtags": "#travel #adventure #FaroeIslands #Denmark",
@@ -2741,6 +2685,65 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG47RDvcz0_2NX2s_ck6xAn\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Machu Picchu Sunrise: Inca Magic on the Move",
+    "caption": "From the rhythmic click of the train to the mist‑kissed summit, watch the journey that awakens the soul. 🌄🚂 #WanderWithZen\n\n#MachuPicchu #IncaTrail #TravelPeru #MindfulAdventure #NatureLovers #ExploreAndBreathe #Peru",
+    "hashtags": "#MachuPicchu #IncaTrail #TravelPeru #MindfulAdventure #NatureLovers #ExploreAndBreathe #Peru",
+    "video_idea": {
+      "shot_list": [
+        "0-3s: Quick time‑lapse of the train winding through clouds to Aguas Calent​es.",
+        "4-6s: Close‑up of ticket stub & hands holding a steaming cup of coca tea.",
+        "7-10s: Bus climbing the steep road, windows framing misty peaks.",
+        "11-13s: Footsteps on cobblestones, a soft wind rustling the ancient stone.",
+        "14-17s: First glimpse of Machu Picchu bathed in sunrise light.",
+        "18-20s: Pan over the citadel’s terraces, birds soaring overhead.",
+        "21-23s: Traveler taking a mindful breath, eyes closed, smiling.",
+        "24-27s: Slow‑motion of sunrise rays hitting the stone walls.",
+        "28-30s: Fade to Wanderwithzen logo with a gentle “Join the journey” overlay."
+      ],
+      "mood": "Serene yet adventurous – a blend of awe‑inspiring grandeur and quiet mindfulness, set to a calm acoustic guitar rhythm."
+    },
+    "cta": "Tap ‘Learn More’ to discover our guided mindfulness trek to Machu Picchu and claim an exclusive 10% off your next adventure!",
+    "place": "Machu Picchu",
+    "image_url": "https://images.pexels.com/photos/37885473/pexels-photo-37885473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261201073703731655",
+    "status": "published",
+    "created_at": "2026-12-01T07:37:03.731696+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-01T07:37:09.568008+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133587565311662",
+          "post_id": "1135032983019547_122133587589311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1VeG2R8zYDtKjfZSxBC5_D\"}}"
       },
       "x": {
         "status": "skipped",
