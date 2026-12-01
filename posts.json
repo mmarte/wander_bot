@@ -1,62 +1,5 @@
 [
   {
-    "title": "Cliffside Calm: Faroe Islands in 60 Seconds",
-    "caption": "From mist‑kissed sea cliffs to cozy grass‑roofed villages, feel the serene wildness of the Faroe Islands. 🌊🏞️ #WanderWithZen\n\n#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoof #Adventure #Denmark",
-    "hashtags": "#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoof #Adventure #Denmark",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over towering sea cliffs at sunrise, clouds rolling in.",
-        "Close‑up of frothy Atlantic waves crashing against rock.",
-        "Car entering a dramatic tunnel; lights flicker to reveal the next fjord.",
-        "Pan across a pastel‑colored, grass‑roofed village perched on a hill.",
-        "Footsteps on a narrow fjord trail with gulls soaring overhead.",
-        "Golden sunset spilling over the horizon, silhouette of cliffs.",
-        "Traveler seated on a cliff edge, eyes closed, meditating as the wind blows."
-      ],
-      "mood": "Tranquil awe meets subtle adventure – gentle ambient tones, soft natural soundscape, and a calm, reflective pacing."
-    },
-    "cta": "Ready to feel the wind? Pack your curiosity, hit play, and share your own Faroe moments with #WanderWithZen!",
-    "place": "Faroe Islands",
-    "image_url": "https://images.pexels.com/photos/37237912/pexels-photo-37237912.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261118232200522206",
-    "status": "published",
-    "created_at": "2026-11-18T23:22:00.522242+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-18T23:22:05.878297+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131776933311662",
-          "post_id": "1135032983019547_122131776957311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApAI_JuEQ_IXPEWsoPV53Pt\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Milford Sound: From Tunnel to Fjord Magic",
     "caption": "After the winding Homer Tunnel, the world opens to waterfalls cascading off sheer cliffs. 🌊✨ Dive into a 60‑second cruise of pure wonder.\n\n#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderwithZen",
     "hashtags": "#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderwithZen",
@@ -2754,6 +2697,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgcZnQdB6x8NN8_3r5c5chh\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Rise with the Sun at Machu Picchu 🌄",
+    "caption": "From the rhythmic click of the train to the whisper of clouds over ancient stone—let the Andes awaken your spirit. 🌿✨\n\n#MachuPicchu #IncaAdventure #MindfulTravel #WanderWithZen #AndesMagic #TravelInspiration #Peru",
+    "hashtags": "#MachuPicchu #IncaAdventure #MindfulTravel #WanderWithZen #AndesMagic #TravelInspiration #Peru",
+    "video_idea": {
+      "mood": "Serene, awe‑inspiring, meditative",
+      "shot_list": [
+        "1️⃣ Drone sweep over mist‑shrouded Andes at sunrise.",
+        "2️⃣ Close‑up of train wheels rattling into Aguas Calientes.",
+        "3️⃣ Time‑lapse of the winding road bus climbing the mountain.",
+        "4️⃣ Footsteps on stone steps, breath visible in cool air.",
+        "5️⃣ Slow pan across sunrise over the citadel as clouds part.",
+        "6️⃣ Quiet moment: traveler seated on a stone, eyes closed, sunrise glow on the face.",
+        "7️⃣ Closing aerial pull‑back revealing the full Inca citadel."
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to download our FREE mindful‑travel guide to Machu Picchu and start your soul‑ful adventure today!",
+    "place": "Machu Picchu",
+    "image_url": "https://images.pexels.com/photos/36459302/pexels-photo-36459302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261201171308209522",
+    "status": "published",
+    "created_at": "2026-12-01T17:13:08.209560+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-01T17:13:13.848027+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133643329311662",
+          "post_id": "1135032983019547_122133643353311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A93HIIiqZRN1n5fiI8gia7u\"}}"
       },
       "x": {
         "status": "skipped",
