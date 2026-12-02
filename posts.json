@@ -1,70 +1,5 @@
 [
   {
-    "title": "Fjord Awakening: Milford Sound Journey",
-    "caption": "From the hush of Homer Tunnel to the roar of waterfalls—let Milford Sound stir your spirit and invite mindful wonder. 🌊✨\n\n#MilfordSound #FjordLife #MindfulTravel #WanderwithZen #NZAdventure #NatureTherapy #NewZealand",
-    "hashtags": "#MilfordSound #FjordLife #MindfulTravel #WanderwithZen #NZAdventure #NatureTherapy #NewZealand",
-    "video_idea": {
-      "mood": "Awe‑inspiring, serene, and meditative",
-      "shot_list": [
-        "1️⃣ Drone fly‑over of Homer Tunnel entrance at sunrise",
-        "2️⃣ POV car window as you glide through the tunnel (soft ambient music builds)",
-        "3️⃣ Emerging into Milford Sound – wide‑angle reveal of cliffs and mist",
-        "4️⃣ Close‑up of cascading waterfalls with slow‑motion spray",
-        "5️⃣ Kayak paddle cutting through glass‑like water (first‑person view)",
-        "6️⃣ Gentle pan up the sheer cliffs, clouds drifting",
-        "7️⃣ Sunlight breaking through the mist – golden hour glow",
-        "8️⃣ Quick cut to a mindful breath‑in/out overlay text: “Breathe in the fjord”"
-      ],
-      "duration": "45‑seconds (ideal for Facebook Reels)",
-      "audio": "Ambient piano + subtle wind sounds, crescendo at waterfall reveal",
-      "text_overlay": [
-        "Slide 1: \"Enter the tunnel…\"",
-        "Slide 4: \"Feel the mist\"",
-        "Slide 7: \"Awaken your senses\""
-      ]
-    },
-    "cta": "Tap ‘Share’ if this fjord calls you, and comment your next mindful adventure destination! 🌍",
-    "place": "Milford Sound",
-    "image_url": "https://images.pexels.com/photos/237260/pexels-photo-237260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261119211354247447",
-    "status": "published",
-    "created_at": "2026-11-19T21:13:54.247483+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-19T21:14:00.964354+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131942473311662",
-          "post_id": "1135032983019547_122131942497311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIdZopN-qUeBJrMBK4AiD8u\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Milford Magic: From Tunnel to Fjord",
     "caption": "From the dark hush of Homer Tunnel to the roar of cascading waterfalls—feel the awe of Milford Sound in 60 seconds. 🌊✨ #MindfulTravel\n\n#MilfordSound #NewZealand #FjordAdventure #TravelMindfully #WanderWithZen",
     "hashtags": "#MilfordSound #NewZealand #FjordAdventure #TravelMindfully #WanderWithZen",
@@ -2745,6 +2680,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1dZ3ZxE19iPm1JRCD299XR\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Patagonia’s Towering Whisper",
+    "caption": "From sunrise at the base of the iconic granite monoliths to the mirror‑still turquoise lakes, the W Trek rewrites what it means to wander. 🌄✨ #WanderWithZen\n\n#TorresDelPaine #Patagonia #WTrek #NatureTherapy #MindfulAdventure #TravelInspo #Chile",
+    "hashtags": "#TorresDelPaine #Patagonia #WTrek #NatureTherapy #MindfulAdventure #TravelInspo #Chile",
+    "video_idea": {
+      "mood": "Epic yet meditative – crisp mountain air, gentle ambient music with distant wind, slow‑motion breath‑taking reveals.",
+      "shot_list": [
+        "1. Drone sweep over the three granite towers at golden hour.",
+        "2. Close‑up of sunrise light kissing the stone peaks.",
+        "3. POV step‑by‑step on the W Trek trail – boots crunching, breath clouds.",
+        "4. Slow‑mo splash of turquoise lake water as a hiker dips a hand.",
+        "5. Time‑lapse of clouds racing over the valleys.",
+        "6. Quiet moment: hiker sitting on a rock, eyes closed, inhaling – caption overlay “Find your pause.”"
+      ]
+    },
+    "cta": "Ready to feel the silence of the towers? 🌍 Tap ‘Learn More’ for our guided W Trek itinerary and start your mindful adventure today!",
+    "place": "Torres del Paine",
+    "image_url": "https://images.pexels.com/photos/30359266/pexels-photo-30359266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261202163048953859",
+    "status": "published",
+    "created_at": "2026-12-02T16:30:48.953895+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-02T16:30:55.962983+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133802167311662",
+          "post_id": "1135032983019547_122133802191311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AC7nDjJueELBz-jF_GFrIwH\"}}"
       },
       "x": {
         "status": "skipped",
