@@ -1,61 +1,5 @@
 [
   {
-    "title": "Milford Sound: From Tunnel to Fjord Magic",
-    "caption": "After the winding Homer Tunnel, the world opens to waterfalls cascading off sheer cliffs. 🌊✨ Dive into a 60‑second cruise of pure wonder.\n\n#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderwithZen",
-    "hashtags": "#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderwithZen",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over the dark entrance of Homer Tunnel, emerging into bright mist.",
-        "Car burst through the tunnel, camera follows the road curving toward the fjord.",
-        "Close‑up of water plummeting over towering cliffs – slow‑motion droplets sparkling.",
-        "Rainbow forming in the spray, captured with a gentle glide.",
-        "On‑deck view from a small cruise boat, panning the endless fjord and cliffs.",
-        "Sunset golden hour glow reflecting off the water, ending with a quiet still frame."
-      ],
-      "mood": "Tranquil awe with a pulse of adventure – serene blues and greens, soft ambient music, subtle heartbeat rhythm to match the cruise."
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful Milford Sound escape!",
-    "place": "Milford Sound",
-    "image_url": "https://images.pexels.com/photos/237260/pexels-photo-237260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261119020859083486",
-    "status": "published",
-    "created_at": "2026-11-19T02:08:59.083518+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-19T02:09:05.129989+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131791807311662",
-          "post_id": "1135032983019547_122131791831311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABsVUL7_xb4QdOmNHNYtxe7\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "From Tunnel to Tranquil Fjord 🌊✨",
     "caption": "We emerged from the dark hush of Homer Tunnel into the breathtaking chorus of waterfalls and sheer cliffs at Milford Sound. Let the mist kiss your senses and the silence refill your mind. 🌿💙 #MindfulAdventure\n\n#MilfordSound #HomerTunnel #FjordLife #NZTravel #NatureTherapy #Wanderwithzen #NewZealand",
     "hashtags": "#MilfordSound #HomerTunnel #FjordLife #NZTravel #NatureTherapy #Wanderwithzen #NewZealand",
@@ -2754,6 +2698,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A93HIIiqZRN1n5fiI8gia7u\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Idea #1 – Patagonia’s Granite Guardians",
+    "caption": "From sunrise over turquoise lagoons to the thunderous echo of the W Trek, Torres del Paine reminds us that adventure is a meditation. 🌄✨ #MindfulWander\n\n['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
+    "hashtags": "['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep: early morning light gliding over the turquoise waters of Lago Pehoé with the towers reflected.",
+        "2️⃣ Close‑up: mist curling around the iconic granite peaks as the sun peeks over.",
+        "3️⃣ POV hike: boots on the trail, hands gripping a wooden staff, breath visible in the crisp air.",
+        "4️⃣ Slow‑motion: hikers pausing at the “Base of the Towers” viewpoint, arms raised in awe.",
+        "5️⃣ Detail: a wildflower nodding beside a crystal‑clear stream.",
+        "6️⃣ Sunset timelapse: the sky shifting from gold to violet, towers silhouetted.",
+        "7️⃣ Campfire glow: a quiet moment of meditation, lantern light flickering."
+      ],
+      "mood": "A blend of awe‑inspiring grandeur and serene mindfulness – crisp, contemplative, and uplifting."
+    },
+    "cta": "Ready to feel the pulse of Patagonia? 🌎✨ Tap ‘Follow’ for more mindful adventures and share your own Torres story in the comments!",
+    "place": "Torres del Paine",
+    "image_url": "https://images.pexels.com/photos/33149705/pexels-photo-33149705.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261202113811745170",
+    "status": "published",
+    "created_at": "2026-12-02T11:38:11.745203+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-02T11:38:15.679907+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133779343311662",
+          "post_id": "1135032983019547_122133779367311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AamsDDmNmIAiIWp5FTdWID8\"}}"
       },
       "x": {
         "status": "skipped",
