@@ -1,63 +1,5 @@
 [
   {
-    "title": "Milford Magic: From Tunnel to Fjord",
-    "caption": "From the dark hush of Homer Tunnel to the roar of cascading waterfalls—feel the awe of Milford Sound in 60 seconds. 🌊✨ #MindfulTravel\n\n#MilfordSound #NewZealand #FjordAdventure #TravelMindfully #WanderWithZen",
-    "hashtags": "#MilfordSound #NewZealand #FjordAdventure #TravelMindfully #WanderWithZen",
-    "video_idea": {
-      "intro": "0‑5 s: Drone pulling back from the tunnel entrance, mist swirling as the car emerges into sunlight.",
-      "shot_list": [
-        "6‑12 s: Inside the car – quick POV of the winding road, windows down, soft ambient music.",
-        "13‑20 s: Slow‑motion close‑up of waterfalls plunging off sheer cliffs, mist catching the light.",
-        "21‑30 s: Wide aerial sweep over the fjord, turquoise water hugging towering peaks.",
-        "31‑38 s: Ground‑level shot of a lone kayak gliding, paddler breathing deeply – a moment of stillness.",
-        "39‑45 s: Time‑lapse of clouds racing over the peaks, sun breaking through.",
-        "46‑55 s: Hand‑held clip of a traveler stepping onto a viewing platform, arms open to the vista.",
-        "56‑60 s: Fade to the Wanderwithzen logo with a gentle echo of water."
-      ],
-      "mood": "Epic yet meditative – a blend of awe‑inspiring grandeur and quiet mindfulness, underscored by soft ambient tones and natural soundscape."
-    },
-    "cta": "Tap ‘Learn More’ to discover our guided mindful adventure itinerary for Milford Sound and start planning your soul‑refreshing escape today!",
-    "place": "Milford Sound",
-    "image_url": "https://images.pexels.com/photos/27623549/pexels-photo-27623549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261119232937689269",
-    "status": "published",
-    "created_at": "2026-11-19T23:29:37.689299+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-19T23:29:42.366141+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131970505311662",
-          "post_id": "1135032983019547_122131970529311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0vXZhXMcjTmfVA8ZfD3Smd\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Idea #1 – Jeju Island: From Lava Tubes to Hallasan Peaks 🌋",
     "caption": "Discover Jeju’s hidden wonders in 60 seconds—volcanic caves, cascading waterfalls, and a sunrise hike up Hallasan. Ready for the adventure?\n\n#JejuIsland #TravelSouthKorea #MindfulAdventure #LavaTubers #Hallasan #NatureLovers #SouthKorea",
     "hashtags": "#JejuIsland #TravelSouthKorea #MindfulAdventure #LavaTubers #Hallasan #NatureLovers #SouthKorea",
@@ -2736,6 +2678,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AC7nDjJueELBz-jF_GFrIwH\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Granite Guardians: A W‑Trek Tale",
+    "caption": "From sunrise over turquoise lakes to the thunderous applause of the Torres, every step whispers ‘wander’. 🌄✨\n\n#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #WanderWithZen #Chile",
+    "hashtags": "#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #WanderWithZen #Chile",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep at sunrise over Lake Pehoé, catching the mirror‑like turquoise surface.",
+        "Close‑up of water ripples reflecting the looming granite towers.",
+        "Hiker’s hands tightening boots, a breath of anticipation.",
+        "Panoramic reveal of the three iconic Torres rising against a crisp blue sky.",
+        "Time‑lapse of clouds racing over the peaks, underscoring the trek’s rhythm.",
+        "Slow‑motion pause at a vista – a mindful moment of silence, eyes fixed on the horizon.",
+        "Golden‑hour glow as the sun dips, casting warm light on the stone monoliths."
+      ],
+      "mood": "Epic yet contemplative – a pulse of awe blended with serene mindfulness."
+    },
+    "cta": "Ready to answer the call? Pack your spirit, lace up, and share your dream Patagonia moment below! 🌍✨",
+    "place": "Torres del Paine",
+    "image_url": "https://images.pexels.com/photos/7499997/pexels-photo-7499997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261202223522213568",
+    "status": "published",
+    "created_at": "2026-12-02T22:35:22.213604+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-02T22:35:27.106073+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133823977311662",
+          "post_id": "1135032983019547_122133824001311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5ZmWp4GKB_62_UGecSmgF_\"}}"
       },
       "x": {
         "status": "skipped",
