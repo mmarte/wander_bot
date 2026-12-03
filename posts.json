@@ -1,62 +1,5 @@
 [
   {
-    "title": "Idea #1 – Jeju Island: From Lava Tubes to Hallasan Peaks 🌋",
-    "caption": "Discover Jeju’s hidden wonders in 60 seconds—volcanic caves, cascading waterfalls, and a sunrise hike up Hallasan. Ready for the adventure?\n\n#JejuIsland #TravelSouthKorea #MindfulAdventure #LavaTubers #Hallasan #NatureLovers #SouthKorea",
-    "hashtags": "#JejuIsland #TravelSouthKorea #MindfulAdventure #LavaTubers #Hallasan #NatureLovers #SouthKorea",
-    "video_idea": {
-      "shot_list": [
-        "Opening drone sweep over Jeju’s coastline at sunrise",
-        "Quick cut: stepping into Manjanggul Lava Tube, shafts of light piercing the rock",
-        "Slow‑motion splash of Cheonjiyeon Waterfall",
-        "Time‑lapse of clouds swirling around Hallasan summit",
-        "Driving along the coastal road—wind in hair, windows down",
-        "Close‑up of feet on volcanic soil, a deep breath taken",
-        "Closing wide shot of the island bathed in sunset glow"
-      ],
-      "mood": "Inspirational, serene, and adventurous with a meditative undertone"
-    },
-    "cta": "Tap ‘Learn More’ to download our FREE Jeju mindful travel guide and start planning your soul‑refreshing escape today!",
-    "place": "Jeju Island",
-    "image_url": "https://images.pexels.com/photos/16663092/pexels-photo-16663092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261120015736866229",
-    "status": "published",
-    "created_at": "2026-11-20T01:57:36.866269+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-20T01:57:43.483197+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122131998291311662",
-          "post_id": "1135032983019547_122131998315311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A57nX2ezmFvzAhr6cbuxUAL\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Jeju’s Volcanic Heartbeat",
     "caption": "From the misty waterfalls of Cheonjiyeon to the sunrise atop Hallasan, discover Jeju’s raw beauty—where lava tubes whisper ancient stories and the coastal road sings with the sea breeze. 🌊🌋✨\n\n#JejuIsland #Hallasan #LavaTubes #Waterfalls #MindfulAdventure #WanderWithZen #SouthKorea",
     "hashtags": "#JejuIsland #Hallasan #LavaTubes #Waterfalls #MindfulAdventure #WanderWithZen #SouthKorea",
@@ -2735,6 +2678,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5ZmWp4GKB_62_UGecSmgF_\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Trails: Icefields Parkway Adventure",
+    "caption": "From emerald waters to sky‑piercing peaks, discover why Banff’s Icefields Parkway is the soul‑soothing road trip you’ve been dreaming of. 🌲🚗💙\n\n#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
+    "hashtags": "#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
+    "video_idea": "{\n  \"title\": \"Turquoise Trails: Icefields Parkway Adventure\",\n  \"caption\": \"From emerald waters to sky‑piercing peaks, discover why Banff’s Icefields Parkway is the soul‑soothing road trip you’ve been dreaming of. 🌲🚗💙\",\n  \"hashtags\": \"#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen\",\n  \"video_idea\": {\n    \"mood\": \"Serene, awe‑inspiring, meditative\",\n    \"shot_list\": [\n      \"Opening drone sweep over Peyto Lake’s turquoise curve at sunrise\",\n      \"Close‑up of rippling water mirroring surrounding peaks\",\n      \"POV drive down Icefields Parkway – windows down, mist on the windshield\",\n      \"Slow‑motion of a lone elk crossing the trail\",\n      \"Time‑lapse of clouds racing over Mount Bowlen\",\n      \"Sunset silhouette of the Valley of the Ten Peaks\",\n      \"Closing frame: hand‑written map of the route beside a steaming cup of tea\"\n    ]\n  },\n  \"cta\": \"Tap ‘Watch",
+    "cta": "Follow for more travel stories.",
+    "place": "Banff National Park",
+    "image_url": "https://images.pexels.com/photos/13579466/pexels-photo-13579466.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261203154129050331",
+    "status": "published",
+    "created_at": "2026-12-03T15:41:29.050361+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-03T15:41:34.355790+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133923421311662",
+          "post_id": "1135032983019547_122133923445311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlXQGGFc5xyjyiz5Jx02z1G\"}}"
       },
       "x": {
         "status": "skipped",
