@@ -1,61 +1,5 @@
 [
   {
-    "title": "Jeju's Volcanic Heartbeat",
-    "caption": "From sunrise atop Hallasan to the hidden glow of lava tubes, Jeju invites you to wander, breathe, and feel the island’s pulse. 🌋✨\n\n#JejuAdventure #HallasanHike #LavaTubeMagic #CoastalDrive #MindfulTravel #JejuIsland #SouthKorea",
-    "hashtags": "#JejuAdventure #HallasanHike #LavaTubeMagic #CoastalDrive #MindfulTravel #JejuIsland #SouthKorea",
-    "video_idea": {
-      "mood": "Serene awe meets adventurous spirit – a mindful journey that awakens the senses.",
-      "shot_list": [
-        "1️⃣ Drone sweep over Hallasan at sunrise, mist hugging the peak.",
-        "2️⃣ Slow‑motion step‑by‑step hike through the Manjanggul lava tube, lantern light revealing ancient walls.",
-        "3️⃣ Close‑up of waterfall spray at Cheonjiyeon, droplets catching the light.",
-        "4️⃣ Time‑lapse of the coastal road (Seopjikoji) winding along cliffs, waves crashing below.",
-        "5️⃣ Hand‑held clip of a local tea ceremony on a seaside terrace, steam rising.",
-        "6️⃣ Final wide shot: sunset over the island, silhouette of Hallasan against the sky."
-      ]
-    },
-    "cta": "Ready to feel the island’s pulse? Pack your boots, hit the road, and share your Jeju moments with #Wanderwithzen!",
-    "place": "Jeju Island",
-    "image_url": "https://images.pexels.com/photos/34350262/pexels-photo-34350262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261120230234545407",
-    "status": "published",
-    "created_at": "2026-11-20T23:02:34.545446+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-20T23:02:42.049762+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132214675311662",
-          "post_id": "1135032983019547_122132214705311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALW46fzaPca_3vDNZtT2QLv\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Dreams: Bora Bora from Vaitape",
     "caption": "Sail from Vaitape into the crystal‑blue embrace of Bora Bora’s lagoon, where Mount Otemanu watches over every mindful moment. 🌊✨\n\n#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulTravel #WanderWithZen #IslandEscape #FrenchPolynesia",
     "hashtags": "#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulTravel #WanderWithZen #IslandEscape #FrenchPolynesia",
@@ -2723,6 +2667,67 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR7Y21Brm_wrht9cknWEM73\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Trails: Plitvice Lakes in 60 Seconds",
+    "caption": "Step onto the boardwalks where water whispers and waterfalls dance. 🌊✨ Let nature's rhythm guide your next mindful adventure.\n\n#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WanderWithZen",
+    "hashtags": "#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WanderWithZen",
+    "video_idea": {
+      "mood": "Serene, awe‑inspiring, meditative, uplifting",
+      "shot_list": [
+        "0-3s: Drone swoop over the terraced lakes at sunrise, revealing turquoise layers.",
+        "4-8s: Close‑up of crystal‑clear water flowing over limestone, catching sunlight.",
+        "9-13s: Slow‑motion of mist from a cascading waterfall, sound of gentle rush.",
+        "14-18s: Footsteps on the wooden boardwalk, perspective from behind, inviting the viewer forward.",
+        "19-23s: Pan up to a rainbow forming in the waterfall spray.",
+        "24-30s: Wide shot of the entire cascade system with a soft, ambient soundtrack.",
+        "31-35s: Quiet moment: a traveler pauses, takes a deep breath, and smiles.",
+        "36-40s: Time‑lapse of clouds drifting over the lake, emphasizing timelessness.",
+        "41-45s: Hand reaching out to touch the water’s edge, symbolizing connection.",
+        "46-50s: Sunset glow reflecting on the lakes, golden hues blending with turquoise.",
+        "51-60s: Fade to Wanderwithzen logo with overlay text: \"Find your flow at Plitvice\"."
+      ]
+    },
+    "cta": "Tap 'Learn More' to discover how to plan your own soul‑soothing trek to Plitvice Lakes!",
+    "place": "Plitvice Lakes",
+    "image_url": "https://images.pexels.com/photos/28797493/pexels-photo-28797493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261204015444889134",
+    "status": "published",
+    "created_at": "2026-12-04T01:54:44.889171+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-04T01:54:48.990155+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122133962721311662",
+          "post_id": "1135032983019547_122133962745311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKw4SI75kZn970wxAbD2mjw\"}}"
       },
       "x": {
         "status": "skipped",
