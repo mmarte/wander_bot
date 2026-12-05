@@ -1,61 +1,5 @@
 [
   {
-    "title": "Blue Dreams in Chefchaouen 🌿💙",
-    "caption": "Wander through the sapphire streets of Morocco’s hidden gem—where every alley whispers calm, color, and adventure. Let the blue wash over your soul and inspire your next mindful escape.\n\n#Chefchaouen #BlueCity #MindfulTravel #NatureLovers #WanderWithZen #ExploreMorocco #TravelInspiration #Morocco",
-    "hashtags": "#Chefchaouen #BlueCity #MindfulTravel #NatureLovers #WanderWithZen #ExploreMorocco #TravelInspiration #Morocco",
-    "video_idea": {
-      "shot_list": [
-        "1. Sunrise over the Rif mountains, mist lifting (establishing shot).",
-        "2. Slow push‑in on the iconic blue‑washed doorway.",
-        "3. Hand‑held walk through winding alleys, focus on textured walls and sunlight.",
-        "4. Close‑up of a local artisan painting a blue tile (detail & culture).",
-        "5. Over‑the‑shoulder view of a quiet café with tea steaming, people meditating.",
-        "6. Drone pull‑back revealing the town nestled in the hills (epic finish)."
-      ],
-      "mood": "Serene, dreamy, and lightly adventurous—soft blues, warm golden light, gentle ambient Moroccan music."
-    },
-    "cta": "Tap ‘Learn More’ to discover our 3‑day mindful itinerary in Chefchaouen and start planning your blue‑hued retreat today!",
-    "place": "Chefchaouen",
-    "image_url": "https://images.pexels.com/photos/27465667/pexels-photo-27465667.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261122201157765875",
-    "status": "published",
-    "created_at": "2026-11-22T20:11:57.765916+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-22T20:12:03.504573+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132498133311662",
-          "post_id": "1135032983019547_122132498157311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0iCqRwBDz-MXkva57RQA83\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Blue Dreams in Chefchaouen",
     "caption": "Step into the sapphire streets of Morocco’s most magical town. 🌿💙\n\n#Chefchaouen #BlueCity #MindfulTravel #WanderWithZen #RifMountains #Morocco",
     "hashtags": "#Chefchaouen #BlueCity #MindfulTravel #WanderWithZen #RifMountains #Morocco",
@@ -2740,6 +2684,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUxKECYvr1WwLDS7b5ZELYb\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunset Trail: Fira → Oia on Santorini’s White Cliffs",
+    "caption": "Step into the calm of volcanic wonder. 🌋✨ Walk the cliffside path as white villages rise above the sapphire caldera, and watch the sun melt into the Aegean. Let each step be a mindful breath. #WanderWithZen\n\n#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
+    "hashtags": "#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
+    "video_idea": {
+      "shot_list": [
+        "0-3s: Drone sweep over the blue caldera at golden hour",
+        "3-6s: Close‑up of whitewashed steps with a gentle hand‑track",
+        "6-9s: Slow‑motion of waves crashing below the cliff edge",
+        "9-12s: POV walking forward, feet on the stone path, sun glinting on the sea",
+        "12-15s: Pan across Oia’s iconic blue domes as the sky blushes",
+        "15-18s: Time‑lapse of the sun setting behind the horizon",
+        "18-20s: Quiet moment – a traveler inhaling, eyes closed, smiling"
+      ],
+      "mood": "Calm, awe‑inspiring, meditative – a blend of adventure and serenity that invites viewers to breathe with the landscape."
+    },
+    "cta": "Ready to walk the path? 🌅 Pack your curiosity and share your own Santorini sunrise moments with #WanderWithZen!",
+    "place": "Santorini",
+    "image_url": "https://images.pexels.com/photos/37844509/pexels-photo-37844509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261205230112854957",
+    "status": "published",
+    "created_at": "2026-12-05T23:01:12.855000+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-05T23:01:18.617937+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134204053311662",
+          "post_id": "1135032983019547_122134204083311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJoP2X36qFfraWh0FlbkI9J\"}}"
       },
       "x": {
         "status": "skipped",
