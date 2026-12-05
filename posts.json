@@ -1,62 +1,5 @@
 [
   {
-    "title": "Turquoise Dreams: Bora Bora’s Secret Lagoon",
-    "caption": "Sail from Vaitape to the crystal‑blue cradle of Mount Otemanu 🌊✨ Feel the calm, breathe the sea, and let wanderlust guide you.\n\n#BoraBora #TurquoiseLagoon #MindfulTravel #WanderWithZen #NatureEscape #FrenchPolynesia",
-    "hashtags": "#BoraBora #TurquoiseLagoon #MindfulTravel #WanderWithZen #NatureEscape #FrenchPolynesia",
-    "video_idea": {
-      "shot_list": [
-        "Drone lift‑off over Vaitape at sunrise, revealing the town and glistening water.",
-        "Close‑up of the boat’s prow cutting through turquoise waves.",
-        "First‑person POV as the boat glides toward Mount Otemanu.",
-        "Slow‑motion splash of water against the hull, catching the light.",
-        "Sweeping aerial circle around the lagoon, showcasing the mountain’s silhouette.",
-        "Traveler stepping onto a stand‑up paddleboard, taking a deep, mindful breath.",
-        "Sunset silhouette of Mount Otemanu with gentle waves lapping the shore."
-      ],
-      "mood": "Serene, awe‑inspiring, meditative, with vibrant turquoise tones and soft golden light."
-    },
-    "cta": "Ready to drift into paradise? Book your mindful escape now!",
-    "place": "Bora Bora",
-    "image_url": "https://images.pexels.com/photos/13828643/pexels-photo-13828643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261121220809912972",
-    "status": "published",
-    "created_at": "2026-11-21T22:08:09.913037+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-21T22:08:13.822740+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132384055311662",
-          "post_id": "1135032983019547_122132384079311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOv27Zk0Mcl_4xLGwSN98nv\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Blue Bliss: Wandering Chefchaouen’s Azure Alleys",
     "caption": "Step into a living watercolor—where every corner whispers calm and color. 🌿💙 #MindfulTravel\n\n#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #ExploreMorocco #Morocco",
     "hashtags": "#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #ExploreMorocco #Morocco",
@@ -2728,6 +2671,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgIucshKP1ZPOdBFOhbb2Bu\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Santorini Sunset Trek: Fira → Oia 🌅",
+    "caption": "Step onto the white‑washed trail where volcanic cliffs meet endless blue. Feel the wind, chase the sunset, and let the caldera’s magic renew your spirit. 🌊✨\n\n#Santorini #FiraToOia #MindfulTravel #SunsetChase #WanderWithZen #TravelInspo #NatureLovers #Greece",
+    "hashtags": "#Santorini #FiraToOia #MindfulTravel #SunsetChase #WanderWithZen #TravelInspo #NatureLovers #Greece",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone opening: sweeping aerial of the caldera at golden hour.",
+        "2️⃣ Close‑up of white steps crunching under a barefoot wanderer.",
+        "3️⃣ Slow‑motion of wind fluttering a linen scarf against the cliffs.",
+        "4️⃣ Pan across iconic blue domes as the sun dips lower.",
+        "5️⃣ POV of the traveler reaching Oia’s famous blue door, turning back to the sea.",
+        "6️⃣ Time‑lapse of the sky shifting from pink to deep indigo with stars emerging.",
+        "7️⃣ Final frame: a tranquil moment of the traveler meditating on the edge, waves below."
+      ],
+      "mood": "Serene yet adventurous – warm golden hues, gentle breezes, and a whisper of awe."
+    },
+    "cta": "Tap ‘Share’ if you’d love to walk this path, and tag a friend who needs a mindful escape! 🌍✈️",
+    "place": "Santorini",
+    "image_url": "https://images.pexels.com/photos/15532995/pexels-photo-15532995.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261205024412091361",
+    "status": "published",
+    "created_at": "2026-12-05T02:44:12.091417+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-05T02:44:16.984995+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134075113311662",
+          "post_id": "1135032983019547_122134075137311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWvIF9kAcOy5B6j6ebG8H4s\"}}"
       },
       "x": {
         "status": "skipped",
