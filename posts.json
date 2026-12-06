@@ -1,62 +1,5 @@
 [
   {
-    "title": "Sun‑Kissed Cliffside Quest: Positano ↔ Amalfi",
-    "caption": "From pastel terraces to sapphire waves, ride the winding road or glide the sea and let the Amalfi Coast’s magic refill your soul. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #Amalfi #TravelItaly #NatureLovers #MindfulAdventure #WanderWithZen #Italy",
-    "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelItaly #NatureLovers #MindfulAdventure #WanderWithZen #Italy",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over cliff villages at sunrise – pastel houses hugging the edge.",
-        "2️⃣ POV of a winding road car drive, hands on the wheel, sun glinting on the Tyrrhenian Sea.",
-        "3️⃣ Quick cut: boarding a classic wooden boat in Positano, oars dipping rhythmically.",
-        "4️⃣ Close‑up of turquoise water splashing against the boat’s hull, sun‑flare lens flare.",
-        "5️⃣ Slow‑motion of a local lemon blossom falling onto a hand, symbolizing fresh zest.",
-        "6️⃣ Sunset timelapse from Amalfi’s terrace, lanterns flickering as night falls.",
-        "7️⃣ Final frame: traveler seated on a stone wall, breathing deeply, view stretching endless."
-      ],
-      "mood": "Serene yet adventurous – a blend of gentle awe and invigorating wanderlust, with warm golden tones and soft ambient sea sounds."
-    },
-    "cta": "Tap ‘Learn More’ to download our free 3‑day mindful itinerary for the Amalfi Coast and start your soul‑renewing escape today!",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/17855614/pexels-photo-17855614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261124003836544418",
-    "status": "published",
-    "created_at": "2026-11-24T00:38:36.544454+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-24T00:38:43.230754+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132637615311662",
-          "post_id": "1135032983019547_122132637639311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAX__SQJ48TUA1X6Js2oq8G\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Serenade: Amalfi Coast Cliff Villages",
     "caption": "Glide from Positano’s pastel steps to Amalfi’s historic charm—feel the sea breeze, hear the waves, and let every cliffside view whisper calm. 🌊✨\n\n['#AmalfiCoast', '#Positano', '#Amalfi', '#MindfulTravel', '#WanderwithZen', '#SeaEscape', '#TravelInspiration'] #Italy",
     "hashtags": "['#AmalfiCoast', '#Positano', '#Amalfi', '#MindfulTravel', '#WanderwithZen', '#SeaEscape', '#TravelInspiration'] #Italy",
@@ -2742,6 +2685,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASPJlvs-R86wUy9sRgsKyfA\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Scooter Serenity: Bali’s Green & Blue Journey",
+    "caption": "From Ubud’s misty rice terraces to ancient temples and the roar of the surf—experience Bali on two wheels. 🌾🛵🌊 Let the road guide your soul.\n\n#WanderWithZen #BaliAdventure #ScooterTravel #RiceTerraces #TempleVibes #SurfLife #Ubud #MindfulTravel #Indonesia",
+    "hashtags": "#WanderWithZen #BaliAdventure #ScooterTravel #RiceTerraces #TempleVibes #SurfLife #Ubud #MindfulTravel #Indonesia",
+    "video_idea": {
+      "mood": "Calm yet adventurous – sunrise gold to sunset teal, with a breezy, reflective soundtrack.",
+      "shot_list": [
+        "1. Drone sweep over Tegallalang rice terraces at golden hour (5‑sec).",
+        "2. Close‑up of scooter wheels kicking up mist on a winding path (3‑sec).",
+        "3. POV of rider gliding past a swinging bamboo bridge (4‑sec).",
+        "4. Slow‑motion of a temple bell swaying at Pura Tirta Empul, sunrise light (4‑sec).",
+        "5. Quick cut to a wave crashing at Kuta Beach, rider parking scooter and stepping onto the sand (3‑sec).",
+        "6. Time‑lapse of the sun dipping behind Mount Agung, scooter silhouette against the sky (5‑sec).",
+        "7. Final frame: rider sipping tea at a rice‑field overlook, smiling to camera (3‑sec)."
+      ]
+    },
+    "cta": "Tap ‘Play’ for the full ride and drop your Bali scooter story in the comments! 🌍✨",
+    "place": "Bali",
+    "image_url": "https://images.pexels.com/photos/34356770/pexels-photo-34356770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261206231227468174",
+    "status": "published",
+    "created_at": "2026-12-06T23:12:27.468210+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-06T23:12:32.710047+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134332885311662",
+          "post_id": "1135032983019547_122134332909311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoPmqlqqAAh63plfUgkaGEg\"}}"
       },
       "x": {
         "status": "skipped",
