@@ -39,6 +39,83 @@ YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")
 OUTPUT_DIR = Path("reels")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
+
+def _resolve_ffmpeg():
+    """Return a usable ffmpeg binary path.
+    The Actions 'Install ffmpeg' step is flaky (apt fails with no retry).
+    imageio-ffmpeg ships a static ffmpeg via pip and is already in
+    requirements.txt, so use the system binary when present and fall back
+    to the bundled one — putting its directory on PATH so subprocess
+    'ffmpeg' calls and MoviePy both resolve.
+    """
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    try:
+        import imageio_ffmpeg
+        exe = imageio_ffmpeg.get_ffmpeg_exe()
+        # The bundled binary is named ffmpeg-linux-...-vX.Y.Z, so its
+        # directory on PATH is not enough: link it as `ffmpeg` in a fresh
+        # temp dir and prepend that dir, so literal `ffmpeg` subprocess
+        # calls and MoviePy both resolve.
+        bindir = tempfile.mkdtemp(prefix="ffmpeg-bin-")
+        try:
+            os.symlink(exe, os.path.join(bindir, "ffmpeg"))
+        except Exception:
+            pass
+        os.environ["PATH"] = bindir + os.pathsep + os.environ.get("PATH", "")
+        print("  ffmpeg: system binary missing — using bundled imageio-ffmpeg: " + exe)
+        return exe
+    except Exception as e:
+        print("  ffmpeg: no system binary and bundled fallback failed (" + str(e) + ")")
+        return "ffmpeg"
+
+
+FFMPEG = _resolve_ffmpeg()
+
+# 2026-12-06: when a reel run fails, the reason used to live only in the
+# Actions job log, which needs auth to read — so the Wander reel failure
+# stayed undiagnosed for 17 straight days. Record the failure in log.json
+# and push it, so the next failure is visible in the repo itself.
+_FAILURE = {"reason": ""}
+
+
+def _report_reel_failure(reason):
+    """Append a failed reel entry to log.json and push it. Best-effort:
+    never raises, so reporting a failure cannot mask the failure itself.
+    """
+    import json as _json
+    import subprocess as _sp
+    try:
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%d")
+        entry = {
+            "post_id": "reel_" + stamp,
+            "status": "failed",
+            "error": (reason or "unknown")[:500],
+            "executed_at": datetime.now(timezone.utc).isoformat(),
+        }
+        log_path = Path("log.json")
+        log = []
+        if log_path.exists():
+            with open(log_path, encoding="utf-8") as f:
+                log = _json.load(f)
+        if not isinstance(log, list):
+            log = []
+        log.append(entry)
+        with open(log_path, "w", encoding="utf-8") as f:
+            _json.dump(log, f, ensure_ascii=False, indent=2)
+        print("  Failure recorded in log.json: " + entry["error"][:120])
+        for cmd in (
+            ["git", "config", "user.name", "Wanderwithzen Bot"],
+            ["git", "config", "user.email", "bot@wanderwithzen.com"],
+            ["git", "add", "log.json"],
+            ["git", "commit", "-m", "bot: reel " + stamp + " failed — " + entry["error"][:80]],
+            ["git", "push"],
+        ):
+            _sp.run(cmd, capture_output=True, timeout=60)
+    except Exception as e:
+        print("  (could not record failure in log: " + str(e) + ")")
+
 # Reel topics — rotated by calendar day so daily runs get variety.
 # 2026-11-06: rebalanced toward the @wanderwithzen style — aerial/drone
 # shots of turquoise bays, tropical coasts and palm shores, travel-focused.
@@ -897,6 +974,7 @@ def make_reel():
         script = generate_script(topic_data, lang)
     except Exception as e:
         print(f"  Step 1 FAILED: {e}")
+        _FAILURE["reason"] = "Step 1 script generation failed: " + str(e)
         raise SystemExit(1)
     print(f"  Script ({len(script.split())} words):\n  {script[:120]}...\n")
 
@@ -914,6 +992,7 @@ def make_reel():
     if not audio_file:
         print("  Audio generation failed. Script saved for manual recording.")
         print(f"  Script: {script_path}")
+        _FAILURE["reason"] = "Step 2 TTS audio generation failed"
         raise SystemExit(1)
 
     # Step 3 — Video clips: prefer actual artist footage and audio via YouTube, fallback to Pexels stock clips.
@@ -953,6 +1032,7 @@ def make_reel():
         # Fail loudly: the audio is saved for manual editing, but the
         # automated reel did not happen, so the run must show red.
         print("  No clips found. Audio saved — edit manually in CapCut.")
+        _FAILURE["reason"] = "Step 3 no video clips or photos found (Pexels/Pixabay/Commons all empty)"
         raise SystemExit(1)
 
     # Step 4 — Assemble
@@ -990,6 +1070,7 @@ def make_reel():
         print(f"  → TikTok: Open app → + → upload reel_{stamp}.mp4")
     else:
         print(f"\n  Assembly failed. Audio at: {audio_path}")
+        _FAILURE["reason"] = "Step 4 MoviePy assembly failed"
         raise SystemExit(1)
 
 
@@ -1161,4 +1242,13 @@ if __name__ == "__main__":
     if "--auth" in sys.argv:
         run_auth()
     else:
-        make_reel()
+        try:
+            make_reel()
+        except SystemExit as e:
+            if e.code not in (0, None):
+                _report_reel_failure(_FAILURE["reason"] or "SystemExit(%s)" % e.code)
+            raise
+        except Exception:
+            import traceback
+            _report_reel_failure(traceback.format_exc())
+            raise SystemExit(1)
