@@ -1,61 +1,5 @@
 [
   {
-    "title": "Idea #1 – Cloud‑Kissed Pillars: Zhangjiajie Adventure",
-    "caption": "From mist‑shrouded sandstone giants to the thrill of walking on glass above the clouds 🌥️✨ Feel the pulse of nature and the calm of mindful wandering in every step.\n\n#Zhangjiajie #GlassBridge #NatureTherapy #MindfulTravel #WanderWithZen #China",
-    "hashtags": "#Zhangjiajie #GlassBridge #NatureTherapy #MindfulTravel #WanderWithZen #China",
-    "video_idea": {
-      "mood": "Awe‑filled, serene, exhilarating",
-      "shot_list": [
-        "1️⃣ Drone sweep over the towering sandstone pillars at sunrise, clouds swirling below.",
-        "2️⃣ Slow‑motion close‑up of feet stepping onto the glass bridge, reflections of the sky.",
-        "3️⃣ POV glide across the bridge, wind‑whisper sound, heart‑beat pulse overlay.",
-        "4️⃣ Hand‑held trail walk: mist‑kissed forest path, bamboo swaying, mindful breathing cue.",
-        "5️⃣ Time‑lapse of the sun breaking through the pillars, casting golden rays.",
-        "6️⃣ Final wide shot: traveler sitting on a rock, eyes closed, taking in the view – caption overlay: “Find your stillness above the clouds.”"
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to start planning your own sky‑high mindful escape to Zhangjiajie and share this journey with fellow wanderers!",
-    "place": "Zhangjiajie",
-    "image_url": "https://images.pexels.com/photos/39014255/pexels-photo-39014255.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261123084903016720",
-    "status": "published",
-    "created_at": "2026-11-23T08:49:03.016754+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-23T08:49:07.276481+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132559501311662",
-          "post_id": "1135032983019547_122132559525311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_6pGrU1Mjbd2hIhEHXfDdY\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sun‑Kissed Cliffside Quest: Positano ↔ Amalfi",
     "caption": "From pastel terraces to sapphire waves, ride the winding road or glide the sea and let the Amalfi Coast’s magic refill your soul. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #Amalfi #TravelItaly #NatureLovers #MindfulAdventure #WanderWithZen #Italy",
     "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelItaly #NatureLovers #MindfulAdventure #WanderWithZen #Italy",
@@ -2739,6 +2683,65 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3lQskSNr3tIXAhcPp0yti4\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Scooter Serenity: Bali’s Green & Blue",
+    "caption": "From Ubud’s misty rice terraces to sun‑kissed surf at Canggu, we ride the rhythm of Bali on two wheels. 🌾🏄‍♀️ #MindfulTravel\n\n#BaliAdventure #UbudScooter #RiceTerraceViews #TempleTrail #SurfLife #WanderWithZen #Indonesia",
+    "hashtags": "#BaliAdventure #UbudScooter #RiceTerraceViews #TempleTrail #SurfLife #WanderWithZen #Indonesia",
+    "video_idea": {
+      "duration": "30‑45 sec",
+      "mood": "tranquil yet uplifting – sunrise amber, breezy soundtrack, gentle narration",
+      "shot_list": [
+        "1. Sunrise over Tegalalang rice terraces – aerial drone pull‑back.",
+        "2. Close‑up of scooter engine revving, hand gripping the handle.",
+        "3. POV riding through winding jungle paths, palm trees swaying.",
+        "4. Quick cut: stepping into a hidden temple, incense smoke swirling.",
+        "5. Slow‑motion of waves crashing at Canggu, surfer paddling out.",
+        "6. Sunset silhouette of the rider on the scooter overlooking the ocean.",
+        "7. End frame: a cup of herbal tea on a bamboo mat, map of Bali routes."
+      ],
+      "narrative": "Brief voice‑over: “Leave the hustle. Follow the green, feel the surf, breathe the temple air. Bali awaits on two wheels.”"
+    },
+    "cta": "Tap to watch the full ride and start planning your own mindful Bali escape!",
+    "place": "Bali",
+    "image_url": "https://images.pexels.com/photos/34356770/pexels-photo-34356770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261206210816851179",
+    "status": "published",
+    "created_at": "2026-12-06T21:08:16.851203+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-06T21:08:24.309478+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134322685311662",
+          "post_id": "1135032983019547_122134322709311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASPJlvs-R86wUy9sRgsKyfA\"}}"
       },
       "x": {
         "status": "skipped",
