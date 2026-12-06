@@ -1,63 +1,5 @@
 [
   {
-    "title": "Blue Dreams in Chefchaouen",
-    "caption": "Step into the sapphire streets of Morocco’s most magical town. 🌿💙\n\n#Chefchaouen #BlueCity #MindfulTravel #WanderWithZen #RifMountains #Morocco",
-    "hashtags": "#Chefchaouen #BlueCity #MindfulTravel #WanderWithZen #RifMountains #Morocco",
-    "video_idea": {
-      "mood": "Serene, dreamy, reflective",
-      "shot_list": [
-        "1️⃣ A sweeping drone shot over the Rif mountains, descending into the blue‑washed town.",
-        "2️⃣ Slow‑motion glide through a winding alley, the camera hugging the vivid walls.",
-        "3️⃣ Close‑up of hand‑painted tiles and textured doors, with ambient street sounds.",
-        "4️⃣ Quick cut to locals arranging spices at the market – a burst of color against blue.",
-        "5️⃣ Sunrise over the Kasbah, golden light spilling onto the blue façades.",
-        "6️⃣ A brief pause: the traveler sits on a stone step, eyes closed, breathing in the mountain air.",
-        "7️⃣ Final wide shot of the town bathed in late‑afternoon light, the traveler walking toward the horizon."
-      ],
-      "duration": "30‑45 seconds, upbeat yet calming soundtrack"
-    },
-    "cta": "Tap ‘Follow’ for more mindful adventures and share your own blue‑alley moments in the comments! 🌍✨",
-    "place": "Chefchaouen",
-    "image_url": "https://images.pexels.com/photos/34679946/pexels-photo-34679946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261122222401044307",
-    "status": "published",
-    "created_at": "2026-11-22T22:24:01.044341+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-22T22:24:06.883533+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132512257311662",
-          "post_id": "1135032983019547_122132512281311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABfRKqgCSBtVpb4YauhmlFM\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cloud‑Kissed Pillars: Zhangjiajie Adventure",
     "caption": "From mist‑shrouded sandstone giants to stepping on a glass sky‑bridge, discover the magic that inspired Avatar. 🌿✨\n\n#Zhangjiajie #AvatarMountains #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
     "hashtags": "#Zhangjiajie #AvatarMountains #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
@@ -2741,6 +2683,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJoP2X36qFfraWh0FlbkI9J\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Scooter Safari: Ubud to Bali's Hidden Gems",
+    "caption": "From emerald rice paddies to ancient temples and rolling waves—ride with us on a scooter adventure that awakens the soul. 🌾🏯🏄‍♀️\n\n#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
+    "hashtags": "#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
+    "video_idea": {
+      "mood": "tranquil yet exhilarating; a blend of mindful calm and adventurous spirit",
+      "shot_list": [
+        "1️⃣ Drone sunrise sweep over Tegallalang rice terraces – mist curling over green steps.",
+        "2️⃣ Close‑up of scooter wheels turning on a winding, palm‑lined road – the hum of freedom.",
+        "3️⃣ Rider gliding past a bustling Ubud market – colorful stalls, friendly smiles.",
+        "4️⃣ Golden‑hour silhouette of Tirta Empul temple – water reflections and chanting echoes.",
+        "5️⃣ Quick cut to Canggu’s surf break – surfer catching a wave, sun glinting on water.",
+        "6️⃣ Sunset chill: scooter parked on a beach dune, silhouette against a pink sky, waves lapping."
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to grab our free Bali scooter itinerary and start your own mindful adventure today!",
+    "place": "Bali",
+    "image_url": "https://images.pexels.com/photos/32191652/pexels-photo-32191652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261206015903920609",
+    "status": "published",
+    "created_at": "2026-12-06T01:59:03.920668+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-06T01:59:08.613204+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134219785311662",
+          "post_id": "1135032983019547_122134219809311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0TBzsyMNhIoNAWDazcm1oj\"}}"
       },
       "x": {
         "status": "skipped",
