@@ -4886,5 +4886,11 @@
       }
     },
     "executed_at": "2026-12-07T09:41:21.913816+00:00"
+  },
+  {
+    "post_id": "reel_20261207",
+    "status": "failed",
+    "error": "Step 4 MoviePy assembly failed",
+    "executed_at": "2026-12-07T22:38:31.894957+00:00"
   }
 ]
