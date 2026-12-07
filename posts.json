@@ -1,63 +1,5 @@
 [
   {
-    "title": "Sunlit Secrets of the Amalfi Coast",
-    "caption": "From cliff‑side villages to turquoise waves, feel the pulse of Positano and Amalfi in every breath. 🌊✨\n\n#AmalfiCoast #Positano #MindfulTravel #WanderWithZen #SeaViews #TravelInspo #Italy",
-    "hashtags": "#AmalfiCoast #Positano #MindfulTravel #WanderWithZen #SeaViews #TravelInspo #Italy",
-    "video_idea": {
-      "mood": "Dreamy, uplifting, and meditative – golden hour light with gentle ambient sea sounds.",
-      "shot_list": [
-        "1️⃣ Drone sweep over pastel cliff villages at sunrise, revealing the Tyrrhenian Sea.",
-        "2️⃣ Close‑up of a hand sliding a map of Amalfi, then transitioning to a boat’s prow cutting through crystal water.",
-        "3️⃣ Slow‑motion of a scooter winding along the coastal road, wind tousling hair.",
-        "4️⃣ POV of stepping onto Positani’s sun‑kissed piazza, café aromas rising.",
-        "5️⃣ Time‑lapse of the sun dipping behind Amalfi’s cliffs, lanterns flickering on terraces.",
-        "6️⃣ Final frame: a serene pause on a seaside bench, breathing in the horizon."
-      ],
-      "duration": "45‑seconds (optimized for Facebook Reels)",
-      "audio": "Soft acoustic guitar with distant gulls; optional voice‑over: “Let the coast guide your soul.”"
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful Amalfi adventure today! 🌍✈️",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261124050428669465",
-    "status": "published",
-    "created_at": "2026-11-24T05:04:28.669503+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-24T05:04:33.924748+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132656527311662",
-          "post_id": "1135032983019547_122132656551311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW4YMhlVxp47ce-x2nh4XT7\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Serenade: Amalfi Coast by Sea & Road",
     "caption": "From winding cliff roads to turquoise waves, feel the pulse of Positano to Amalfi in 60 seconds. 🌊🚗✨ #MindfulTravel\n\n['#AmalfiCoast', '#Positano', '#Amalfi', '#TravelMindfully', '#WanderWithZen', '#SeaAndRoad', '#ItalyAdventure']",
     "hashtags": "['#AmalfiCoast', '#Positano', '#Amalfi', '#TravelMindfully', '#WanderWithZen', '#SeaAndRoad', '#ItalyAdventure']",
@@ -2741,6 +2683,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AY-rBM_X3DCmO4gvfX4987r\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Arctic Peaks & Coastal Dreams: Lofoten in 60 Seconds",
+    "caption": "Chase sunrise over jagged peaks, cruise the legendary E10, and hear the whisper of fishing villages. 🌊🏔️ Let Lofoten’s raw beauty remind you to breathe deep and wander wide. #MindfulAdventure\n\n['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
+    "hashtags": "['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
+    "video_idea": {
+      "shot_list": [
+        "0-5s: Drone sweep over snow‑capped peaks rising from the sea at sunrise (golden light).",
+        "5-10s: Close‑up of crashing waves against rugged cliffs, mist rising.",
+        "10-20s: POV drive on the E10—hand on steering, road winding past colorful rorbuer (fishermen’s cabins).",
+        "20-30s: Slow‑motion of a lone seabird soaring above the fjord.",
+        "30-40s: Time‑lapse of a small fishing village (e.g., Henningsvær) as lights flicker on at dusk.",
+        "40-50s: Footsteps on a pebble beach, stopping to gaze at the horizon; soft breath sound.",
+        "50-60s: Fade to a tranquil night sky with the Northern Lights dancing, overlay text: \"Find your calm in the Arctic wild.\""
+      ],
+      "mood": "Epic yet meditative – crisp, airy tones with a subtle ambient soundtrack (wind, distant gulls, soft piano) that invites awe and inner stillness."
+    },
+    "cta": "Tap ‘Share’ to inspire fellow explorers and comment your dream Arctic moment below! 🌌",
+    "place": "Lofoten Islands",
+    "image_url": "https://images.pexels.com/photos/38658920/pexels-photo-38658920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261207094116266119",
+    "status": "published",
+    "created_at": "2026-12-07T09:41:16.266150+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-07T09:41:21.909739+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134382361311662",
+          "post_id": "1135032983019547_122134382385311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Alr2hOshx3wYTyJsN5G9Q5m\"}}"
       },
       "x": {
         "status": "skipped",
