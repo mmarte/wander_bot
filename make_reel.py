@@ -901,6 +901,10 @@ def assemble_reel(audio_path: str, video_urls: list, output_path: str, hook_text
 
         if not clips:
             print("  No valid clips — cannot assemble Reel.")
+            _FAILURE["reason"] = (
+                "Step 4 MoviePy assembly failed: no valid clips "
+                f"({len(video_urls)} sources, {len(clip_paths)} downloaded)"
+            )
             narration_audio.close()
             shutil.rmtree(clips_dir, ignore_errors=True)
             return False
@@ -950,11 +954,16 @@ def assemble_reel(audio_path: str, video_urls: list, output_path: str, hook_text
         shutil.rmtree(clips_dir, ignore_errors=True)
         return True
 
-    except ImportError:
-        print("  MoviePy not installed. Run: pip install moviepy==1.0.3")
+    except ImportError as e:
+        # 2026-12-07: the classic cause is imageio-ffmpeg 0.4.9 needing
+        # pkg_resources (removed from modern setuptools); requirements now
+        # pin imageio-ffmpeg==0.5.1, which uses importlib.resources.
+        print(f"  MoviePy import failed: {type(e).__name__}: {e}")
+        _FAILURE["reason"] = f"Step 4 MoviePy import failed: {type(e).__name__}: {e}"
         return False
     except Exception as e:
         print(f"  Assembly error: {e}")
+        _FAILURE["reason"] = f"Step 4 MoviePy assembly failed: {type(e).__name__}: {e}"
         return False
 
 
@@ -1070,7 +1079,8 @@ def make_reel():
         print(f"  → TikTok: Open app → + → upload reel_{stamp}.mp4")
     else:
         print(f"\n  Assembly failed. Audio at: {audio_path}")
-        _FAILURE["reason"] = "Step 4 MoviePy assembly failed"
+        if not _FAILURE["reason"]:
+            _FAILURE["reason"] = "Step 4 MoviePy assembly failed"
         raise SystemExit(1)
 
 
