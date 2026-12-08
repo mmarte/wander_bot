@@ -1,51 +1,5 @@
 [
   {
-    "title": "Sunset Sojourn: Amalfi Coast Cliff Villages",
-    "caption": "From Positano’s pastel stairs to Amalfi’s lemon‑scented breezes—watch the magic unfold as we glide the Tyrrhenian Sea and chase sunrise on cliffside lanes. 🌊✨\n\n#AmalfiCoast #Positano #TravelMindfully #WanderwithZen #CoastalAdventure #SunsetChase #Italy",
-    "hashtags": "#AmalfiCoast #Positano #TravelMindfully #WanderwithZen #CoastalAdventure #SunsetChase #Italy",
-    "video_idea": "Mood: tranquil, awe‑inspiring, meditative.\\nShot List:\\n1. Drone sweep over the jagged cliffs at golden hour.\\n2. Speed‑ramped boat cut gliding past Positano’s colorful facades.\\n3. Close‑up of lemon trees swaying in the sea breeze.\\n4. Hand‑held walk through narrow, winding alleys of Amalfi, capturing local chatter.\\n5. Slow‑motion of waves crashing against the rocks.\\n6. Time‑lapse of the sunset melting into the Tyrrhenian horizon.\\n7. Final aerial pull‑back revealing the coastline’s curve.",
-    "cta": "Tap ‘Learn More’ to plan your mindful Amalfi escape & download our free itinerary!",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261124225717197327",
-    "status": "published",
-    "created_at": "2026-11-24T22:57:17.197359+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-24T22:57:21.969632+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132758119311662",
-          "post_id": "1135032983019547_122132758143311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Am3Vdy8qsllcJOvPYFzLjME\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Skye’s Hidden Peaks & Whispering Waters",
     "caption": "From mist‑kissed sea cliffs to crystal fairy pools, we chase the wild heart of Skye on winding single‑track roads. 🌊🏔️ Feel the adventure, breathe the magic. #MindfulTravel\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #RoadTrip #MindfulAdventure #WanderWithZen #Scotland",
     "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #RoadTrip #MindfulAdventure #WanderWithZen #Scotland",
@@ -2739,6 +2693,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayd02rXtEU-21d5oi3LAPg8\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Oasis of the Desert: Huacachina Adventure",
+    "caption": "From the roar of a dune buggy to the tranquil mirror of Huacachina—discover Peru’s hidden oasis in 30 seconds. 🌵✨\n\n#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #Peru",
+    "hashtags": "#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #Peru",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sunrise sweep over rolling dunes, revealing the oasis’s turquoise pool.",
+        "2️⃣ Close‑up of a dune buggy engine revving, wheels kicking up golden sand.",
+        "3️⃣ Rider’s POV racing down a dune, wind whipping, quick cut to the oasis edge.",
+        "4️⃣ Slow‑motion splash of water as a foot steps into the lagoon, reflections of sky.",
+        "5️⃣ Sunset time‑lapse over the oasis, lanterns flickering on the water’s surface.",
+        "6️⃣ Text overlay: “How to get there → Ica → 5‑min buggy ride” with a map pin."
+      ],
+      "mood": "Epic yet tranquil – sun‑kissed, adventurous, and meditative."
+    },
+    "cta": "Tap ‘Learn More’ to plan your oasis escape and follow Wanderwithzen for more mindful journeys!",
+    "place": "Huacachina",
+    "image_url": "https://images.pexels.com/photos/7436047/pexels-photo-7436047.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261208053719730263",
+    "status": "published",
+    "created_at": "2026-12-08T05:37:19.730305+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-08T05:37:25.782047+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134470303311662",
+          "post_id": "1135032983019547_122134470333311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3ZwD78Ch1G-N9ww_Henngz\"}}"
       },
       "x": {
         "status": "skipped",
