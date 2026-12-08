@@ -1,51 +1,5 @@
 [
   {
-    "title": "Skye’s Hidden Peaks & Whispering Waters",
-    "caption": "From mist‑kissed sea cliffs to crystal fairy pools, we chase the wild heart of Skye on winding single‑track roads. 🌊🏔️ Feel the adventure, breathe the magic. #MindfulTravel\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #RoadTrip #MindfulAdventure #WanderWithZen #Scotland",
-    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #RoadTrip #MindfulAdventure #WanderWithZen #Scotland",
-    "video_idea": "Shot List:\n1. Drone sweep over the dramatic sea cliffs at sunrise (Old Man of Storr silhouette).\n2. Close‑up of turquoise water cascading through the Fairy Pools.\n3. POV dash‑cam of a car hugging a narrow single‑track road, clouds drifting overhead.\n4. Time‑lapse of the Cuillin ridge glowing with sunrise light.\n5. Slow‑motion of a hiker pausing at the summit, inhaling deeply.\nMood: ethereal, contemplative, uplifting – a blend of awe‑inspiring vistas and quiet mindfulness.",
-    "cta": "Tap ‘Learn More’ to join our guided mindful trek across Skye’s cliffs, pools, and peaks. 🌿",
-    "place": "Isle of Skye",
-    "image_url": "https://images.pexels.com/photos/34392363/pexels-photo-34392363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261125012058162672",
-    "status": "published",
-    "created_at": "2026-11-25T01:20:58.162710+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-25T01:21:02.614219+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132768757311662",
-          "post_id": "1135032983019547_122132768781311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AATLREOQAcygD8ggGVtbwv2\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Skye’s Secrets: From Cliffs to Fairy Pools",
     "caption": "Chase the mist on Skye’s rugged sea cliffs, dip into crystal fairy pools, and conquer the Cuillin ridge—all on winding single‑track roads. 🌊🏞️ #Wanderwithzen\n\n['#IsleOfSkye', '#FairyPools', '#CuillinRidge', '#ScotlandAdventure', '#MindfulTravel', '#NatureLovers']",
     "hashtags": "['#IsleOfSkye', '#FairyPools', '#CuillinRidge', '#ScotlandAdventure', '#MindfulTravel', '#NatureLovers']",
@@ -2749,6 +2703,67 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3ZwD78Ch1G-N9ww_Henngz\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Desert Oasis Escape: Huacachina in 60 Seconds",
+    "caption": "From the roar of dune buggies to the whisper of oasis waters—discover why Huacachina feels like a secret paradise in the heart of the desert. 🌵💧✨\n\n['#WanderWithZen', '#Huacachina', '#DesertOasis', '#IcaAdventure', '#TravelMindfully', '#BucketList'] #Peru",
+    "hashtags": "['#WanderWithZen', '#Huacachina', '#DesertOasis', '#IcaAdventure', '#TravelMindfully', '#BucketList'] #Peru",
+    "video_idea": {
+      "mood": "Dreamy yet adrenaline‑charged, blending tranquil sunrise tones with the pulse of dune‑buggy thrills.",
+      "shot_list": [
+        "0‑3s: Drone pull‑over of the shimmering oasis at sunrise, golden light reflecting off the lagoon.",
+        "4‑7s: Close‑up of sand dunes rolling like waves; a dune buggy revs and bursts forward.",
+        "8‑12s: POV from the buggy driver, wheels kicking up powder, quick cuts to the rider’s smiling face.",
+        "13‑18s: Slow‑motion splash of water as a hand dips into the oasis, droplets catching the light.",
+        "19‑23s: Pan across palm‑fringed lagoon, a lone hammock swaying gently.",
+        "24‑30s: Sunset timelapse – the sky shifts from orange to deep violet as the desert cools.",
+        "31‑35s: Night‑time shot of the oasis illuminated by lanterns, a soft fire crackling nearby.",
+        "36‑40s: Quick montage of local market stalls in Ica – fresh fruit, vibrant textiles.",
+        "41‑45s: Traveler (you) sitting on a dune, breathing deeply, eyes closed – moment of mindfulness.",
+        "46‑55s: Text overlay: “Find your oasis. Feel the rush. Embrace the calm.”",
+        "56‑60s: Call‑to‑action screen with Wanderwithzen logo and a gentle wave animation."
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to grab our 3‑day Huacachina adventure guide and start planning your own desert‑to‑oasis escape!",
+    "place": "Huacachina",
+    "image_url": "https://images.pexels.com/photos/17043685/pexels-photo-17043685.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261208065719988017",
+    "status": "published",
+    "created_at": "2026-12-08T06:57:19.988041+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-08T06:57:25.225008+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134476243311662",
+          "post_id": "1135032983019547_122134476267311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFW7dWBo1jlXM3gdCVHQ19Q\"}}"
       },
       "x": {
         "status": "skipped",
