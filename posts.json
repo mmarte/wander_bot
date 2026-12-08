@@ -1,63 +1,5 @@
 [
   {
-    "title": "Skye’s Wild Heart: Cliffs, Pools & Peaks",
-    "caption": "From the thunderous sea cliffs of Kilt Rock to the crystal‑clear Fairy Pools, then up the rugged Cuillin ridge—experience Skye’s untamed beauty in one unforgettable drive. 🌊🏞️🚗 #MindfulAdventure\n\n['#WanderWithZen', '#IsleOfSkye', '#FairyPools', '#CuillinRidge', '#SeaCliffs', '#SingleTrackRoads', '#NatureTherapy', '#TravelScotland'] #Scotland",
-    "hashtags": "['#WanderWithZen', '#IsleOfSkye', '#FairyPools', '#CuillinRidge', '#SeaCliffs', '#SingleTrackRoads', '#NatureTherapy', '#TravelScotland'] #Scotland",
-    "video_idea": {
-      "shot_list": [
-        "Opening drone sweep over Kilt Rock sea cliffs at sunrise (5 s)",
-        "Close‑up of waves crashing against basalt columns (3 s)",
-        "POV drive on a narrow single‑track road winding through heather (4 s)",
-        "Slow‑motion splash of turquoise water at the Fairy Pools (4 s)",
-        "Time‑lapse of mist rising over the pools as the sun climbs (5 s)",
-        "Cinematic ascent of the Cuillin ridge – wide‑angle pan of jagged peaks (6 s)",
-        "Silhouette of a hiker breathing deeply at the summit, clouds rolling (4 s)",
-        "Closing shot: sunset over the sea from the Old Man of Storr viewpoint (5 s)"
-      ],
-      "mood": "Epic, serene, and meditative – a blend of awe‑inspiring grandeur and quiet reflection."
-    },
-    "cta": "Tap ‘Learn More’ to download our free Skye mindfulness guide and start planning your soul‑renewing adventure today!",
-    "place": "Isle of Skye",
-    "image_url": "https://images.pexels.com/photos/24554185/pexels-photo-24554185.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261125094342289086",
-    "status": "published",
-    "created_at": "2026-11-25T09:43:42.289129+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-25T09:43:49.716849+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132815359311662",
-          "post_id": "1135032983019547_122132815383311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFcuCeJ4RcRQ4wc2txfHuJb\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Skye’s Secret Trails: From Cliffs to Fairy Pools",
     "caption": "Feel the wind on towering sea cliffs, splash into crystal‑clear Fairy Pools, and chase sunrise over the Cuillin ridge—all on Skye’s winding single‑track roads. 🌊🏞️✨\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackAdventure #MindfulTravel #Wanderwithzen #Scotland",
     "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackAdventure #MindfulTravel #Wanderwithzen #Scotland",
@@ -2764,6 +2706,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoBkTBbsCIR_wnkS00l5EQi\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Oasis in the Sands: Huacachina Adventure",
+    "caption": "From the roar of dune buggies to the hush of crystal‑clear waters—discover Peru’s hidden desert oasis and let every grain of sand remind you to breathe.\n\n#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
+    "hashtags": "#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
+    "video_idea": {
+      "mood": "Epic yet meditative – vibrant sunrise colors blend with the serene stillness of the lagoon.",
+      "shot_list": [
+        "1️⃣ Aerial drone sweep over rolling dunes at sunrise, revealing the tiny blue oasis.",
+        "2️⃣ Close‑up of sand kicking up as a dune buggy bursts over the crest – quick, kinetic cut.",
+        "3️⃣ POV from the buggy seat: driver’s hands, horizon line, wind‑blown hair.",
+        "4️⃣ Slow‑motion splash as the buggy splashes through the lagoon’s edge, water glistening.",
+        "5️⃣ Walking barefoot along the lagoon’s rim, footprints leaving temporary trails.",
+        "6️⃣ Sunset timelapse over the oasis, colors deepening, stars beginning to blink.",
+        "7️⃣ Final frame: a tranquil reflection of the sky on the water, text overlay – “Find your oasis within.”"
+      ]
+    },
+    "cta": "Ready for your own desert oasis? Tap the link, book a dune‑buggy tour, and let Huacachina refresh your spirit today!",
+    "place": "Huacachina",
+    "image_url": "https://images.pexels.com/photos/17043687/pexels-photo-17043687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261208235738075227",
+    "status": "published",
+    "created_at": "2026-12-08T23:57:38.075263+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-08T23:57:42.268131+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134568229311662",
+          "post_id": "1135032983019547_122134568253311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0O1npsx_kIvvKXwNQXSdNY\"}}"
       },
       "x": {
         "status": "skipped",
