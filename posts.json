@@ -1,63 +1,5 @@
 [
   {
-    "title": "Sunset Serenade: Amalfi Coast by Sea & Road",
-    "caption": "From winding cliff roads to turquoise waves, feel the pulse of Positano to Amalfi in 60 seconds. 🌊🚗✨ #MindfulTravel\n\n['#AmalfiCoast', '#Positano', '#Amalfi', '#TravelMindfully', '#WanderWithZen', '#SeaAndRoad', '#ItalyAdventure']",
-    "hashtags": "['#AmalfiCoast', '#Positano', '#Amalfi', '#TravelMindfully', '#WanderWithZen', '#SeaAndRoad', '#ItalyAdventure']",
-    "video_idea": {
-      "duration": "45‑60 seconds (short‑form)",
-      "mood": "Dreamy, uplifting, meditative – sunrise glow to golden sunset",
-      "shot_list": [
-        "0‑5s: Aerial drone sweep over cliff villages, sunrise painting the Tyrrhenian Sea.",
-        "5‑12s: Close‑up of a winding road car window, hands on steering, pastel houses slipping by.",
-        "12‑20s: POV from a small boat gliding between Positano’s colorful facades, gentle splash sounds.",
-        "20‑28s: Slow‑motion of a lemon orchard breeze, leaves rustling, a mindful breath inhale.",
-        "28‑35s: Sunset timelapse from Amalfi’s harbor – sky shifting from orange to deep violet.",
-        "35‑45s: Silhouette of a traveler stepping onto a stone terrace, looking out, eyes closed in gratitude.",
-        "45‑60s: Fade to Wanderwithzen logo with on‑screen text: “Find your own cliff‑side calm.”"
-      ]
-    },
-    "cta": "Tap to watch the full journey and book your mindful Amalfi escape today! 🌿✈️",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261124104810594237",
-    "status": "published",
-    "created_at": "2026-11-24T10:48:10.594271+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-24T10:48:16.534248+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132680467311662",
-          "post_id": "1135032983019547_122132680521311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdoJS2BhssfRTcSB_lKRGFT\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Sojourn: Amalfi Coast Cliff Villages",
     "caption": "From Positano’s pastel stairs to Amalfi’s lemon‑scented breezes—watch the magic unfold as we glide the Tyrrhenian Sea and chase sunrise on cliffside lanes. 🌊✨\n\n#AmalfiCoast #Positano #TravelMindfully #WanderwithZen #CoastalAdventure #SunsetChase #Italy",
     "hashtags": "#AmalfiCoast #Positano #TravelMindfully #WanderwithZen #CoastalAdventure #SunsetChase #Italy",
@@ -2740,6 +2682,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Alr2hOshx3wYTyJsN5G9Q5m\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Oasis of the Andes: Huacachina Adventure",
+    "caption": "From the dunes of Ica to the crystal‑blue heart of the desert—watch us chase sunrise, surf sand, and find stillness at Huacachina. 🌅🏜️✨\n\n#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
+    "hashtags": "#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
+    "video_idea": {
+      "shot_list": [
+        "0‑3s: Drone pull‑back over the shimmering oasis at sunrise.",
+        "3‑6s: Close‑up of sand slipping through fingertips on a dune buggy wheel.",
+        "6‑9s: POV of the buggy racing up a towering dune, wind whipping.",
+        "9‑12s: Slow‑motion splash as we glide down the sandboard slope.",
+        "12‑15s: Tranquil shot of the lagoon reflecting sunrise colors, a lone flamingo glides.",
+        "15‑18s: Meditative moment—sitting on a sand dune, breathing in the desert air.",
+        "18‑20s: End frame: smiling traveler holding a reusable water bottle, “Stay curious.”"
+      ],
+      "mood": "Epic sunrise energy blended with serene mindfulness — vibrant, adventurous, yet grounding."
+    },
+    "cta": "Ready to feel the desert’s pulse? Pack your curiosity and join us—click ‘Learn More’ for the ultimate Huacachina guide!",
+    "place": "Huacachina",
+    "image_url": "https://images.pexels.com/photos/17043687/pexels-photo-17043687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261208025000646015",
+    "status": "published",
+    "created_at": "2026-12-08T02:50:00.646053+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-08T02:50:05.958276+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134460295311662",
+          "post_id": "1135032983019547_122134460319311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayd02rXtEU-21d5oi3LAPg8\"}}"
       },
       "x": {
         "status": "skipped",
