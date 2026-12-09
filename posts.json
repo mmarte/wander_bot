@@ -1,61 +1,5 @@
 [
   {
-    "title": "Skye’s Secret Trails: From Cliffs to Fairy Pools",
-    "caption": "Feel the wind on towering sea cliffs, splash into crystal‑clear Fairy Pools, and chase sunrise over the Cuillin ridge—all on Skye’s winding single‑track roads. 🌊🏞️✨\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackAdventure #MindfulTravel #Wanderwithzen #Scotland",
-    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackAdventure #MindfulTravel #Wanderwithzen #Scotland",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over dramatic sea cliffs at golden hour.",
-        "2️⃣ POV drive on a narrow, winding single‑track road with mist curling around the car.",
-        "3️⃣ Slow‑motion splash of water at the Fairy Pools, sunlight dancing on the surface.",
-        "4️⃣ Time‑lapse of sunrise painting the Cuillin ridge in pastel hues.",
-        "5️⃣ Close‑up of boots stepping on mossy stones, a hand tracing ancient rock patterns.",
-        "6️⃣ Sunset silhouette of the ridge, fading to a calm night sky."
-      ],
-      "mood": "Epic yet tranquil – a blend of awe‑inspiring grandeur and mindful serenity."
-    },
-    "cta": "Tap to watch the journey & start planning your own Skye adventure today!",
-    "place": "Isle of Skye",
-    "image_url": "https://images.pexels.com/photos/18777452/pexels-photo-18777452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261125221129556467",
-    "status": "published",
-    "created_at": "2026-11-25T22:11:29.556500+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-25T22:11:35.868093+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132883699311662",
-          "post_id": "1135032983019547_122132883723311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1CHHeYi_WTeEk6jkP2c7tG\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Starlit Silence: Wadi Rum’s Red Dream",
     "caption": "From sunrise over ruby cliffs to midnight whispers with Bedouin fire—experience the desert’s pulse and find your inner calm. 🌌✨\n\n#WadiRum #JordanAdventure #MindfulTravel #DesertStars #BedouinGuides #WanderWithZen",
     "hashtags": "#WadiRum #JordanAdventure #MindfulTravel #DesertStars #BedouinGuides #WanderWithZen",
@@ -2763,6 +2707,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0O1npsx_kIvvKXwNQXSdNY\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Mirror Magic: 4×4 Through the Infinite Salt Sea",
+    "caption": "Step into the world's biggest reflection. From sunrise over endless white to night skies that double as a dreamscape, every turn on the Salar de Uyuni feels like a meditation in motion. 🌍✨\n\n#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #4x4Journey #NatureMirrors #WanderWithZen",
+    "hashtags": "#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #4x4Journey #NatureMirrors #WanderWithZen",
+    "video_idea": {
+      "shot_list": [
+        "1. Drone ascent at sunrise, revealing the endless white horizon and sky‑mirror.",
+        "2. Close‑up of 4×4 wheels kicking up fine salt crystals, slow‑mo dust clouds.",
+        "3. POV from the driver’s seat: steering wheel, hands, reflected clouds above.",
+        "4. Time‑lapse of clouds drifting, turning the flat into a living mirror.",
+        "5. Sunset silhouette of the vehicle against the glowing horizon.",
+        "6. Night‑time star‑trail shot, showing the sky perfectly reflected on the ground."
+      ],
+      "mood": "Calm awe‑inspiring, with a meditative rhythm—soft ambient music swelling into a gentle crescendo at sunset."
+    },
+    "cta": "Ready to chase reflections? 🌟 Pack your spirit, tag a travel buddy, and hit the link to plan your mindful 4×4 escape to Salar de Uyuni today!",
+    "place": "Salar de Uyuni",
+    "image_url": "https://images.pexels.com/photos/36721724/pexels-photo-36721724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261209022714116731",
+    "status": "published",
+    "created_at": "2026-12-09T02:27:14.116768+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-09T02:27:21.476897+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134579125311662",
+          "post_id": "1135032983019547_122134579149311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AduE405zUclsuFlFz_zN_Az\"}}"
       },
       "x": {
         "status": "skipped",
