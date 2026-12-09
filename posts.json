@@ -1,61 +1,5 @@
 [
   {
-    "title": "Starlit Silence: Wadi Rum’s Red Dream",
-    "caption": "From sunrise over ruby cliffs to midnight whispers with Bedouin fire—experience the desert’s pulse and find your inner calm. 🌌✨\n\n#WadiRum #JordanAdventure #MindfulTravel #DesertStars #BedouinGuides #WanderWithZen",
-    "hashtags": "#WadiRum #JordanAdventure #MindfulTravel #DesertStars #BedouinGuides #WanderWithZen",
-    "video_idea": {
-      "mood": "Serene yet awe‑inspiring; warm golden tones at dawn, deep indigo night vibes, gentle ambient soundscape with Bedouin flute and crackling fire.",
-      "shot_list": [
-        "1. Drone sweep over towering red sandstone canyons at sunrise (5‑sec).",
-        "2. Close‑up of a Bedouin guide’s hand pouring tea, steam rising (3‑sec).",
-        "3. Slow‑motion of a traveler stepping onto soft dunes, footprints forming (4‑sec).",
-        "4. Time‑lapse of the sky transitioning from sunset to a galaxy‑filled night (6‑sec).",
-        "5. Campfire circle: lanterns flicker, faces glow, Bedouin storyteller gestures (5‑sec).",
-        "6. Final pull‑back drone shot of the camp under a blanket of stars, caption overlay: “Find your silence.” (5‑sec)"
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to download our 3‑day Wadi Rum mindfulness itinerary and book your guided starlit stay today!",
-    "place": "Wadi Rum",
-    "image_url": "https://images.pexels.com/photos/36721973/pexels-photo-36721973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261126005554852779",
-    "status": "published",
-    "created_at": "2026-11-26T00:55:54.852811+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-26T00:56:00.570938+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122132894841311662",
-          "post_id": "1135032983019547_122132894865311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqtEjQf_jIDvmr63e36_leK\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Starlit Silence: Wadi Rum Awakens",
     "caption": "From ruby canyons to endless dunes, feel the pulse of the desert under a sky that never sleeps. 🌌✨\n\n#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #BedouinNights",
     "hashtags": "#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #BedouinNights",
@@ -2763,6 +2707,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AduE405zUclsuFlFz_zN_Az\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Mirror Earth: 4×4 Journey Across Salar de Uyuni",
+    "caption": "Step into the world's biggest reflection. Watch as our 4×4 glides over the endless salt, where sky and ground become one. 🌌✨ #MindfulAdventure\n\n#SalarDeUyuni #MirrorEarth #WanderWithZen #TravelMindfully #AdventureAwaits #Bolivia",
+    "hashtags": "#SalarDeUyuni #MirrorEarth #WanderWithZen #TravelMindfully #AdventureAwaits #Bolivia",
+    "video_idea": {
+      "shot_list": [
+        "Opening drone sweep: sunrise over the salt flat, horizon blurs into sky.",
+        "Close‑up of tire tracks forming perfect lines on the white expanse.",
+        "POV from the driver’s seat: steering wheel, horizon mirroring the dashboard.",
+        "Slow‑motion splash of a water droplet on the salt, creating a ripple effect.",
+        "Time‑lapse of clouds drifting overhead, mirroring their reflections below.",
+        "Final wide shot pulling back to reveal the 4×4 as a tiny speck in the infinite mirror."
+      ],
+      "mood": "Calm awe with a touch of wanderlust – soft pastel tones, gentle ambient music, and a steady, meditative pace."
+    },
+    "cta": "Tap ‘Learn More’ to discover how you can experience this surreal mirror world and share your own reflective moments with #WanderWithZen!",
+    "place": "Salar de Uyuni",
+    "image_url": "https://images.pexels.com/photos/15716622/pexels-photo-15716622.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261209051322205206",
+    "status": "published",
+    "created_at": "2026-12-09T05:13:22.205252+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-09T05:13:28.630519+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134593945311662",
+          "post_id": "1135032983019547_122134593969311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbPRTJvk2wmdWnTnDSf9iw4\"}}"
       },
       "x": {
         "status": "skipped",
