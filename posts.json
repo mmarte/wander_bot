@@ -1,62 +1,5 @@
 [
   {
-    "title": "Starlit Secrets of Wadi Rum",
-    "caption": "Feel the heartbeat of the red desert 🌵✨— sunrise over towering canyons, Bedouin whispers by the fire, and a galaxy‑filled sky that awakens the soul. Ready for a mindful adventure?\n\n#WadiRum #JordanAdventure #MindfulTravel #DesertDreams #BedouinGuides #StarlitCamping",
-    "hashtags": "#WadiRum #JordanAdventure #MindfulTravel #DesertDreams #BedouinGuides #StarlitCamping",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over crimson dunes at golden hour",
-        "2️⃣ Close‑up of sunrise spilling across sandstone arches",
-        "3️⃣ Hands pouring traditional tea, steam swirling",
-        "4️⃣ Bedouin guide sharing a story around a crackling campfire",
-        "5️⃣ Slow‑motion footprints in sand, boots crunching",
-        "6️⃣ Night‑time timelapse of the Milky Way over the camp",
-        "7️⃣ Wide shot of tents lit by lanterns, silhouettes against stars"
-      ],
-      "mood": "Mystical, serene, and lightly adventurous – a blend of awe‑inspiring landscape and intimate, grounded moments."
-    },
-    "cta": "Tap ‘Learn More’ to join our next mindful trek to Wadi Rum and experience the desert under the stars! 🌌",
-    "place": "Wadi Rum",
-    "image_url": "https://images.pexels.com/photos/36721973/pexels-photo-36721973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261126221020190719",
-    "status": "published",
-    "created_at": "2026-11-26T22:10:20.190751+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-26T22:10:26.634690+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133027723311662",
-          "post_id": "1135032983019547_122133027747311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Asd1yDKefLJNta1A-HEfE_5\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Volcanic Serenity: Lake Atitlán",
     "caption": "Glide across crystal waters, feel the pulse of three towering volcanoes, and let the lake’s calm awaken your wander‑zen spirit. 🌋🚤✨\n\n#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderwithZen",
     "hashtags": "#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderwithZen",
@@ -2765,6 +2708,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2Kjzp_9mZ9y5d0hUSRFYGQ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunrise Over Fairy Chimneys 🌅",
+    "caption": "Float above Cappadocia’s magical valleys as the sun paints the rock‑scapes gold. Feel the wonder, breathe the history, and let the clouds carry your dreams. #WanderWithZen\n\n#Cappadocia #Göreme #HotAirBalloon #TravelDreams #MindfulAdventure #NatureLovers #SunriseMagic #Turkey",
+    "hashtags": "#Cappadocia #Göreme #HotAirBalloon #TravelDreams #MindfulAdventure #NatureLovers #SunriseMagic #Turkey",
+    "video_idea": {
+      "shot_list": [
+        "0-2s: Close‑up of a balloon’s burner igniting, flame flickering.",
+        "3-6s: POV ascent – the balloon lifts, revealing the patchwork of fairy chimneys below.",
+        "7-10s: Wide aerial sweep over Göreme’s sunrise‑kissed valleys, soft pastel light.",
+        "11-13s: Slow‑motion of a lone dove soaring beside the basket, symbolizing freedom.",
+        "14-16s: Ground‑level glimpse of a cave‑carved village waking up – doors opening, tea steaming.",
+        "17-20s: Fade to a tranquil moment: a traveler meditating on the basket’s edge, breath syncing with the wind."
+      ],
+      "mood": "Serene awe‑inspired, gentle yet exhilarating – a mindful invitation to rise above the ordinary."
+    },
+    "cta": "Ready for your own sunrise escape? Click the link to book a balloon ride and share your first‑light experience with #WanderWithZen!",
+    "place": "Cappadocia",
+    "image_url": "https://images.pexels.com/photos/17373456/pexels-photo-17373456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261210064332532186",
+    "status": "published",
+    "created_at": "2026-12-10T06:43:32.532217+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-10T06:43:38.304886+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134712469311662",
+          "post_id": "1135032983019547_122134712493311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeenMv9NSVE5EqwiWYRCLTj\"}}"
       },
       "x": {
         "status": "skipped",
