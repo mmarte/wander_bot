@@ -1,61 +1,5 @@
 [
   {
-    "title": "Volcanic Serenity: Lake Atitlán",
-    "caption": "Glide across crystal waters, feel the pulse of three towering volcanoes, and let the lake’s calm awaken your wander‑zen spirit. 🌋🚤✨\n\n#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderwithZen",
-    "hashtags": "#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderwithZen",
-    "video_idea": {
-      "shotList": [
-        "1️⃣ Drone sweep over the lake at sunrise, capturing the three volcanoes in silhouette.",
-        "2️⃣ Close‑up of a traditional wooden boat pulling away from Panajachel’s pier.",
-        "3️⃣ Slow‑motion pan of the volcanoes reflected on the glass‑like water.",
-        "4️⃣ Quick cut to vibrant market stalls and smiling locals – a burst of color.",
-        "5️⃣ Time‑lapse of the sun setting behind the volcanoes, painting the sky in gold.",
-        "6️⃣ Final serene frame: a traveler seated on the dock, eyes closed, meditating."
-      ],
-      "mood": "Calm, awe‑inspiring, meditative"
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful adventure to Lake Atitlán today!",
-    "place": "Lake Atitlán",
-    "image_url": "https://images.pexels.com/photos/11733097/pexels-photo-11733097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261127005958619725",
-    "status": "published",
-    "created_at": "2026-11-27T00:59:58.619774+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-27T01:00:03.694284+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133037161311662",
-          "post_id": "1135032983019547_122133037185311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASh2empJGe1tC34tc4l8zFr\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Lake Atitlán: Where Volcanoes Meet Serenity",
     "caption": "Sail into the soul‑soothing blue of Lake Atitlán, cradled by three majestic volcanoes. 🌋🚤 Feel the calm, hear the whispers of the wind, and discover why this hidden gem is a mindful adventure must‑see.\n\n#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderWithZen #NatureLovers #BoatTrip",
     "hashtags": "#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #WanderWithZen #NatureLovers #BoatTrip",
@@ -2764,6 +2708,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeenMv9NSVE5EqwiWYRCLTj\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunrise Over Fairy Chimneys 🌅",
+    "caption": "Float above Göreme’s dreamscape as the world awakens. Feel the magic, breathe the wonder.\n\n#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
+    "hashtags": "#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ 2‑sec teaser: balloon envelope inflating against the pre‑dawn sky.",
+        "2️⃣ A rapid lift‑off shot from the basket, rising over the silhouette of fairy chimneys.",
+        "3️⃣ Wide aerial sweep: golden sunrise spilling over Göreme’s cave villages and rock formations.",
+        "4️⃣ Slow‑motion close‑up: sun rays glinting off stone caps, dust particles dancing in the air.",
+        "5️⃣ POV from the basket – gentle breeze, soft ambient music, a whispered mindful affirmation.",
+        "6️⃣ Landing scene: travelers sharing tea on a stone terrace, smiling, with text overlay “Discover your inner horizon.”"
+      ],
+      "mood": "Serene, awe‑inspiring, meditative – a gentle invitation to pause and breathe the landscape."
+    },
+    "cta": "Tap to watch the full journey and book your sunrise balloon adventure today!",
+    "place": "Cappadocia",
+    "image_url": "https://images.pexels.com/photos/6068242/pexels-photo-6068242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261210090804289024",
+    "status": "published",
+    "created_at": "2026-12-10T09:08:04.289065+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-10T09:08:09.389587+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134726815311662",
+          "post_id": "1135032983019547_122134726839311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABqoWNQqIOFKu8tvF83NSmU\"}}"
       },
       "x": {
         "status": "skipped",
