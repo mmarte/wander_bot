@@ -1,61 +1,5 @@
 [
   {
-    "title": "Volcano Reflections: Lake Atitlán Journey",
-    "caption": "Sail into serenity as three mighty volcanoes watch over crystal waters. 🌋✨ #WanderwithZen\n\n#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #NatureLovers #AdventureAwaits",
-    "hashtags": "#LakeAtitlan #Guatemala #VolcanicLake #MindfulTravel #NatureLovers #AdventureAwaits",
-    "video_idea": {
-      "shot_list": [
-        "Drone sunrise sweep over the lake, revealing the trio of volcanoes.",
-        "Close‑up of the wooden boat pushing off from Panajachel’s dock.",
-        "Slow‑motion ripples on the water mirroring the volcanic peaks.",
-        "Footsteps on a volcanic ash trail leading to a hidden viewpoint.",
-        "Vibrant market stalls in Santiago Atitlán – colors, smiles, local crafts.",
-        "Sunset timelapse: volcano silhouettes darkening as the sky glows."
-      ],
-      "mood": "Calm, awe‑inspiring, meditative, with bursts of vibrant local life."
-    },
-    "cta": "Ready to drift? Book your mindful adventure to Lake Atitlán today and let the volcanoes guide your soul.",
-    "place": "Lake Atitlán",
-    "image_url": "https://images.pexels.com/photos/15741038/pexels-photo-15741038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261127093458685361",
-    "status": "published",
-    "created_at": "2026-11-27T09:34:58.685396+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-27T09:35:06.560242+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133077427311662",
-          "post_id": "1135032983019547_122133077451311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV_MVTHs49VTpOzsuFC8UUA\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Volcanic Whisper: A Lake Atitlán Journey",
     "caption": "Sail from Panajachel into the crystal‑blue heart of Guatemala, where three majestic volcanoes cradle a lake of pure calm. 🌋💙 #MindfulTravel\n\n#LakeAtitlan #Guatemala #VolcanoViews #BoatLife #NatureLovers #MindfulAdventure #WanderwithZen",
     "hashtags": "#LakeAtitlan #Guatemala #VolcanoViews #BoatLife #NatureLovers #MindfulAdventure #WanderwithZen",
@@ -2763,6 +2707,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXhTn5X4vqc159W7z53a1o1\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Hallstatt Lakeside Bliss 🌊⛰️",
+    "caption": "From the gentle sway of the ferry to the whisper of alpine breezes—walk with us along Hallstatt’s crystal shore and feel the mountains hug the lake. ✨ #MindfulTravel\n\n#Hallstatt #Austria #LakeLife #Dachstein #TravelMindfully #WanderwithZen #NatureLovers",
+    "hashtags": "#Hallstatt #Austria #LakeLife #Dachstein #TravelMindfully #WanderwithZen #NatureLovers",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Ferry pier arrival – slow‑mo step off the boat, water glistening.",
+        "2️⃣ Barefoot/booted steps tracing the shoreline, sand & pebbles crunch.",
+        "3️⃣ Wide pan up to the towering Dachstein peaks, clouds drifting.",
+        "4️⃣ Close‑up of rippling lake surface reflecting sunrise hues.",
+        "5️⃣ Quick cut to a cozy lakeside café – steaming coffee, local pastry.",
+        "6️⃣ Sunset silhouette: the village lights flicker, mountains mirrored."
+      ],
+      "mood": "Tranquil, awe‑inspiring, and gently meditative – a breath of alpine calm."
+    },
+    "cta": "Tap ‘Learn More’ to add Hallstatt to your mindful adventure bucket list and download our free nature‑breathing guide!",
+    "place": "Hallstatt",
+    "image_url": "https://images.pexels.com/photos/33474414/pexels-photo-33474414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261211062711543308",
+    "status": "published",
+    "created_at": "2026-12-11T06:27:11.543348+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-11T06:27:18.249533+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134823271311662",
+          "post_id": "1135032983019547_122134823295311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ab-E7Hoqe6ctaZ0qvfdZY2x\"}}"
       },
       "x": {
         "status": "skipped",
