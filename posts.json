@@ -1,63 +1,5 @@
 [
   {
-    "title": "Jungle Whisper: Tikal Trek",
-    "caption": "Step into the ancient heartbeat of the Maya—walk through Petén’s emerald canopy, feel the stones rise beneath your feet, and let the jungle’s silence center your soul. 🌿✨\n\n#WanderWithZen #Tikal #MayaMagic #JungleJourney #MindfulTravel #Petén #AdventureAwaits #Guatemala",
-    "hashtags": "#WanderWithZen #Tikal #MayaMagic #JungleJourney #MindfulTravel #Petén #AdventureAwaits #Guatemala",
-    "video_idea": {
-      "mood": "Awe‑filled serenity with a pulse of adventure",
-      "shot_list": [
-        "1️⃣ Drone sweep over the mist‑kissed canopy at sunrise",
-        "2️⃣ Close‑up of boots crunching leaf litter on the trail",
-        "3️⃣ Slow‑motion swing of a hanging vine as the hiker passes",
-        "4️⃣ Reveal of Temple I emerging from the trees (wide‑angle)",
-        "5️⃣ Intimate close‑up of Maya glyphs, water droplets glistening",
-        "6️⃣ Traveler pausing, eyes closed, breathing deeply – mindfulness moment",
-        "7️⃣ Time‑lapse of sunlight filtering through stone arches",
-        "8️⃣ Final frame: hand tracing the ancient steps, map overlay pointing to Tikal"
-      ]
-    },
-    "cta": "Tap ‘Follow’ for the next mindful adventure and drop a 🌿 if you’d trek Tikal’s hidden paths!",
-    "place": "Tikal",
-    "image_url": "https://images.pexels.com/photos/6942679/pexels-photo-6942679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261128002656527004",
-    "status": "published",
-    "created_at": "2026-11-28T00:26:56.527051+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-28T00:27:01.654469+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133198747311662",
-          "post_id": "1135032983019547_122133198777311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQehUeuEpcu7u5kxyAf3Ab5\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Jungle Echoes: Trek to Tikal’s Sunrise",
     "caption": "Step into the ancient heartbeat of the Maya as we hike through Petén’s emerald canopy to watch the sun crown Temple I. Feel the silence, hear the birds, and let the ruins whisper your next adventure. 🌿✨\n\n#Tikal #MayaMagic #PeténJungle #MindfulTravel #WanderwithZen #AdventureAwaits #EcoTrek #Guatemala",
     "hashtags": "#Tikal #MayaMagic #PeténJungle #MindfulTravel #WanderwithZen #AdventureAwaits #EcoTrek #Guatemala",
@@ -2765,6 +2707,64 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAoF1rpsL6OriOxHRKNnFIx\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Hallstatt Whisper: Lakeside Walk",
+    "caption": "From ferry to fairy‑tale—let the mountains echo your heartbeat. 🌊🏔️\n\n#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
+    "hashtags": "#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
+    "video_idea": {
+      "mood": "Serene, awe‑inspiring, meditative",
+      "shot_list": [
+        "1️⃣ Drone rise over Hallstatt, revealing the turquoise lake cradled by Dachstein peaks.",
+        "2️⃣ Close‑up of the ferry dock as a wooden boat glides away, ripples shimmering.",
+        "3️⃣ POV walk: steady‑cam follows footsteps along the stone promenade, hand brushing water.",
+        "4️⃣ Slow‑motion of sunrise light dancing on the lake’s surface, mist lifting.",
+        "5️⃣ Cut to a quiet bench under a linden tree; a journal opens, a pen hovers.",
+        "6️⃣ End frame: panoramic pull‑back to the village lights flickering at dusk."
+      ],
+      "duration": "45‑60 seconds",
+      "audio": "Gentle alpine piano with distant echo of church bells."
+    },
+    "cta": "Tap to explore the full Hallstatt trail and share your own lakeside moment with #WanderWithZen!",
+    "place": "Hallstatt",
+    "image_url": "https://images.pexels.com/photos/12710527/pexels-photo-12710527.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261211104347885750",
+    "status": "published",
+    "created_at": "2026-12-11T10:43:47.885799+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-11T10:43:53.955981+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134873767311662",
+          "post_id": "1135032983019547_122134873791311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXCVfO6Q4U8DSZkTNRruM9E\"}}"
       },
       "x": {
         "status": "skipped",
