@@ -5493,5 +5493,18 @@
       }
     },
     "executed_at": "2026-12-11T16:15:15.971690+00:00"
+  },
+  {
+    "post_id": "reel_20261212",
+    "post_type": "reel",
+    "reel_path": "reels/reel_20261212.mp4",
+    "fb_reel_id": "3377864275748684",
+    "ig_reel_id": null,
+    "status": "published",
+    "errors": {
+      "facebook": null,
+      "instagram": "(#10) Application does not have permission for this action"
+    },
+    "executed_at": "2026-12-12T02:16:29.378980+00:00"
   }
 ]
