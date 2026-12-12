@@ -1,62 +1,5 @@
 [
   {
-    "title": "Turquoise Trails: Discover Semuc Champey",
-    "caption": "From jungle footfall to crystal‑blue cascades – follow our 5‑minute trek to Guatemala’s hidden oasis. 🌿💧 #WanderWithZen\n\n#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
-    "hashtags": "#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Opening aerial drone sweep over the limestone bridge at sunrise.",
-        "2️⃣ Close‑up of feet crunching on the mossy trail, hand‑held POV.",
-        "3️⃣ Slow‑motion splash as a traveler dives into a turquoise pool.",
-        "4️⃣ Underwater glide revealing the river’s emerald floor.",
-        "5️⃣ Wide shot of the cascading waterfalls framing the pools.",
-        "6️⃣ Sunset timelapse over the bridge, silhouettes of hikers.",
-        "7️⃣ Final frame: a peaceful breath‑in, breath‑out moment on a rock edge."
-      ],
-      "mood": "Serene yet adventurous – a blend of awe‑inspiring wonder and mindful presence, with gentle ambient forest sounds and a subtle uplifting acoustic track."
-    },
-    "cta": "Tap ‘Learn More’ to download our free 3‑day eco‑itinerary for Semuc Champey and start planning your mindful escape today!",
-    "place": "Semuc Champey",
-    "image_url": "https://images.pexels.com/photos/23657775/pexels-photo-23657775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261129014537621224",
-    "status": "published",
-    "created_at": "2026-11-29T01:45:37.621261+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-29T01:45:49.832270+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133319263311662",
-          "post_id": "1135032983019547_122133319293311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxyKhJJtccv-6kPKDHJW9Po\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Dreams: Semuc Champey's Hidden Oasis",
     "caption": "Walk through misty jungle, plunge into crystal‑blue pools, and let the river’s roar guide your soul. 🌿💧 #MindfulTravel\n\n#SemucChampey #Guatemala #NatureLovers #AdventureAwaits #TravelMindfully",
     "hashtags": "#SemucChampey #Guatemala #NatureLovers #AdventureAwaits #TravelMindfully",
@@ -2762,6 +2705,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayfv9hUrBiDoA_Rv8z9VQI8\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cliffside Calm: Faroe Islands in 60 Seconds",
+    "caption": "From mist‑kissed sea cliffs to emerald‑topped villages, the Faroe Islands whisper adventure into every breath. 🌊🏡✨\n\n['#WanderWithZen', '#FaroeIslands', '#SeaCliffs', '#GrassRoofs', '#MindfulTravel', '#NorthAtlantic', '#AdventureAwaits'] #Denmark",
+    "hashtags": "['#WanderWithZen', '#FaroeIslands', '#SeaCliffs', '#GrassRoofs', '#MindfulTravel', '#NorthAtlantic', '#AdventureAwaits'] #Denmark",
+    "video_idea": {
+      "shot_list": [
+        "0‑5s: Drone fly‑over of towering sea cliffs at sunrise, waves crashing below.",
+        "5‑12s: Slow push‑in on a pastel‑blue, grass‑roofed cottage perched on a cliff edge.",
+        "12‑20s: POV drive through a winding tunnel, light spilling out into a lush fjord valley.",
+        "20‑30s: Close‑up of wild lupine swaying in the wind, intercut with a gentle tide pool ripple.",
+        "30‑45s: Time‑lapse of clouds racing over the fjord, revealing a hidden waterfall.",
+        "45‑55s: Silhouette of a lone hiker meditating on a cliff rim, breath visible in the cool air.",
+        "55‑60s: Fade to Wanderwithzen logo with a soft echo of sea gulls."
+      ],
+      "mood": "Serene, awe‑inspiring, and quietly contemplative – a mindful escape that feels both grand and intimate."
+    },
+    "cta": "Tap ‘Play’ to feel the North Atlantic breeze, then share your own cliffside calm in the comments! 🌍💙",
+    "place": "Faroe Islands",
+    "image_url": "https://images.pexels.com/photos/5132694/pexels-photo-5132694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261212153112075940",
+    "status": "published",
+    "created_at": "2026-12-12T15:31:12.075990+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-12T15:31:16.938926+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135004477311662",
+          "post_id": "1135032983019547_122135004501311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwEf4tGpqDdkJ8rb9ZIZwDQ\"}}"
       },
       "x": {
         "status": "skipped",
