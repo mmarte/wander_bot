@@ -1,62 +1,5 @@
 [
   {
-    "title": "Tikal Sunrise: Maya Magic on Foot",
-    "caption": "Step into the heart of the jungle and watch ancient pyramids glow at sunrise. 🌅✨ Feel the pulse of the Maya as the mist lifts and the forest awakens. #WanderWithZen #TikalAdventure\n\n#Tikal #Guatemala #MayaRuins #JungleTrek #MindfulTravel #NatureLovers #TravelInspo",
-    "hashtags": "#Tikal #Guatemala #MayaRuins #JungleTrek #MindfulTravel #NatureLovers #TravelInspo",
-    "video_idea": {
-      "mood": "Mystical, reverent, and invigorating – a blend of awe‑inspiring wonder and grounding presence.",
-      "shot_list": [
-        "1️⃣ Opening drone sweep over dense Petén canopy, pulling back to reveal Tikal’s silhouette.",
-        "2️⃣ Close‑up of worn trail shoes crunching leaf litter – the journey begins on foot.",
-        "3️⃣ Time‑lapse of sunrise breaking over Temple I, rays painting the stone gold.",
-        "4️⃣ Slow‑motion of birds taking flight as the jungle awakens.",
-        "5️⃣ Hand‑held walk‑through of stone corridors, fingertips brushing glyphs.",
-        "6️⃣ Quiet moment: traveler seated on a moss‑covered stone, breathing deeply, eyes closed.",
-        "7️⃣ Final wide shot of the explorer standing atop the temple, arms raised, jungle stretching below."
-      ]
-    },
-    "cta": "Ready to walk the ancient path? Click ‘Learn More’ to join our guided Tikal trek and experience the sunrise for yourself! 🌿🚶‍♀️",
-    "place": "Tikal",
-    "image_url": "https://images.pexels.com/photos/34318598/pexels-photo-34318598.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261128204753047231",
-    "status": "published",
-    "created_at": "2026-11-28T20:47:53.047300+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-28T20:47:59.907585+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133300321311662",
-          "post_id": "1135032983019547_122133300357311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A46W69z46ai388Q4XuKuQ_p\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Maya Dawn: Trek to Tikal 🌅",
     "caption": "Feel the pulse of ancient stone as the Petén jungle parts at sunrise. Walk, breathe, and let the ruins whisper their stories. 🌿✨\n\n#Tikal #Guatemala #MayaMagic #JungleJourney #MindfulTravel #WanderWithZen",
     "hashtags": "#Tikal #Guatemala #MayaMagic #JungleJourney #MindfulTravel #WanderWithZen",
@@ -2765,6 +2708,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHLxwRuTmHdN3SMFF7J0iLr\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Fjord & Fjord: Faroe Islands in 60 Seconds",
+    "caption": "From towering sea cliffs to pastel‑hued grass‑roofed villages, the Faroe Islands whisper adventure. 🌊🏞️ Feel the wind, hear the waves, and let your soul roam.\n\n#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoofs #WanderwithZen #Denmark",
+    "hashtags": "#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoofs #WanderwithZen #Denmark",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep over dramatic sea cliffs at sunrise",
+        "Close‑up of waves crashing into basalt rocks",
+        "Tracking shot driving through a tunnel, emerging onto a fjord vista",
+        "Slow‑motion of a traditional grass‑roofed house with wind‑swaying grasses",
+        "Time‑lapse of clouds rolling over the hills",
+        "First‑person POV stepping onto a rocky path, breathing in the salty air"
+      ],
+      "mood": "Calm yet exhilarating – a meditative pulse with bursts of awe‑inspiring wonder."
+    },
+    "cta": "Tap ‘Watch More’ and start planning your mindful escape to the Faroe Islands today!",
+    "place": "Faroe Islands",
+    "image_url": "https://images.pexels.com/photos/5143662/pexels-photo-5143662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261212084217052775",
+    "status": "published",
+    "created_at": "2026-12-12T08:42:17.052813+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-12T08:42:21.693371+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122134968627311662",
+          "post_id": "1135032983019547_122134968651311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALVcwbFkZob8FH5HK6XT8Bi\"}}"
       },
       "x": {
         "status": "skipped",
