@@ -1,62 +1,5 @@
 [
   {
-    "title": "Turquoise Dreams: Semuc Champey's Hidden Oasis",
-    "caption": "Walk through misty jungle, plunge into crystal‑blue pools, and let the river’s roar guide your soul. 🌿💧 #MindfulTravel\n\n#SemucChampey #Guatemala #NatureLovers #AdventureAwaits #TravelMindfully",
-    "hashtags": "#SemucChampey #Guatemala #NatureLovers #AdventureAwaits #TravelMindfully",
-    "video_idea": {
-      "mood": "Serene yet exhilarating – a blend of awe‑inspiring wonder and grounding calm.",
-      "shot_list": [
-        "1️⃣ Drone sweep over the limestone bridge at sunrise, revealing the turquoise cascade.",
-        "2️⃣ Close‑up of water rippling as a hand dips in – slow‑motion splash.",
-        "3️⃣ POV footfall on the mossy jungle trail, leaves brushing the camera.",
-        "4️⃣ Wide shot of hikers emerging onto the natural bridge, arms raised.",
-        "5️⃣ Underwater glimpse of swimmers gliding through the pool’s vivid blues.",
-        "6️⃣ Sunset time‑lapse over the river, colors deepening.",
-        "7️⃣ Final frame: a peaceful moment sitting on a rock, eyes closed, breathing in."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to download our free guide and start planning your mindful adventure to Semuc Champey today!",
-    "place": "Semuc Champey",
-    "image_url": "https://images.pexels.com/photos/6942991/pexels-photo-6942991.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261129083201458871",
-    "status": "published",
-    "created_at": "2026-11-29T08:32:01.458905+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-29T08:32:09.421366+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133359889311662",
-          "post_id": "1135032983019547_122133359919311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Anx20uQuJ0I_lx45gH2HUvc\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Trails: The Magic of Semuc Champey",
     "caption": "Step off the jungle path into a hidden paradise where limestone bridges cradle crystal‑blue pools over the roaring Cahabón. 🌿💙 Feel the rush, breathe the mist, and let nature’s wonder reset your soul.\n\n#SemucChampey #Guatemala #NatureEscape #MindfulTravel #JungleAdventure #TurquoiseWaters",
     "hashtags": "#SemucChampey #Guatemala #NatureEscape #MindfulTravel #JungleAdventure #TurquoiseWaters",
@@ -2762,6 +2705,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwEf4tGpqDdkJ8rb9ZIZwDQ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Milford Sound: From Tunnel to Turquoise",
+    "caption": "🚐💨 After the winding Homer Tunnel, the world opens up to towering cliffs, thundering waterfalls, and crystal‑clear fjord waters. Let the mist kiss your soul and the silence speak to your heart. 🌿✨ #MindfulTravel\n\n#MilfordSound #NewZealand #FjordAdventure #MindfulWander #TravelInspiration #NatureLovers",
+    "hashtags": "#MilfordSound #NewZealand #FjordAdventure #MindfulWander #TravelInspiration #NatureLovers",
+    "video_idea": {
+      "shot_list": [
+        "0-3s: Quick POV of the tunnel exit – sunlight bursts, car headlights fade.",
+        "4-7s: Drone sweep over the fjord’s turquoise water, catching the first waterfall.",
+        "8-12s: Close‑up of water cascading off sheer cliffs, mist glistening.",
+        "13-16s: Slow‑motion of a seagull soaring above the waterline.",
+        "17-20s: On‑deck shot of a cruise boat gliding, passengers breathing in the fresh air.",
+        "21-24s: Hand‑held clip of a traveler (silhouette) meditating on the deck, mountains reflected in the water.",
+        "25-30s: Sunset timelapse – sky shifting from gold to deep purple, cliffs silhouetted."
+      ],
+      "mood": "Serene yet awe‑inspiring, inviting viewers to pause, breathe, and feel the grandeur of nature."
+    },
+    "cta": "Ready for your own fjord meditation? 🌊 Click ‘Learn More’ to discover guided tours and book your mindful escape to Milford Sound today!",
+    "place": "Milford Sound",
+    "image_url": "https://images.pexels.com/photos/698396/pexels-photo-698396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261213050610220394",
+    "status": "published",
+    "created_at": "2026-12-13T05:06:10.220428+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-13T05:06:16.190143+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135075055311662",
+          "post_id": "1135032983019547_122135075079311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_jQhtCCn7FcrlV8TNla78h\"}}"
       },
       "x": {
         "status": "skipped",
