@@ -1,51 +1,5 @@
 [
   {
-    "title": "Hidden Turquoise Oasis: Semuc Champey",
-    "caption": "Journey through the emerald jungle to a natural limestone bridge of crystal pools. Feel the cool splash, hear the river, and let wonder awaken your spirit. 🌿💙\n\n#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
-    "hashtags": "#SemucChampey #Guatemala #NatureLovers #MindfulTravel #JungleAdventure #TravelInspo",
-    "video_idea": "• Opening aerial drone sweep over the turquoise pools at sunrise\n• Close‑up of water rippling over the limestone steps\n• POV trek: handheld shot navigating the dense jungle trail, boots crunching leaves\n• Slow‑motion dip: a hand breaking the surface, droplets glistening\n• Wide shot of the Cahabón River roaring below the natural bridge\n• Sunset timelapse as the pools reflect golden light\nMood: serene, awe‑inspiring, meditative with a subtle pulse of adventure.",
-    "cta": "Ready to chase the magic? Pack your backpack, tag a travel buddy, and share your own Semuc Champey moments with #WanderwithZen!",
-    "place": "Semuc Champey",
-    "image_url": "https://images.pexels.com/photos/31811966/pexels-photo-31811966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261129230334529322",
-    "status": "published",
-    "created_at": "2026-11-29T23:03:34.529354+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-29T23:03:39.657992+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133434739311662",
-          "post_id": "1135032983019547_122133434763311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxbH6ofRJlPrGBcVjZgREx-\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cobbled Charms Under Agua's Gaze",
     "caption": "Stroll Antigua’s pastel streets, breathe the volcano’s calm, and let every step whisper history. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
     "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
@@ -2762,6 +2716,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Afl_HRKYNNkn_wcmNDBb9Dd\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Milford Sound: Fjord of Whispering Waterfalls 🌊",
+    "caption": "From the darkness of Homer Tunnel to the luminous cliffs of Milford Sound—watch nature’s masterpiece unfold in just 45 seconds. Breathe in the mist, feel the awe, and let your wanderlust rise.\n\n#MilfordSound #NZAdventure #MindfulTravel #WaterfallWonders #FjordLife #TravelInspiration #NewZealand",
+    "hashtags": "#MilfordSound #NZAdventure #MindfulTravel #WaterfallWonders #FjordLife #TravelInspiration #NewZealand",
+    "video_idea": "Shot 1: Drone swoop over sheer cliffs as sunrise paints the fjord in gold.  Shot 2: Quick cut inside Homer Tunnel—headlights flicker, rhythmic hum.  Shot 3: Slow‑motion close‑up of cascading waterfalls, mist catching the light.  Shot 4: Small cruise boat gliding, passengers in quiet meditation, gentle piano overlay.  Shot 5: Wide panoramic reveal from the deck at golden hour, clouds drifting over the water.  Mood: Awe‑inspiring, tranquil, meditative with a soft ambient soundscape.",
+    "cta": "Tap ‘Learn More’ to download our free Mindful‑Travel Guide for Milford Sound and start planning your soul‑renewing adventure today!",
+    "place": "Milford Sound",
+    "image_url": "https://images.pexels.com/photos/237260/pexels-photo-237260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261213085707142970",
+    "status": "published",
+    "created_at": "2026-12-13T08:57:07.143008+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-13T08:57:12.132679+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135093205311662",
+          "post_id": "1135032983019547_122135093229311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1DZRXgOJCiCJgMtkCmgcq1\"}}"
       },
       "x": {
         "status": "skipped",
