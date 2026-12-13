@@ -1,61 +1,5 @@
 [
   {
-    "title": "Cobbled Charms Under Agua's Gaze",
-    "caption": "Stroll Antigua’s pastel streets, breathe the volcano’s calm, and let every step whisper history. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
-    "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
-    "video_idea": {
-      "mood": "tranquil yet awe‑inspiring, inviting viewers to pause and feel the pulse of the city",
-      "shot_list": [
-        "1️⃣ Drone sweep over Agua volcano at sunrise, golden light spilling over rooftops",
-        "2️⃣ Close‑up of weathered cobblestones as feet (barefoot or simple sandals) gently step forward",
-        "3️⃣ Slow pan across colorful colonial facades, balconies blooming with bougainvillea",
-        "4️⃣ Quick cut to a local market stall – fresh fruit, fragrant coffee beans, smiling vendor",
-        "5️⃣ Time‑lapse of a street lantern flickering as dusk settles, candles lighting a quiet courtyard",
-        "6️⃣ Final wide shot: the city nestled in the volcano’s shadow, caption overlay: “Find your mindful adventure.”"
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful escape to Antigua today!",
-    "place": "Antigua Guatemala",
-    "image_url": "https://images.pexels.com/photos/36041796/pexels-photo-36041796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261130021932804823",
-    "status": "published",
-    "created_at": "2026-11-30T02:19:32.804882+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-11-30T02:19:39.525837+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133450015311662",
-          "post_id": "1135032983019547_122133450039311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG-rj8gfQTXIKHqZ2acuhOj\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cobbled Charms Under the Volcano",
     "caption": "Step into Antigua’s pastel streets, feel the heartbeat of centuries, and let the volcano’s whisper guide your soul. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
     "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
@@ -2762,6 +2706,65 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1DZRXgOJCiCJgMtkCmgcq1\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Fjord Whisper: From Tunnel to Tide",
+    "caption": "Drive through the dark heart of Homer Tunnel, then let Milford Sound’s waterfalls and cliffs awaken your senses. 🌊✨\n\n#MilfordSound #FjordLife #MindfulTravel #WanderWithZen #NZAdventure #NewZealand",
+    "hashtags": "#MilfordSound #FjordLife #MindfulTravel #WanderWithZen #NZAdventure #NewZealand",
+    "video_idea": {
+      "mood": "Awe‑inspiring, serene, meditative",
+      "shot_list": [
+        "1️⃣ POV: headlights entering the dim Homer Tunnel, subtle ambient music building.",
+        "2️⃣ Burst: Sunlight bursts as the tunnel opens, revealing the mist‑kissed fjord.",
+        "3️⃣ Slow‑motion: Waterfalls cascading over sheer cliffs, droplets sparkling.",
+        "4️⃣ Wide pan: Majestic cliffs framing the turquoise water, gentle drone fly‑over.",
+        "5️⃣ Close‑up: Hand trailing water on a kayak paddle, echoing a mindful breath.",
+        "6️⃣ Time‑lapse: Clouds racing over the fjord at sunrise, golden light reflecting.",
+        "7️⃣ Final frame: Traveler seated on a rock, eyes closed, inhaling – caption overlay “Breathe in the wonder.”"
+      ],
+      "audio": "Soft ambient tones with a subtle heartbeat rhythm, ending with a single chime.",
+      "duration": "30‑45 seconds (optimized for Facebook Reels)"
+    },
+    "cta": "Tap ‘Learn More’ to start your mindful Milford Sound adventure and share your own fjord moments below! 🌍",
+    "place": "Milford Sound",
+    "image_url": "https://images.pexels.com/photos/698396/pexels-photo-698396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261213141857776040",
+    "status": "published",
+    "created_at": "2026-12-13T14:18:57.776084+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-13T14:19:01.846697+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135118543311662",
+          "post_id": "1135032983019547_122135118567311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZK_kpkqwft8P7PyQ1XasLk\"}}"
       },
       "x": {
         "status": "skipped",
