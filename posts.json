@@ -1,61 +1,5 @@
 [
   {
-    "title": "Sunrise at the Lost City 🌄",
-    "caption": "From the rumble of the train to the whisper of ancient stones—feel the pulse of the Andes and let Machu Picchu awaken your wander‑soul. 🌿✈️\n\n#MachuPicchu #IncaMagic #AndeanAdventure #MindfulTravel #WanderWithZen #SunriseVibes #Peru",
-    "hashtags": "#MachuPicchu #IncaMagic #AndeanAdventure #MindfulTravel #WanderWithZen #SunriseVibes #Peru",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Quick timelapse of the train winding through cloud‑kissed valleys to Aguas Calientes (5 sec).",
-        "2️⃣ Close‑up of bus wheels climbing the steep road, dust swirling (3 sec).",
-        "3️⃣ Drone sweep over the mist‑shrouded ruins as the first light breaks (6 sec).",
-        "4️⃣ Hand‑held walk‑through of stone pathways, fingertips brushing ancient walls (4 sec).",
-        "5️⃣ Slow‑motion of sunrise rays hitting the Temple of the Sun, birds taking flight (5 sec).",
-        "6️⃣ Final wide shot of the explorer (you) sitting on a stone, breathing deeply, eyes closed (4 sec)."
-      ],
-      "mood": "Calm awe with a burst of exhilaration – soft ambient music builds to an uplifting crescendo as the sun rises."
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful pilgrimage to Machu Picchu today!",
-    "place": "Machu Picchu",
-    "image_url": "https://images.pexels.com/photos/14117757/pexels-photo-14117757.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261201033654274858",
-    "status": "published",
-    "created_at": "2026-12-01T03:36:54.274901+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-01T03:37:00.501293+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133566685311662",
-          "post_id": "1135032983019547_122133566709311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG47RDvcz0_2NX2s_ck6xAn\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Machu Picchu Sunrise: Inca Magic on the Move",
     "caption": "From the rhythmic click of the train to the mist‑kissed summit, watch the journey that awakens the soul. 🌄🚂 #WanderWithZen\n\n#MachuPicchu #IncaTrail #TravelPeru #MindfulAdventure #NatureLovers #ExploreAndBreathe #Peru",
     "hashtags": "#MachuPicchu #IncaTrail #TravelPeru #MindfulAdventure #NatureLovers #ExploreAndBreathe #Peru",
@@ -2768,6 +2712,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-vDNDIyZzp1yOwdobJTEBb\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Jeju’s Volcanic Heartbeat 🌋",
+    "caption": "From sunrise on Hallasan’s summit to hidden lava tubes and misty waterfalls—experience Jeju’s wild, mindful rhythm in 60 seconds. 🌿✨\n\n#JejuIsland #Hallasan #LavaTubeAdventure #MindfulTravel #NatureLovers #TravelInspo #WanderWithZen #SouthKorea",
+    "hashtags": "#JejuIsland #Hallasan #LavaTubeAdventure #MindfulTravel #NatureLovers #TravelInspo #WanderWithZen #SouthKorea",
+    "video_idea": {
+      "mood": "Calm‑yet‑invigorating, with a touch of awe‑inspired wonder",
+      "shot_list": [
+        "1️⃣ Drone sweep over the emerald coastline at golden hour",
+        "2️⃣ Close‑up of sunrise breaking over Hallasan’s peak",
+        "3️⃣ Steadicam glide through the cool, glowing interior of Manjanggul Lava Tube",
+        "4️⃣ Slow‑motion splash of Cheonjiyeon waterfall with mist catching the light",
+        "5️⃣ POV footstep shots on the coastal road, wind in hair, seashells on the path",
+        "6️⃣ Final wide‑angle sunset over the island’s volcanic silhouette, text overlay: \"Breathe. Explore. Return renewed.\""
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to download the mindful Jeju trail guide and start planning your soul‑refreshing adventure today!",
+    "place": "Jeju Island",
+    "image_url": "https://images.pexels.com/photos/34350262/pexels-photo-34350262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261214091525239880",
+    "status": "published",
+    "created_at": "2026-12-14T09:15:25.239921+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-14T09:15:29.913048+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135181789311662",
+          "post_id": "1135032983019547_122135181813311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMFSyb_bonjBA9Jw-8YcjG7\"}}"
       },
       "x": {
         "status": "skipped",
