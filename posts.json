@@ -1,62 +1,5 @@
 [
   {
-    "title": "Idea #1 – Patagonia’s Granite Guardians",
-    "caption": "From sunrise over turquoise lagoons to the thunderous echo of the W Trek, Torres del Paine reminds us that adventure is a meditation. 🌄✨ #MindfulWander\n\n['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
-    "hashtags": "['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep: early morning light gliding over the turquoise waters of Lago Pehoé with the towers reflected.",
-        "2️⃣ Close‑up: mist curling around the iconic granite peaks as the sun peeks over.",
-        "3️⃣ POV hike: boots on the trail, hands gripping a wooden staff, breath visible in the crisp air.",
-        "4️⃣ Slow‑motion: hikers pausing at the “Base of the Towers” viewpoint, arms raised in awe.",
-        "5️⃣ Detail: a wildflower nodding beside a crystal‑clear stream.",
-        "6️⃣ Sunset timelapse: the sky shifting from gold to violet, towers silhouetted.",
-        "7️⃣ Campfire glow: a quiet moment of meditation, lantern light flickering."
-      ],
-      "mood": "A blend of awe‑inspiring grandeur and serene mindfulness – crisp, contemplative, and uplifting."
-    },
-    "cta": "Ready to feel the pulse of Patagonia? 🌎✨ Tap ‘Follow’ for more mindful adventures and share your own Torres story in the comments!",
-    "place": "Torres del Paine",
-    "image_url": "https://images.pexels.com/photos/33149705/pexels-photo-33149705.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261202113811745170",
-    "status": "published",
-    "created_at": "2026-12-02T11:38:11.745203+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-02T11:38:15.679907+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133779343311662",
-          "post_id": "1135032983019547_122133779367311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AamsDDmNmIAiIWp5FTdWID8\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Torres del Paine: Touch the Sky on the W Trek",
     "caption": "From sunrise over the iconic granite towers to the mirror‑still turquoise waters of Lake Pehoé, feel every step of Patagonia’s wild heart. 🌄💙\n\n#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #AdventureAwaits #Chile",
     "hashtags": "#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #AdventureAwaits #Chile",
@@ -2766,6 +2709,61 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6bpSYnq9LEV9Rh1n9uY5qg\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Dream: Bora Bora’s Hidden Lagoon",
+    "caption": "From Vaitape’s dock to the heart of the lagoon, watch Mount Otemanu rise in turquoise splendor. 🌊✨\n\n#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulAdventure #WanderWithZen #FrenchPolynesia",
+    "hashtags": "#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulAdventure #WanderWithZen #FrenchPolynesia",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone lift‑off over Vaitape at sunrise, revealing the calm harbor.",
+        "2️⃣ Close‑up of the wooden boat skimming crystal‑blue water.",
+        "3️⃣ POV glide toward Mount Otemanu, gentle waves lapping the hull.",
+        "4️⃣ Aerial 360° sweep around the lagoon, catching coral reefs and reflections.",
+        "5️⃣ Sunset silhouette of Mount Otemanu, soft pastel sky and whispering breeze."
+      ],
+      "mood": "Serene, awe‑inspiring, meditative – a gentle invitation to breathe with the sea."
+    },
+    "cta": "Ready to drift into bliss? Book your mindful escape now and tag @Wanderwithzen on your journey!",
+    "place": "Bora Bora",
+    "image_url": "https://images.pexels.com/photos/1536428/pexels-photo-1536428.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261215151136960476",
+    "status": "published",
+    "created_at": "2026-12-15T15:11:36.960516+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-15T15:11:43.128366+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135333493311662",
+          "post_id": "1135032983019547_122135333517311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6oVktoIbC0ZQdeeNylbYct\"}}"
       },
       "x": {
         "status": "skipped",
