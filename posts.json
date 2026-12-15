@@ -1,62 +1,5 @@
 [
   {
-    "title": "Rise with the Sun at Machu Picchu 🌄",
-    "caption": "From the rhythmic click of the train to the whisper of clouds over ancient stone—let the Andes awaken your spirit. 🌿✨\n\n#MachuPicchu #IncaAdventure #MindfulTravel #WanderWithZen #AndesMagic #TravelInspiration #Peru",
-    "hashtags": "#MachuPicchu #IncaAdventure #MindfulTravel #WanderWithZen #AndesMagic #TravelInspiration #Peru",
-    "video_idea": {
-      "mood": "Serene, awe‑inspiring, meditative",
-      "shot_list": [
-        "1️⃣ Drone sweep over mist‑shrouded Andes at sunrise.",
-        "2️⃣ Close‑up of train wheels rattling into Aguas Calientes.",
-        "3️⃣ Time‑lapse of the winding road bus climbing the mountain.",
-        "4️⃣ Footsteps on stone steps, breath visible in cool air.",
-        "5️⃣ Slow pan across sunrise over the citadel as clouds part.",
-        "6️⃣ Quiet moment: traveler seated on a stone, eyes closed, sunrise glow on the face.",
-        "7️⃣ Closing aerial pull‑back revealing the full Inca citadel."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to download our FREE mindful‑travel guide to Machu Picchu and start your soul‑ful adventure today!",
-    "place": "Machu Picchu",
-    "image_url": "https://images.pexels.com/photos/36459302/pexels-photo-36459302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261201171308209522",
-    "status": "published",
-    "created_at": "2026-12-01T17:13:08.209560+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-01T17:13:13.848027+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133643329311662",
-          "post_id": "1135032983019547_122133643353311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A93HIIiqZRN1n5fiI8gia7u\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Idea #1 – Patagonia’s Granite Guardians",
     "caption": "From sunrise over turquoise lagoons to the thunderous echo of the W Trek, Torres del Paine reminds us that adventure is a meditation. 🌄✨ #MindfulWander\n\n['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
     "hashtags": "['#TorresDelPaine', '#Patagonia', '#W_Trek', '#GraniteTowers', '#TravelMindfully', '#NatureLovers', '#AdventureAwaits'] #Chile",
@@ -2766,6 +2709,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Az4KmsZHt-jUFZQEjmXY7Xp\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Bora Bora Bliss: From Vaitape to Turquoise Dreams",
+    "caption": "Sail from Vaitape and let the turquoise lagoon cradle you around majestic Mount Otemanu. 🌊✨ Feel the calm, breathe the sea‑air, and discover why this island is pure mindful adventure. #WanderWithZen\n\n#BoraBora #TurquoiseLagoon #MindfulTravel #IslandEscape #NatureLovers #WanderWithZen #FrenchPolynesia",
+    "hashtags": "#BoraBora #TurquoiseLagoon #MindfulTravel #IslandEscape #NatureLovers #WanderWithZen #FrenchPolynesia",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone lift‑off over Vaitape harbor at sunrise – reveal the island’s outline.",
+        "2️⃣ Close‑up of a wooden boat cutting through crystal‑clear water, oars in rhythm.",
+        "3️⃣ POV glide past vibrant coral reefs; fish flash by.",
+        "4️⃣ Slow‑motion pan of the turquoise lagoon reflecting Mount Otemanu’s peak.",
+        "5️⃣ Silhouette of a traveler seated cross‑legged on the deck, eyes closed, meditating.",
+        "6️⃣ Time‑lapse of the sun sinking, painting the water gold‑orange.",
+        "7️⃣ Final frame: Wanderwithzen logo with a subtle wave animation."
+      ],
+      "mood": "Serene, awe‑inspiring, mindful – a gentle invitation to pause and breathe."
+    },
+    "cta": "Tap ‘Learn More’ to start planning your mindful escape to Bora Bora today! 🌺",
+    "place": "Bora Bora",
+    "image_url": "https://images.pexels.com/photos/13828736/pexels-photo-13828736.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261215131614523552",
+    "status": "published",
+    "created_at": "2026-12-15T13:16:14.523578+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-15T13:16:21.944841+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135325555311662",
+          "post_id": "1135032983019547_122135325585311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6bpSYnq9LEV9Rh1n9uY5qg\"}}"
       },
       "x": {
         "status": "skipped",
