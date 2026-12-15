@@ -5921,5 +5921,11 @@
       }
     },
     "executed_at": "2026-12-14T15:28:01.797186+00:00"
+  },
+  {
+    "post_id": "reel_20261215",
+    "status": "failed",
+    "error": "Step 4 MoviePy assembly failed: OSError: Error in file reels/reel_20261215_audio.wav, Accessing time t=49.40-49.45 seconds, with clip duration=49 seconds, ",
+    "executed_at": "2026-12-15T06:13:14.147581+00:00"
   }
 ]
