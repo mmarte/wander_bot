@@ -1,62 +1,5 @@
 [
   {
-    "title": "Granite Guardians: A W‑Trek Tale",
-    "caption": "From sunrise over turquoise lakes to the thunderous applause of the Torres, every step whispers ‘wander’. 🌄✨\n\n#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #WanderWithZen #Chile",
-    "hashtags": "#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #WanderWithZen #Chile",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep at sunrise over Lake Pehoé, catching the mirror‑like turquoise surface.",
-        "Close‑up of water ripples reflecting the looming granite towers.",
-        "Hiker’s hands tightening boots, a breath of anticipation.",
-        "Panoramic reveal of the three iconic Torres rising against a crisp blue sky.",
-        "Time‑lapse of clouds racing over the peaks, underscoring the trek’s rhythm.",
-        "Slow‑motion pause at a vista – a mindful moment of silence, eyes fixed on the horizon.",
-        "Golden‑hour glow as the sun dips, casting warm light on the stone monoliths."
-      ],
-      "mood": "Epic yet contemplative – a pulse of awe blended with serene mindfulness."
-    },
-    "cta": "Ready to answer the call? Pack your spirit, lace up, and share your dream Patagonia moment below! 🌍✨",
-    "place": "Torres del Paine",
-    "image_url": "https://images.pexels.com/photos/7499997/pexels-photo-7499997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261202223522213568",
-    "status": "published",
-    "created_at": "2026-12-02T22:35:22.213604+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-02T22:35:27.106073+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133823977311662",
-          "post_id": "1135032983019547_122133824001311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5ZmWp4GKB_62_UGecSmgF_\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Trails: Icefields Parkway Adventure",
     "caption": "From emerald waters to sky‑piercing peaks, discover why Banff’s Icefields Parkway is the soul‑soothing road trip you’ve been dreaming of. 🌲🚗💙\n\n#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
     "hashtags": "#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
@@ -2778,6 +2721,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASueZSLvOJRcuD5-Oi62EMv\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Blue Whisper: A Day in Chefchaouen",
+    "caption": "Stroll the sapphire streets of Chefchaouen, where every corner hums a calming melody of color and culture. 🌿💙 #MindfulTravel\n\n#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #Morocco",
+    "hashtags": "#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #Morocco",
+    "video_idea": {
+      "mood": "Serene, reflective, uplifting",
+      "shot_list": [
+        "Opening drone sweep over the blue rooftops at sunrise",
+        "Close‑up of a hand tracing a hand‑painted door",
+        "Slow‑motion walk through winding alleys, sun filtering through arches",
+        "Local artisan pouring mint tea, steam swirling in the cool air",
+        "Panoramic view from the Kasbah overlooking the town",
+        "Sunset fade‑out with a gentle guitar strum"
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to explore our mindful adventure package in Chefchaouen and book your serene escape today!",
+    "place": "Chefchaouen",
+    "image_url": "https://images.pexels.com/photos/34679946/pexels-photo-34679946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261216075800172682",
+    "status": "published",
+    "created_at": "2026-12-16T07:58:00.172710+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-16T07:58:04.974407+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135404317311662",
+          "post_id": "1135032983019547_122135404341311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AB17XeGySFdvEjVXGh2gmf6\"}}"
       },
       "x": {
         "status": "skipped",
