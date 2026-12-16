@@ -859,7 +859,12 @@ def assemble_reel(audio_path: str, video_urls: list, output_path: str, hook_text
         TARGET_W, TARGET_H = 1080, 1920
 
         narration_audio = AudioFileClip(audio_path)
-        duration = narration_audio.duration + 1.0
+        # Do NOT add +1.0 here: that sets video/narration duration 1s
+        # past the wav itself, and MoviePy fails reading audio past EOF
+        # (2026-12-08: t=53.35-53.40, clip duration=53 seconds; same
+        # failure rock_bot hit 2026-10-25 and already fixed this way).
+        # Video length must never exceed the narration file length.
+        duration = narration_audio.duration
         print(f"  Narration duration: {duration:.1f}s")
 
         # Download clips to a permanent temp folder (avoids Windows file-locking issue)
@@ -921,7 +926,11 @@ def assemble_reel(audio_path: str, video_urls: list, output_path: str, hook_text
         if video.audio is not None:
             print("  Using actual clip audio with narration overlay.")
             clip_audio = video.audio.volumex(0.65)
-            narration = narration_audio.volumex(1.0).set_duration(video.duration)
+            # Cap narration at its real length: extending an AudioFileClip
+            # beyond its file length makes MoviePy read past EOF.
+            narration = narration_audio.volumex(1.0).set_duration(
+                min(video.duration, narration_audio.duration)
+            )
             mixed_audio = CompositeAudioClip([clip_audio, narration])
             mixed_audio = mixed_audio.set_duration(video.duration)
             video = video.set_audio(mixed_audio)
