@@ -1,62 +1,5 @@
 [
   {
-    "title": "Icefields Parkway: A Turquoise Dream",
-    "caption": "From emerald glacial lakes to sky‑piercing peaks, feel the pulse of the Rockies in 60 seconds. 🌲✨\n\n#Banff #IcefieldsParkway #TravelMindfully #NatureLovers #WanderwithZen #BanffNationalPark #Canada",
-    "hashtags": "#Banff #IcefieldsParkway #TravelMindfully #NatureLovers #WanderwithZen #BanffNationalPark #Canada",
-    "video_idea": {
-      "shot_list": [
-        "0-5s: Drone sweep over Lake Louise’s turquoise surface at sunrise.",
-        "5-10s: Close‑up of water ripples reflecting the surrounding peaks.",
-        "10-20s: Time‑lapse of clouds racing over the Icefields Parkway road.",
-        "20-30s: POV driving clip—hand on wheel, mountains rushing by.",
-        "30-40s: Hiker pausing at Bow Lake, breathing in the fresh air (slow‑motion).",
-        "40-50s: Quick cut of wildlife (e.g., a elk or marmot) near the trail.",
-        "50-60s: Sunset glow over Peyto Lake, fade to WanderwithZen logo."
-      ],
-      "mood": "Serene, awe‑inspiring, mindful – a gentle invitation to pause and explore."
-    },
-    "cta": "Tap the link to start planning your mindful adventure to Banff today! 🌄",
-    "place": "Banff National Park",
-    "image_url": "https://images.pexels.com/photos/13579476/pexels-photo-13579476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261203184320790508",
-    "status": "published",
-    "created_at": "2026-12-03T18:43:20.790541+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-03T18:43:27.058306+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133935235311662",
-          "post_id": "1135032983019547_122133935259311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYYfeQFREbETqlAX1s9D08_\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Ride the Icefields Parkway: Turquoise Dreams 🌊🏔️",
     "caption": "From the emerald waters of Peyto Lake to the soaring peaks of the Rockies, every turn on the Icefields Parkway is a breath of pure wonder. 🌲✨ #MindfulTravel\n\n['#BanffNationalPark', '#IcefieldsParkway', '#TurquoiseLakes', '#RockyMountains', '#TravelMindfully', '#WanderWithZen'] #Canada",
     "hashtags": "['#BanffNationalPark', '#IcefieldsParkway', '#TurquoiseLakes', '#RockyMountains', '#TravelMindfully', '#WanderWithZen'] #Canada",
@@ -2786,6 +2729,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEDQmPXJog6AsW_A1ldZxBG\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Blue Bliss: Wandering Chefchaouen",
+    "caption": "Step into a dream of cobalt lanes and mountain whispers. 🌿💙 Let the rhythm of the Rif guide your breath and your heart.\n\n#Chefchaouen #BlueCity #MindfulTravel #WanderwithZen #RifMountains #TravelInspo #Morocco",
+    "hashtags": "#Chefchaouen #BlueCity #MindfulTravel #WanderwithZen #RifMountains #TravelInspo #Morocco",
+    "video_idea": {
+      "mood": "Serene yet uplifting – pastel blues, soft ambient sounds, gentle acoustic guitar.",
+      "shots": [
+        "1️⃣ Drone sweep over the turquoise rooftops at sunrise.",
+        "2️⃣ Slow‑motion glide through a winding blue alley, sunlit dust motes dancing.",
+        "3️⃣ Close‑up of a hand tracing the intricate tilework on a doorway.",
+        "4️⃣ Quick cut to a local tea ceremony, steam swirling like clouds.",
+        "5️⃣ POV of strolling up to the panoramic view from the Kasbah, revealing the Rif mountains.",
+        "6️⃣ End with a lingering shot of a sunset‑kissed blue wall, text overlay: “Find your calm in every color.”"
+      ]
+    },
+    "cta": "Tap ‘Play’ to wander with us, then share your own blue‑hued moments in the comments! 🌍💙",
+    "place": "Chefchaouen",
+    "image_url": "https://images.pexels.com/photos/1321989/pexels-photo-1321989.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261216121244521452",
+    "status": "published",
+    "created_at": "2026-12-16T12:12:44.521500+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-16T12:12:49.567686+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135420553311662",
+          "post_id": "1135032983019547_122135420577311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxHvu0RNaYQDxS9yJG0xNg4\"}}"
       },
       "x": {
         "status": "skipped",
