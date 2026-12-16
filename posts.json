@@ -1,66 +1,5 @@
 [
   {
-    "title": "Turquoise Trails: Plitvice Lakes in 60 Seconds",
-    "caption": "Step onto the boardwalks where water whispers and waterfalls dance. 🌊✨ Let nature's rhythm guide your next mindful adventure.\n\n#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WanderWithZen",
-    "hashtags": "#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WanderWithZen",
-    "video_idea": {
-      "mood": "Serene, awe‑inspiring, meditative, uplifting",
-      "shot_list": [
-        "0-3s: Drone swoop over the terraced lakes at sunrise, revealing turquoise layers.",
-        "4-8s: Close‑up of crystal‑clear water flowing over limestone, catching sunlight.",
-        "9-13s: Slow‑motion of mist from a cascading waterfall, sound of gentle rush.",
-        "14-18s: Footsteps on the wooden boardwalk, perspective from behind, inviting the viewer forward.",
-        "19-23s: Pan up to a rainbow forming in the waterfall spray.",
-        "24-30s: Wide shot of the entire cascade system with a soft, ambient soundtrack.",
-        "31-35s: Quiet moment: a traveler pauses, takes a deep breath, and smiles.",
-        "36-40s: Time‑lapse of clouds drifting over the lake, emphasizing timelessness.",
-        "41-45s: Hand reaching out to touch the water’s edge, symbolizing connection.",
-        "46-50s: Sunset glow reflecting on the lakes, golden hues blending with turquoise.",
-        "51-60s: Fade to Wanderwithzen logo with overlay text: \"Find your flow at Plitvice\"."
-      ]
-    },
-    "cta": "Tap 'Learn More' to discover how to plan your own soul‑soothing trek to Plitvice Lakes!",
-    "place": "Plitvice Lakes",
-    "image_url": "https://images.pexels.com/photos/28797493/pexels-photo-28797493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261204015444889134",
-    "status": "published",
-    "created_at": "2026-12-04T01:54:44.889171+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-04T01:54:48.990155+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122133962721311662",
-          "post_id": "1135032983019547_122133962745311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKw4SI75kZn970wxAbD2mjw\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Trails: Plitvice Lakes Unveiled",
     "caption": "Step onto the whispering boardwalks where waterfalls sing and turquoise pools mirror the sky. 🌿💧\n\n#PlitviceLakes #CroatiaAdventure #NatureTherapy #MindfulWander #TravelWithZen",
     "hashtags": "#PlitviceLakes #CroatiaAdventure #NatureTherapy #MindfulWander #TravelWithZen",
@@ -2784,6 +2723,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgyrEu7-ENKg5uyb6v1drCX\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Blue Dreams in Chefchaouen 🌿💙",
+    "caption": "Step into the living watercolor of Chefchaouen’s blue alleys. Feel the mountain breeze, hear the gentle hum of locals, and let every shade remind you to breathe deeper. 🌍✨ #WanderWithZen\n\n#Chefchaouen #BlueCity #RifMountains #MindfulTravel #NatureLovers #ExploreMorocco #TravelInspiration #Morocco",
+    "hashtags": "#Chefchaouen #BlueCity #RifMountains #MindfulTravel #NatureLovers #ExploreMorocco #TravelInspiration #Morocco",
+    "video_idea": {
+      "mood": "Calm yet uplifting – a blend of serene blues and soft ambient sounds.",
+      "shot_list": [
+        "1. Opening drone sweep over the Rif mountains, descending into the blue‑washed town.",
+        "2. Close‑up of a hand brushing past a sun‑worn blue door, revealing intricate tilework.",
+        "3. Slow‑motion walk through a winding alley, sunlight filtering through blue walls.",
+        "4. Quick cut to a local tea stall – steam rising, a friendly smile exchanged.",
+        "5. Time‑lapse of clouds drifting over the town at golden hour, the blues deepening.",
+        "6. Final wide shot from a hilltop, the town a splash of blue against the horizon."
+      ],
+      "duration": "30‑45 seconds"
+    },
+    "cta": "Ready to paint your own adventure? Click ‘Learn More’ for a guided mindfulness trek in Chefchaouen and book your blue‑hued escape today!",
+    "place": "Chefchaouen",
+    "image_url": "https://images.pexels.com/photos/5472518/pexels-photo-5472518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261216232444657025",
+    "status": "published",
+    "created_at": "2026-12-16T23:24:44.657064+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-16T23:24:50.482301+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135476899311662",
+          "post_id": "1135032983019547_122135476923311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArjvNPyGg5IHbGEM2yA7DyI\"}}"
       },
       "x": {
         "status": "skipped",
