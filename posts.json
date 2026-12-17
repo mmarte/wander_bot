@@ -1,62 +1,5 @@
 [
   {
-    "title": "Santorini Sunset Trek: Fira → Oia 🌅",
-    "caption": "Step onto the white‑washed trail where volcanic cliffs meet endless blue. Feel the wind, chase the sunset, and let the caldera’s magic renew your spirit. 🌊✨\n\n#Santorini #FiraToOia #MindfulTravel #SunsetChase #WanderWithZen #TravelInspo #NatureLovers #Greece",
-    "hashtags": "#Santorini #FiraToOia #MindfulTravel #SunsetChase #WanderWithZen #TravelInspo #NatureLovers #Greece",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone opening: sweeping aerial of the caldera at golden hour.",
-        "2️⃣ Close‑up of white steps crunching under a barefoot wanderer.",
-        "3️⃣ Slow‑motion of wind fluttering a linen scarf against the cliffs.",
-        "4️⃣ Pan across iconic blue domes as the sun dips lower.",
-        "5️⃣ POV of the traveler reaching Oia’s famous blue door, turning back to the sea.",
-        "6️⃣ Time‑lapse of the sky shifting from pink to deep indigo with stars emerging.",
-        "7️⃣ Final frame: a tranquil moment of the traveler meditating on the edge, waves below."
-      ],
-      "mood": "Serene yet adventurous – warm golden hues, gentle breezes, and a whisper of awe."
-    },
-    "cta": "Tap ‘Share’ if you’d love to walk this path, and tag a friend who needs a mindful escape! 🌍✈️",
-    "place": "Santorini",
-    "image_url": "https://images.pexels.com/photos/15532995/pexels-photo-15532995.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261205024412091361",
-    "status": "published",
-    "created_at": "2026-12-05T02:44:12.091417+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-05T02:44:16.984995+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134075113311662",
-          "post_id": "1135032983019547_122134075137311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWvIF9kAcOy5B6j6ebG8H4s\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Trail: From Fira to Oia",
     "caption": "From the white‑washed cliffs of Fira to the iconic blue domes of Oia – every step feels like a breath of the Aegean. 🌊✨ #MindfulAdventure\n\n#Santorini #GreekIsles #WanderwithZen #TravelInspo #SunsetHike #MindfulTravel #Greece",
     "hashtags": "#Santorini #GreekIsles #WanderwithZen #TravelInspo #SunsetHike #MindfulTravel #Greece",
@@ -2790,6 +2733,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6ti6X-qCs7jxi2mcr4YB6h\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cloud‑Kissed Pillars: Zhangjiajie Adventure",
+    "caption": "From mist‑shrouded sandstone giants to stepping on glass above the abyss—feel the height, breathe the wonder. 🌄✨\n\n#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
+    "hashtags": "#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
+    "video_idea": {
+      "shot_list": [
+        "Opening aerial drone sweep over towering sandstone pillars at sunrise",
+        "Slow‑motion close‑up of mist swirling around the peaks",
+        "First‑person POV stepping onto the glass bridge, footfalls echoing",
+        "Pan across the endless canyon below, clouds drifting",
+        "Hiking trail reveal: winding path through lush forest, bamboo rustle",
+        "Sunset silhouette of pillars, gentle fade to night sky with stars"
+      ],
+      "mood": "Epic yet meditative – a blend of awe‑inspiring grandeur and tranquil mindfulness"
+    },
+    "cta": "Tap ‘Watch More’ and tag a friend who’d love to walk on clouds! 🌥️",
+    "place": "Zhangjiajie",
+    "image_url": "https://images.pexels.com/photos/26771351/pexels-photo-26771351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261217210459861210",
+    "status": "published",
+    "created_at": "2026-12-17T21:04:59.861243+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-17T21:05:04.151901+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135572491311662",
+          "post_id": "1135032983019547_122135572515311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzKDRCcgG-KZCG-q1PsAOn0\"}}"
       },
       "x": {
         "status": "skipped",
