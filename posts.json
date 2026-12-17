@@ -1,51 +1,5 @@
 [
   {
-    "title": "Turquoise Trails: Plitvice Lakes Unveiled",
-    "caption": "Step onto the whispering boardwalks where waterfalls sing and turquoise mirrors reflect your soul. 🌿💧\n\n#PlitviceLakes #CroatiaAdventure #MindfulTravel #NatureTherapy #WanderWithZen",
-    "hashtags": "#PlitviceLakes #CroatiaAdventure #MindfulTravel #NatureTherapy #WanderWithZen",
-    "video_idea": "Mood: Serene, awe‑inspiring, meditative.\\nShot List:\\n1️⃣ Drone sweep at sunrise over the terraced lakes, capturing the golden light on turquoise water.\\n2️⃣ Slow‑motion close‑up of water spilling over limestone cliffs, droplets sparkling like crystal.\\n3️⃣ POV walk on the wooden boardwalks, feet stepping softly, mist curling around the path.\\n4️⃣ Time‑lapse of clouds drifting above the waterfalls, emphasizing the timeless rhythm of nature.\\n5️⃣ Gentle pan to a quiet clearing where a traveler pauses for a mindful breath, hands raised to the mist.",
-    "cta": "Tap to discover the full trail guide and book your mindful escape to Plitvice today!",
-    "place": "Plitvice Lakes",
-    "image_url": "https://images.pexels.com/photos/34939190/pexels-photo-34939190.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261204212453541466",
-    "status": "published",
-    "created_at": "2026-12-04T21:24:53.541511+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-04T21:25:00.566815+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134055535311662",
-          "post_id": "1135032983019547_122134055559311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR91uKIvbu4gknquIKFG238\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Trails: Plitvice's Whispering Waters",
     "caption": "Step onto the boardwalks where turquoise lakes meet cascading whispers. 🌿💧 Feel the calm, breathe the mist. #WanderwithZen\n\n#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WaterfallWander",
     "hashtags": "#PlitviceLakes #Croatia #NatureTherapy #MindfulTravel #WaterfallWander",
@@ -2780,6 +2734,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As2G46X4_L28D4P6o-yslxV\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Above the Clouds: Zhangjiajie's Sky‑High Adventure",
+    "caption": "Step onto the glass, wander among ancient stone giants, and breathe the misty wonder of Zhangjiajie. 🌥️✨ #MindfulTravel\n\n#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
+    "hashtags": "#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep over sunrise‑kissed sandstone pillars shrouded in clouds",
+        "First‑person POV stepping onto the glass bridge – heart‑racing moment",
+        "Close‑up of hand on glass, clouds swirling below",
+        "Slow‑mo trek along a winding mountain trail, leaves whispering",
+        "Sunset silhouette of pillars, pause for a mindful breath",
+        "Pull‑back wide shot revealing the valley’s endless mist"
+      ],
+      "mood": "Ethereal, awe‑inspiring, calm adventure"
+    },
+    "cta": "Tap ‘Learn More’ to explore our guided mindful trek and book your next sky‑high escape!",
+    "place": "Zhangjiajie",
+    "image_url": "https://images.pexels.com/photos/39014255/pexels-photo-39014255.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261217070110403568",
+    "status": "published",
+    "created_at": "2026-12-17T07:01:10.403604+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-17T07:01:15.416598+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135508915311662",
+          "post_id": "1135032983019547_122135508939311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtQpMpfbYjiQ9Fo9qrOTF8Q\"}}"
       },
       "x": {
         "status": "skipped",
