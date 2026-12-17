@@ -1,63 +1,6 @@
 [
   {
     "title": "Turquoise Trails: Plitvice Lakes Unveiled",
-    "caption": "Step onto the whispering boardwalks where waterfalls sing and turquoise pools mirror the sky. 🌿💧\n\n#PlitviceLakes #CroatiaAdventure #NatureTherapy #MindfulWander #TravelWithZen",
-    "hashtags": "#PlitviceLakes #CroatiaAdventure #NatureTherapy #MindfulWander #TravelWithZen",
-    "video_idea": {
-      "shot_list": [
-        "Opening drone sweep over the cascading waterfalls at sunrise",
-        "Close‑up of water droplets shimmering on mossy rocks",
-        "Slow‑motion walk along the wooden boardwalk, feet gently stepping on water‑lapped planks",
-        "POV glide over a turquoise lake, reflections of surrounding forest",
-        "Time‑lapse of mist rising as the sun climbs, clouds drifting above the lakes",
-        "Quiet moment: a traveler sitting on a rail, breathing deeply, eyes closed",
-        "Final wide shot pulling back to reveal the full terraced lake system"
-      ],
-      "mood": "serene, awe‑inspiring, meditative – a gentle invitation to pause and breathe"
-    },
-    "cta": "Tap to discover the full guide and plan your soulful escape to Plitvice Lakes today!",
-    "place": "Plitvice Lakes",
-    "image_url": "https://images.pexels.com/photos/28797493/pexels-photo-28797493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261204102926286675",
-    "status": "published",
-    "created_at": "2026-12-04T10:29:26.286715+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-04T10:29:30.664802+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134002519311662",
-          "post_id": "1135032983019547_122134002543311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwJjUMQnexbnH6URYAtg0wf\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
-    "title": "Turquoise Trails: Plitvice Lakes Unveiled",
     "caption": "Step onto the whispering boardwalks where waterfalls sing and turquoise mirrors reflect your soul. 🌿💧\n\n#PlitviceLakes #CroatiaAdventure #MindfulTravel #NatureTherapy #WanderWithZen",
     "hashtags": "#PlitviceLakes #CroatiaAdventure #MindfulTravel #NatureTherapy #WanderWithZen",
     "video_idea": "Mood: Serene, awe‑inspiring, meditative.\\nShot List:\\n1️⃣ Drone sweep at sunrise over the terraced lakes, capturing the golden light on turquoise water.\\n2️⃣ Slow‑motion close‑up of water spilling over limestone cliffs, droplets sparkling like crystal.\\n3️⃣ POV walk on the wooden boardwalks, feet stepping softly, mist curling around the path.\\n4️⃣ Time‑lapse of clouds drifting above the waterfalls, emphasizing the timeless rhythm of nature.\\n5️⃣ Gentle pan to a quiet clearing where a traveler pauses for a mindful breath, hands raised to the mist.",
@@ -2780,6 +2723,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArjvNPyGg5IHbGEM2yA7DyI\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cloud‑Kissed Pillars: Zhangjiajie's Skyward Adventure",
+    "caption": "Walk among mist‑wrapped sandstone giants, stride the glass bridge, and let the mountain trails awaken your senses. 🌥️🗺️ #MindfulTravel\n\n['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
+    "hashtags": "['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
+    "video_idea": {
+      "mood": "Ethereal, uplifting, and meditative – sunrise light filtering through clouds, gentle ambient soundscape with distant wind chimes.",
+      "shot_list": [
+        "1️⃣ Opening aerial drone sweep over the sea of sandstone pillars at sunrise, clouds rolling beneath.",
+        "2️⃣ Close‑up of mist curling around a single pillar, slow focus pull to reveal texture.",
+        "3️⃣ POV step onto the glass bridge – feet, trembling glass, vast drop below, breath audible.",
+        "4️⃣ Slow‑motion pan of the bridge swaying lightly in the wind, sun glinting off the glass.",
+        "5️⃣ Trail view: hiker’s boots crunching on mossy path, hands brushing ancient stone, sunrise rays breaking through trees.",
+        "6️⃣ Meditative pause – a traveler sitting on a rock, eyes closed, taking a deep inhale as clouds drift overhead.",
+        "7️⃣ Closing shot: silhouette of the pillars against a glowing sky, text overlay: “Find your higher ground.”"
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to start planning your mindful journey to Zhangjiajie today!",
+    "place": "Zhangjiajie",
+    "image_url": "https://images.pexels.com/photos/13195716/pexels-photo-13195716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261217014026154345",
+    "status": "published",
+    "created_at": "2026-12-17T01:40:26.154383+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-17T01:40:31.297845+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135486943311662",
+          "post_id": "1135032983019547_122135486967311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As2G46X4_L28D4P6o-yslxV\"}}"
       },
       "x": {
         "status": "skipped",
