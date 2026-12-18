@@ -1,51 +1,5 @@
 [
   {
-    "title": "Scooter Safari: Ubud to the Sea",
-    "caption": "From emerald rice terraces to sunrise surf, ride the heart of Bali in 60 seconds 🌾🏄‍♀️✨\n\n#BaliAdventure #UbudToSurf #ScooterLife #MindfulTravel #TravelWithZen #Indonesia",
-    "hashtags": "#BaliAdventure #UbudToSurf #ScooterLife #MindfulTravel #TravelWithZen #Indonesia",
-    "video_idea": "Shot list: 1️⃣ Drone sweep over Tegalalang rice terraces at golden hour. 2️⃣ Close‑up of scooter wheels gliding past a traditional temple gate. 3️⃣ POV turn on the winding mountain road, wind in hair. 4️⃣ Quick cut to sunrise waves at Kuta Beach, board under arm. 5️⃣ Sunset silhouette at Tanah Lot temple. 6️⃣ Rider sipping fresh coconut water, smiling. Mood: breezy, uplifting, meditative – a rhythmic flow that mirrors the scooter’s gentle hum.",
-    "cta": "Tap to watch the full ride and share your own Bali scooter story!",
-    "place": "Bali",
-    "image_url": "https://images.pexels.com/photos/32191652/pexels-photo-32191652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261206084124687210",
-    "status": "published",
-    "created_at": "2026-12-06T08:41:24.687246+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-06T08:41:30.740945+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134258665311662",
-          "post_id": "1135032983019547_122134258689311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3lQskSNr3tIXAhcPp0yti4\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Scooter Serenity: Bali’s Green & Blue",
     "caption": "From Ubud’s misty rice terraces to sun‑kissed surf at Canggu, we ride the rhythm of Bali on two wheels. 🌾🏄‍♀️ #MindfulTravel\n\n#BaliAdventure #UbudScooter #RiceTerraceViews #TempleTrail #SurfLife #WanderWithZen #Indonesia",
     "hashtags": "#BaliAdventure #UbudScooter #RiceTerraceViews #TempleTrail #SurfLife #WanderWithZen #Indonesia",
@@ -2789,6 +2743,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae2XBlyvhV6JZYsjpFCLQeJ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunset Serenade: Amalfi Coast Cliff Villages",
+    "caption": "From Positano’s pastel stairs to Amalfi’s historic harbor, ride the waves and wind for a soul‑refreshing escape. 🌊✨\n\n#AmalfiCoast #TravelMindfully #CliffsideAdventure #PositanoToAmalfi #WanderWithZen #Italy",
+    "hashtags": "#AmalfiCoast #TravelMindfully #CliffsideAdventure #PositanoToAmalfi #WanderWithZen #Italy",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep over turquoise Tyrrhenian Sea at sunrise, revealing cliff‑side villages.",
+        "2️⃣ Quick POV of a scooter weaving through Positano’s colorful alleys.",
+        "3️⃣ Close‑up of a hand gripping a boat’s oar, cutting through crystal water.",
+        "4️⃣ Slow‑motion of sun‑kissed lemon trees swaying on a terraced garden.",
+        "5️⃣ Sunset timelapse from Amalfi’s harbor, lanterns flickering as night falls.",
+        "6️⃣ Final frame: a meditative breath‑in‑breath‑out silhouette on a cliff edge."
+      ],
+      "mood": "Calm yet exhilarating – a blend of gentle mindfulness and vibrant coastal energy, set to a soft acoustic guitar track."
+    },
+    "cta": "Tap to watch the full journey and start planning your mindful Amalfi adventure today!",
+    "place": "Amalfi Coast",
+    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261218235950820272",
+    "status": "published",
+    "created_at": "2026-12-18T23:59:50.820301+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-18T23:59:56.438439+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135711133311662",
+          "post_id": "1135032983019547_122135711157311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzSFpzKzX4AQDPzVu_rrm-a\"}}"
       },
       "x": {
         "status": "skipped",
