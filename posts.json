@@ -1,62 +1,5 @@
 [
   {
-    "title": "Sunset Trail: From Fira to Oia",
-    "caption": "Walk the legendary cliff path, feel the sea breeze, and watch the sky turn gold over Santorini’s white villages. 🌊🏛️ #MindfulTravel\n\n#Santorini #GreekIslands #TravelMindfully #FiraToOia #SunsetChase #WanderwithZen #Greece",
-    "hashtags": "#Santorini #GreekIslands #TravelMindfully #FiraToOia #SunsetChase #WanderwithZen #Greece",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over the blue caldera at sunrise, revealing white cliffs.",
-        "Close‑up of iconic white doors and blooming bougainvillea.",
-        "POV step‑by‑step walk along the cliff path – feet on stone, wind in hair.",
-        "Slow‑motion of the sun dipping behind Oia’s blue domes.",
-        "Traveler pausing, taking a deep breath, hands over heart – a mindful moment.",
-        "Wide shot of the sea turning violet as night falls, lights of Oia flickering."
-      ],
-      "mood": "Calm adventure with awe‑inspiring serenity, perfect for a short‑form vibe.",
-      "duration": "45‑60 seconds"
-    },
-    "cta": "Tap ‘Learn More’ to download our free mindful‑travel guide for Santorini and start your own journey today!",
-    "place": "Santorini",
-    "image_url": "https://images.pexels.com/photos/5792915/pexels-photo-5792915.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261205211151256986",
-    "status": "published",
-    "created_at": "2026-12-05T21:11:51.257022+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-05T21:11:55.820331+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134193259311662",
-          "post_id": "1135032983019547_122134193283311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUxKECYvr1WwLDS7b5ZELYb\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Trail: Fira → Oia on Santorini’s White Cliffs",
     "caption": "Step into the calm of volcanic wonder. 🌋✨ Walk the cliffside path as white villages rise above the sapphire caldera, and watch the sun melt into the Aegean. Let each step be a mindful breath. #WanderWithZen\n\n#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
     "hashtags": "#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
@@ -2787,6 +2730,64 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFi5XCeJ_fIa8PyoQdlwOo1\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cliffside Dreams: Amalfi Coast",
+    "caption": "Sun‑kissed cliffs, turquoise waves, and a heart‑opening ride from Positano to Amalfi. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #Amalfi #TravelMindfully #WanderWithZen #SeaViews #AdventureAwaits #Italy",
+    "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelMindfully #WanderWithZen #SeaViews #AdventureAwaits #Italy",
+    "video_idea": {
+      "shot_list": [
+        "0‑3s: Drone sweep over pastel cliff villages at sunrise.",
+        "4‑8s: Close‑up of a hand gripping a vintage boat’s oar, water rippling.",
+        "9‑13s: POV driving a scooter along the winding coastal road, wind in hair.",
+        "14‑18s: Slow‑motion of lemon blossoms fluttering against a blue sky.",
+        "19‑23s: Pan over Amalfi’s cathedral terrace, sea stretching beyond.",
+        "24‑28s: Sunset timelapse from a cliff café, glasses clinked in quiet awe.",
+        "29‑33s: Gentle meditation moment on a balcony, breathing in sea air.",
+        "34‑38s: Night lights of Positano reflected on the water, soft lantern glow."
+      ],
+      "mood": "Serene yet invigorating – a blend of calm mindfulness and vibrant coastal adventure, captured in golden‑hour hues."
+    },
+    "cta": "Tap ‘Learn More’ to start your own Amalfi mindfulness journey with Wanderwithzen today!",
+    "place": "Amalfi Coast",
+    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261218062441029013",
+    "status": "published",
+    "created_at": "2026-12-18T06:24:41.029052+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-18T06:24:47.273559+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135617515311662",
+          "post_id": "1135032983019547_122135617539311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoNuYY3zTl56Kj_dVY0zOHf\"}}"
       },
       "x": {
         "status": "skipped",
