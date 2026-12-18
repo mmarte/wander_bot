@@ -1,61 +1,5 @@
 [
   {
-    "title": "Scooter Safari: Ubud to Bali's Hidden Gems",
-    "caption": "From emerald rice paddies to ancient temples and rolling waves—ride with us on a scooter adventure that awakens the soul. 🌾🏯🏄‍♀️\n\n#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
-    "hashtags": "#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
-    "video_idea": {
-      "mood": "tranquil yet exhilarating; a blend of mindful calm and adventurous spirit",
-      "shot_list": [
-        "1️⃣ Drone sunrise sweep over Tegallalang rice terraces – mist curling over green steps.",
-        "2️⃣ Close‑up of scooter wheels turning on a winding, palm‑lined road – the hum of freedom.",
-        "3️⃣ Rider gliding past a bustling Ubud market – colorful stalls, friendly smiles.",
-        "4️⃣ Golden‑hour silhouette of Tirta Empul temple – water reflections and chanting echoes.",
-        "5️⃣ Quick cut to Canggu’s surf break – surfer catching a wave, sun glinting on water.",
-        "6️⃣ Sunset chill: scooter parked on a beach dune, silhouette against a pink sky, waves lapping."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to grab our free Bali scooter itinerary and start your own mindful adventure today!",
-    "place": "Bali",
-    "image_url": "https://images.pexels.com/photos/32191652/pexels-photo-32191652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261206015903920609",
-    "status": "published",
-    "created_at": "2026-12-06T01:59:03.920668+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-06T01:59:08.613204+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134219785311662",
-          "post_id": "1135032983019547_122134219809311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0TBzsyMNhIoNAWDazcm1oj\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Scooter Safari: Ubud to the Sea",
     "caption": "From emerald rice terraces to sunrise surf, ride the heart of Bali in 60 seconds 🌾🏄‍♀️✨\n\n#BaliAdventure #UbudToSurf #ScooterLife #MindfulTravel #TravelWithZen #Indonesia",
     "hashtags": "#BaliAdventure #UbudToSurf #ScooterLife #MindfulTravel #TravelWithZen #Indonesia",
@@ -2789,6 +2733,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwE2KW6W08BgiyuDm59Xssg\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunlit Spirals: Amalfi Coast Adventure",
+    "caption": "From Positano’s pastel cliffs to Amalfi’s historic harbor—feel the sea breeze, taste lemon zest, and let your soul wander. 🌊✨\n\n#AmalfiCoast #TravelMindfully #WanderwithZen #Positano #Amalfi #SeaRoad #Italy",
+    "hashtags": "#AmalfiCoast #TravelMindfully #WanderwithZen #Positano #Amalfi #SeaRoad #Italy",
+    "video_idea": {
+      "shots": [
+        "Drone sweep over cliff villages at sunrise, revealing turquoise Tyrrhenian Sea",
+        "Close‑up of lemon trees swaying in a gentle breeze",
+        "POV of a convertible cruising the winding coastal road between Positano and Amalfi",
+        "Boat cutting through crystal‑clear water, passing colorful houses perched on cliffs",
+        "Slow‑motion splash of waves against the rocky shoreline",
+        "Sunset toast on a terrace with a glass of limoncello, overlooking the glowing horizon"
+      ],
+      "mood": "Dreamy, uplifting, and meditative – a visual breath of fresh sea air"
+    },
+    "cta": "Tap to save this itinerary and start planning your mindful Amalfi escape!",
+    "place": "Amalfi Coast",
+    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261218210242640742",
+    "status": "published",
+    "created_at": "2026-12-18T21:02:42.640779+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-18T21:02:49.989213+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135692647311662",
+          "post_id": "1135032983019547_122135692671311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae2XBlyvhV6JZYsjpFCLQeJ\"}}"
       },
       "x": {
         "status": "skipped",
