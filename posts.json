@@ -1,62 +1,5 @@
 [
   {
-    "title": "Sunset Trail: Fira → Oia on Santorini’s White Cliffs",
-    "caption": "Step into the calm of volcanic wonder. 🌋✨ Walk the cliffside path as white villages rise above the sapphire caldera, and watch the sun melt into the Aegean. Let each step be a mindful breath. #WanderWithZen\n\n#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
-    "hashtags": "#Santorini #FiraToOia #VolcanicViews #MindfulTravel #SunsetChase #TravelInspiration #NatureLovers #Greece",
-    "video_idea": {
-      "shot_list": [
-        "0-3s: Drone sweep over the blue caldera at golden hour",
-        "3-6s: Close‑up of whitewashed steps with a gentle hand‑track",
-        "6-9s: Slow‑motion of waves crashing below the cliff edge",
-        "9-12s: POV walking forward, feet on the stone path, sun glinting on the sea",
-        "12-15s: Pan across Oia’s iconic blue domes as the sky blushes",
-        "15-18s: Time‑lapse of the sun setting behind the horizon",
-        "18-20s: Quiet moment – a traveler inhaling, eyes closed, smiling"
-      ],
-      "mood": "Calm, awe‑inspiring, meditative – a blend of adventure and serenity that invites viewers to breathe with the landscape."
-    },
-    "cta": "Ready to walk the path? 🌅 Pack your curiosity and share your own Santorini sunrise moments with #WanderWithZen!",
-    "place": "Santorini",
-    "image_url": "https://images.pexels.com/photos/37844509/pexels-photo-37844509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261205230112854957",
-    "status": "published",
-    "created_at": "2026-12-05T23:01:12.855000+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-05T23:01:18.617937+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134204053311662",
-          "post_id": "1135032983019547_122134204083311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJoP2X36qFfraWh0FlbkI9J\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Scooter Safari: Ubud to Bali's Hidden Gems",
     "caption": "From emerald rice paddies to ancient temples and rolling waves—ride with us on a scooter adventure that awakens the soul. 🌾🏯🏄‍♀️\n\n#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
     "hashtags": "#Bali #Ubud #RiceTerraces #TempleRun #SurfVibes #ScooterAdventure #MindfulTravel #Indonesia",
@@ -2788,6 +2731,64 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoNuYY3zTl56Kj_dVY0zOHf\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sun‑Kissed Secrets of the Amalfi Cliffs",
+    "caption": "From Positano’s pastel stairs to Amalfi’s ancient harbor, watch the coast unfold like a postcard. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #TravelWithZen #CliffsideViews #SeaAdventure #MindfulMoments #Italy",
+    "hashtags": "#AmalfiCoast #Positano #TravelWithZen #CliffsideViews #SeaAdventure #MindfulMoments #Italy",
+    "video_idea": {
+      "type": "short‑form reel (30‑45 sec)",
+      "shot_list": [
+        "1️⃣ Drone sweep over the turquoise Tyrrhenian Sea at sunrise.",
+        "2️⃣ Slow‑motion step‑by‑step ascent of Positano’s winding staircases.",
+        "3️⃣ Close‑up of a local lemon blossom swaying in the sea breeze.",
+        "4️⃣ POV drive along the winding cliff road, windows down, wind in hair.",
+        "5️⃣ Boarding a bright blue wooden boat; splash of waves as it pulls away.",
+        "6️⃣ Gliding past Amalfi’s pastel houses, camera panning to the historic cathedral.",
+        "7️⃣ Sunset golden hour over the cliffs, silhouette of a lone traveler meditating on a balcony."
+      ],
+      "mood": "Dreamy, uplifting, and contemplative – a blend of adventure and mindful pause that invites viewers to breathe in the sea air."
+    },
+    "cta": "Tap ‘Learn More’ to download our free 3‑day Amalfi itinerary and start your own cliff‑side meditation journey!",
+    "place": "Amalfi Coast",
+    "image_url": "https://images.pexels.com/photos/29172648/pexels-photo-29172648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261218180044402255",
+    "status": "published",
+    "created_at": "2026-12-18T18:00:44.402291+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-18T18:00:51.284614+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135680509311662",
+          "post_id": "1135032983019547_122135680533311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwE2KW6W08BgiyuDm59Xssg\"}}"
       },
       "x": {
         "status": "skipped",
