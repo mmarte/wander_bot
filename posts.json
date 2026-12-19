@@ -1,62 +1,5 @@
 [
   {
-    "title": "Scooter Serenity: Bali’s Green & Blue Journey",
-    "caption": "From Ubud’s misty rice terraces to ancient temples and the roar of the surf—experience Bali on two wheels. 🌾🛵🌊 Let the road guide your soul.\n\n#WanderWithZen #BaliAdventure #ScooterTravel #RiceTerraces #TempleVibes #SurfLife #Ubud #MindfulTravel #Indonesia",
-    "hashtags": "#WanderWithZen #BaliAdventure #ScooterTravel #RiceTerraces #TempleVibes #SurfLife #Ubud #MindfulTravel #Indonesia",
-    "video_idea": {
-      "mood": "Calm yet adventurous – sunrise gold to sunset teal, with a breezy, reflective soundtrack.",
-      "shot_list": [
-        "1. Drone sweep over Tegallalang rice terraces at golden hour (5‑sec).",
-        "2. Close‑up of scooter wheels kicking up mist on a winding path (3‑sec).",
-        "3. POV of rider gliding past a swinging bamboo bridge (4‑sec).",
-        "4. Slow‑motion of a temple bell swaying at Pura Tirta Empul, sunrise light (4‑sec).",
-        "5. Quick cut to a wave crashing at Kuta Beach, rider parking scooter and stepping onto the sand (3‑sec).",
-        "6. Time‑lapse of the sun dipping behind Mount Agung, scooter silhouette against the sky (5‑sec).",
-        "7. Final frame: rider sipping tea at a rice‑field overlook, smiling to camera (3‑sec)."
-      ]
-    },
-    "cta": "Tap ‘Play’ for the full ride and drop your Bali scooter story in the comments! 🌍✨",
-    "place": "Bali",
-    "image_url": "https://images.pexels.com/photos/34356770/pexels-photo-34356770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261206231227468174",
-    "status": "published",
-    "created_at": "2026-12-06T23:12:27.468210+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-06T23:12:32.710047+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134332885311662",
-          "post_id": "1135032983019547_122134332909311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoPmqlqqAAh63plfUgkaGEg\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Arctic Horizons: Lofoten’s Edge",
     "caption": "From towering peaks that pierce the midnight sun to the winding E10 threading pastel fishing villages—experience Lofoten’s raw beauty, one mindful mile at a time. 🌊🏔️\n\n#Lofoten #ArcticAdventure #MindfulTravel #WanderWithZen #E10RoadTrip #LofotenIslands #Norway",
     "hashtags": "#Lofoten #ArcticAdventure #MindfulTravel #WanderWithZen #E10RoadTrip #LofotenIslands #Norway",
@@ -2798,6 +2741,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ac16cI3YsiZklPfL_XtbO37\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Skye’s Edge: From Sea Cliffs to Fairy Pools",
+    "caption": "Chasing sunrise over the Old Man of Storr, winding single‑track roads, plunging into crystal fairy pools, and summiting the Cuillin ridge—all in one epic day. 🌊🏞️✨\n\n#IsleOfSkye #SeaCliffs #FairyPools #CuillinRidge #SingleTrackDrive #TravelMindfully #WanderwithZen #Scotland",
+    "hashtags": "#IsleOfSkye #SeaCliffs #FairyPools #CuillinRidge #SingleTrackDrive #TravelMindfully #WanderwithZen #Scotland",
+    "video_idea": "{\n  \"title\": \"Skye’s Edge: From Sea Cliffs to Fairy Pools\",\n  \"caption\": \"Chasing sunrise over the Old Man of Storr, winding single‑track roads, plunging into crystal fairy pools, and summiting the Cuillin ridge—all in one epic day. 🌊🏞️✨\",\n  \"hashtags\": \"#IsleOfSkye #SeaCliffs #FairyPools #CuillinRidge #SingleTrackDrive #TravelMindfully #WanderwithZen\",\n  \"video_idea\": {\n    \"shot_list\": [\n      \"1️⃣ Drone sweep over the dramatic sea cliffs at dawn, mist rolling off the water.\",\n      \"2️⃣ Close‑up of the car’s wheels hugging a narrow single‑track road, windows down, wind in the hair.\",\n      \"3️⃣ Hand‑held map & compass on the passenger seat, finger tracing the route to the Fairy Pools.\",\n      \"4️⃣ Slow‑motion splash as crystal‑clear water cascades over a stepping stone in the Fairy Pools.\",\n      \"5️⃣ Boots stepping onto mossy stones, mist rising around each footstep.\",\n      \"6️⃣ Pan up from the Cuillin ridge’s rocky spine to a",
+    "cta": "Follow for more travel stories.",
+    "place": "Isle of Skye",
+    "image_url": "https://images.pexels.com/photos/9267607/pexels-photo-9267607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261219173005908871",
+    "status": "published",
+    "created_at": "2026-12-19T17:30:05.908907+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-19T17:30:12.151395+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135829069311662",
+          "post_id": "1135032983019547_122135829093311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQgHdhAr2kTJ58lyp1NJEPV\"}}"
       },
       "x": {
         "status": "skipped",
