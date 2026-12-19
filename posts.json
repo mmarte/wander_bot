@@ -1,62 +1,5 @@
 [
   {
-    "title": "Arctic Peaks & Coastal Dreams: Lofoten in 60 Seconds",
-    "caption": "Chase sunrise over jagged peaks, cruise the legendary E10, and hear the whisper of fishing villages. 🌊🏔️ Let Lofoten’s raw beauty remind you to breathe deep and wander wide. #MindfulAdventure\n\n['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
-    "hashtags": "['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
-    "video_idea": {
-      "shot_list": [
-        "0-5s: Drone sweep over snow‑capped peaks rising from the sea at sunrise (golden light).",
-        "5-10s: Close‑up of crashing waves against rugged cliffs, mist rising.",
-        "10-20s: POV drive on the E10—hand on steering, road winding past colorful rorbuer (fishermen’s cabins).",
-        "20-30s: Slow‑motion of a lone seabird soaring above the fjord.",
-        "30-40s: Time‑lapse of a small fishing village (e.g., Henningsvær) as lights flicker on at dusk.",
-        "40-50s: Footsteps on a pebble beach, stopping to gaze at the horizon; soft breath sound.",
-        "50-60s: Fade to a tranquil night sky with the Northern Lights dancing, overlay text: \"Find your calm in the Arctic wild.\""
-      ],
-      "mood": "Epic yet meditative – crisp, airy tones with a subtle ambient soundtrack (wind, distant gulls, soft piano) that invites awe and inner stillness."
-    },
-    "cta": "Tap ‘Share’ to inspire fellow explorers and comment your dream Arctic moment below! 🌌",
-    "place": "Lofoten Islands",
-    "image_url": "https://images.pexels.com/photos/38658920/pexels-photo-38658920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261207094116266119",
-    "status": "published",
-    "created_at": "2026-12-07T09:41:16.266150+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-07T09:41:21.909739+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134382361311662",
-          "post_id": "1135032983019547_122134382385311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Alr2hOshx3wYTyJsN5G9Q5m\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Oasis of the Andes: Huacachina Adventure",
     "caption": "From the dunes of Ica to the crystal‑blue heart of the desert—watch us chase sunrise, surf sand, and find stillness at Huacachina. 🌅🏜️✨\n\n#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
     "hashtags": "#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
@@ -2777,6 +2720,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjEKNJ4GUgoQZnBoMsQvRRt\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Skye’s Hidden Wonders in 60 Seconds",
+    "caption": "From towering sea cliffs to crystal fairy pools and the rugged Cuillin ridge—experience the magic of Isle of Skye on a single‑track adventure. 🌊🏞️\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackRoads #MindfulTravel #NatureLovers #Scotland",
+    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackRoads #MindfulTravel #NatureLovers #Scotland",
+    "video_idea": "Shot List: 1️⃣ Drone sweep over the dramatic sea cliffs at sunrise, capturing waves crashing against basalt. 2️⃣ Handheld glide through the turquoise Fairy Pools, close‑ups of water droplets and mossy stones. 3️⃣ POV drive on winding single‑track roads, windows framing mist‑kissed hills. 4️⃣ Time‑lapse of the Cuillin ridge glowing in golden light as the sun sets. Mood: ethereal, adventurous, meditative—inviting viewers to breathe with the landscape.",
+    "cta": "Tap ‘Learn More’ to map your own Skye escape and tag #WanderWithZen for a chance to be featured!",
+    "place": "Isle of Skye",
+    "image_url": "https://images.pexels.com/photos/18777452/pexels-photo-18777452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261219233910832426",
+    "status": "published",
+    "created_at": "2026-12-19T23:39:10.832455+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-19T23:39:15.428991+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135859333311662",
+          "post_id": "1135032983019547_122135859363311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AicRxKKuiduiEhae4KkuhID\"}}"
       },
       "x": {
         "status": "skipped",
