@@ -1,36 +1,5 @@
 [
   {
-    "post_id": "wander-20260903225237232189",
-    "status": "failed",
-    "results": {
-      "facebook": {
-        "status": "error",
-        "message": "Facebook Page access token is missing."
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram credentials are missing."
-      },
-      "x": {
-        "status": "error",
-        "message": "X bearer token is missing."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "error",
-        "message": "YouTube OAuth access token is missing."
-      }
-    },
-    "executed_at": "2026-09-03T22:52:38.053279+00:00"
-  },
-  {
     "post_id": "wander-20260904024718903839",
     "status": "failed",
     "results": {
@@ -6686,5 +6655,41 @@
       }
     },
     "executed_at": "2026-12-19T17:30:12.155646+00:00"
+  },
+  {
+    "post_id": "wander-20261219201154452206",
+    "status": "published",
+    "results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135840667311662",
+          "post_id": "1135032983019547_122135840691311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjEKNJ4GUgoQZnBoMsQvRRt\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    },
+    "executed_at": "2026-12-19T20:12:01.725035+00:00"
   }
 ]

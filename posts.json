@@ -1,61 +1,5 @@
 [
   {
-    "title": "Arctic Horizons: Lofoten’s Edge",
-    "caption": "From towering peaks that pierce the midnight sun to the winding E10 threading pastel fishing villages—experience Lofoten’s raw beauty, one mindful mile at a time. 🌊🏔️\n\n#Lofoten #ArcticAdventure #MindfulTravel #WanderWithZen #E10RoadTrip #LofotenIslands #Norway",
-    "hashtags": "#Lofoten #ArcticAdventure #MindfulTravel #WanderWithZen #E10RoadTrip #LofotenIslands #Norway",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over jagged Arctic peaks at sunrise, mist curling off the sea.",
-        "Close‑up of turquoise waves crashing on white‑sand beaches, shells glinting.",
-        "Inside the car: hand on steering wheel as the E10 hugs the coastline, red rorbuer (fishing huts) flashing by.",
-        "Slow‑motion of gulls soaring over the cliffs, feather detail against blue sky.",
-        "Golden hour over Reine – the village lights flicker as the sun dips.",
-        "Traveler seated on a cliff edge, eyes closed, breathing in the salty air – a moment of meditation."
-      ],
-      "mood": "Awe‑inspiring, serene, and contemplative – the pulse of the Arctic meets quiet reflection."
-    },
-    "cta": "Ready for your next mindful escape? Follow Wanderwithzen and let the journey begin! 🌍✨",
-    "place": "Lofoten Islands",
-    "image_url": "https://images.pexels.com/photos/34072120/pexels-photo-34072120.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261207021032701179",
-    "status": "published",
-    "created_at": "2026-12-07T02:10:32.701213+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-07T02:10:39.008062+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134348977311662",
-          "post_id": "1135032983019547_122134349001311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AY-rBM_X3DCmO4gvfX4987r\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Arctic Peaks & Coastal Dreams: Lofoten in 60 Seconds",
     "caption": "Chase sunrise over jagged peaks, cruise the legendary E10, and hear the whisper of fishing villages. 🌊🏔️ Let Lofoten’s raw beauty remind you to breathe deep and wander wide. #MindfulAdventure\n\n['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
     "hashtags": "['#LofotenIslands', '#ArcticAdventure', '#E10RoadTrip', '#TravelMindfully', '#NatureTherapy', '#WanderWithZen'] #Norway",
@@ -2787,6 +2731,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQgHdhAr2kTJ58lyp1NJEPV\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Skye’s Whispering Peaks",
+    "caption": "From sea‑cliff sunrise to mist‑kissed Fairy Pools, follow the single‑track road that leads to the Cuillin’s crown. 🌊🏞️✨\n\n#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #NatureLovers #Scotland",
+    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #NatureLovers #Scotland",
+    "video_idea": "Shot List: 1️⃣ Drone sweep over dramatic sea cliffs at sunrise. 2️⃣ Close‑up of turquoise Fairy Pools with gentle ripple. 3️⃣ POV drive on narrow single‑track road winding through heather. 4️⃣ Time‑lapse of sunset behind the Cuillin ridge. 5️⃣ Slow‑motion of a traveler breathing in mist. Mood: ethereal, adventurous, meditative.",
+    "cta": "Tap to watch the full journey and share your own Skye story in the comments!",
+    "place": "Isle of Skye",
+    "image_url": "https://images.pexels.com/photos/34392363/pexels-photo-34392363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261219201154452206",
+    "status": "published",
+    "created_at": "2026-12-19T20:11:54.452247+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-19T20:12:01.720264+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135840667311662",
+          "post_id": "1135032983019547_122135840691311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjEKNJ4GUgoQZnBoMsQvRRt\"}}"
       },
       "x": {
         "status": "skipped",
