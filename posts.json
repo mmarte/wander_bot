@@ -1,62 +1,5 @@
 [
   {
-    "title": "Oasis of the Andes: Huacachina Adventure",
-    "caption": "From the dunes of Ica to the crystal‑blue heart of the desert—watch us chase sunrise, surf sand, and find stillness at Huacachina. 🌅🏜️✨\n\n#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
-    "hashtags": "#Huacachina #PeruTravel #DesertOasis #MindfulAdventure #TravelWithZen #DuneBuggy #SunriseSurf",
-    "video_idea": {
-      "shot_list": [
-        "0‑3s: Drone pull‑back over the shimmering oasis at sunrise.",
-        "3‑6s: Close‑up of sand slipping through fingertips on a dune buggy wheel.",
-        "6‑9s: POV of the buggy racing up a towering dune, wind whipping.",
-        "9‑12s: Slow‑motion splash as we glide down the sandboard slope.",
-        "12‑15s: Tranquil shot of the lagoon reflecting sunrise colors, a lone flamingo glides.",
-        "15‑18s: Meditative moment—sitting on a sand dune, breathing in the desert air.",
-        "18‑20s: End frame: smiling traveler holding a reusable water bottle, “Stay curious.”"
-      ],
-      "mood": "Epic sunrise energy blended with serene mindfulness — vibrant, adventurous, yet grounding."
-    },
-    "cta": "Ready to feel the desert’s pulse? Pack your curiosity and join us—click ‘Learn More’ for the ultimate Huacachina guide!",
-    "place": "Huacachina",
-    "image_url": "https://images.pexels.com/photos/17043687/pexels-photo-17043687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261208025000646015",
-    "status": "published",
-    "created_at": "2026-12-08T02:50:00.646053+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-08T02:50:05.958276+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134460295311662",
-          "post_id": "1135032983019547_122134460319311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayd02rXtEU-21d5oi3LAPg8\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Oasis of the Desert: Huacachina Adventure",
     "caption": "From the roar of a dune buggy to the tranquil mirror of Huacachina—discover Peru’s hidden oasis in 30 seconds. 🌵✨\n\n#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #Peru",
     "hashtags": "#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #Peru",
@@ -2766,6 +2709,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AicRxKKuiduiEhae4KkuhID\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Red Horizons: A Night Under Wadi Rum’s Stars",
+    "caption": "Step into the crimson canyons, ride the whispering dunes, and fall asleep to a sky ablaze with constellations. 🌌✨ Let the Bedouin spirit guide your soul.\n\n['#WadiRum', '#RedDesertDream', '#MindfulTravel', '#StarlitCamping', '#BedouinGuides', '#AdventureAwaits', '#WanderWithZen'] #Jordan",
+    "hashtags": "['#WadiRum', '#RedDesertDream', '#MindfulTravel', '#StarlitCamping', '#BedouinGuides', '#AdventureAwaits', '#WanderWithZen'] #Jordan",
+    "video_idea": {
+      "mood": "Epic yet meditative – sweeping awe meets quiet reflection.",
+      "shot_list": [
+        "1️⃣ Opening drone sweep over towering sandstone arches at sunrise (5 s).",
+        "2️⃣ Close‑up of sand flowing between fingers – tactile sound design (3 s).",
+        "3️⃣ Quick cuts of a Bedouin guide lighting a traditional lantern, smiling, and offering tea (4 s).",
+        "4️⃣ POV ride on a camel crossing a golden dune, wind in hair (5 s).",
+        "5️⃣ Time‑lapse of the sky darkening, stars exploding across the horizon (6 s).",
+        "6️⃣ Campfire glow: hands passing dates, laughter, soft oud music (4 s).",
+        "7️⃣ Final wide shot of the camp silhouetted against the Milky Way, text overlay: “Find your stillness in the desert.” (5 s)."
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to book your guided starlit trek in Wadi Rum today!",
+    "place": "Wadi Rum",
+    "image_url": "https://images.pexels.com/photos/36721973/pexels-photo-36721973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261220060043468912",
+    "status": "published",
+    "created_at": "2026-12-20T06:00:43.468944+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-20T06:00:49.508121+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135903475311662",
+          "post_id": "1135032983019547_122135903511311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArbADzMxo7UEvnmcqgzV1Tq\"}}"
       },
       "x": {
         "status": "skipped",
