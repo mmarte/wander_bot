@@ -1,85 +1,5 @@
 [
   {
-    "post_id": "wander-20260904031936522432",
-    "status": "failed",
-    "results": {
-      "facebook": {
-        "status": "error",
-        "message": "Facebook post failed.",
-        "details": {
-          "error": {
-            "message": "Error validating access token: Session has expired on Thursday, 03-Sep-26 18:00:00 PDT. The current time is Thursday, 03-Sep-26 20:19:37 PDT.",
-            "type": "OAuthException",
-            "code": 190,
-            "error_subcode": 463,
-            "fbtrace_id": "AQuKnraJb-LOqJOFJdrOb53"
-          }
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram credentials are missing."
-      },
-      "x": {
-        "status": "error",
-        "message": "X bearer token is missing."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "error",
-        "message": "YouTube OAuth access token is missing."
-      }
-    },
-    "executed_at": "2026-09-04T03:19:37.779872+00:00"
-  },
-  {
-    "post_id": "wander-20260904032216614092",
-    "status": "failed",
-    "results": {
-      "facebook": {
-        "status": "error",
-        "message": "Facebook post failed.",
-        "details": {
-          "error": {
-            "message": "Error validating access token: Session has expired on Thursday, 03-Sep-26 18:00:00 PDT. The current time is Thursday, 03-Sep-26 20:22:17 PDT.",
-            "type": "OAuthException",
-            "code": 190,
-            "error_subcode": 463,
-            "fbtrace_id": "AlXzoywVUrIiflzy6ZCZqZ_"
-          }
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram credentials are missing."
-      },
-      "x": {
-        "status": "error",
-        "message": "X bearer token is missing."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "error",
-        "message": "YouTube OAuth access token is missing."
-      }
-    },
-    "executed_at": "2026-09-04T03:22:17.840651+00:00"
-  },
-  {
     "post_id": "wander-20260904033614252445",
     "status": "failed",
     "results": {
@@ -6712,5 +6632,41 @@
       "instagram": "(#10) Application does not have permission for this action"
     },
     "executed_at": "2026-12-20T15:06:59.639386+00:00"
+  },
+  {
+    "post_id": "wander-20261220173907133007",
+    "status": "published",
+    "results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122135978139311662",
+          "post_id": "1135032983019547_122135978163311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnB3iug1LDAh1w4qpUMKZA9\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    },
+    "executed_at": "2026-12-20T17:39:11.728588+00:00"
   }
 ]
