@@ -1,62 +1,5 @@
 [
   {
-    "title": "Oasis in the Sands: Huacachina Adventure",
-    "caption": "From the roar of dune buggies to the hush of crystal‑clear waters—discover Peru’s hidden desert oasis and let every grain of sand remind you to breathe.\n\n#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
-    "hashtags": "#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
-    "video_idea": {
-      "mood": "Epic yet meditative – vibrant sunrise colors blend with the serene stillness of the lagoon.",
-      "shot_list": [
-        "1️⃣ Aerial drone sweep over rolling dunes at sunrise, revealing the tiny blue oasis.",
-        "2️⃣ Close‑up of sand kicking up as a dune buggy bursts over the crest – quick, kinetic cut.",
-        "3️⃣ POV from the buggy seat: driver’s hands, horizon line, wind‑blown hair.",
-        "4️⃣ Slow‑motion splash as the buggy splashes through the lagoon’s edge, water glistening.",
-        "5️⃣ Walking barefoot along the lagoon’s rim, footprints leaving temporary trails.",
-        "6️⃣ Sunset timelapse over the oasis, colors deepening, stars beginning to blink.",
-        "7️⃣ Final frame: a tranquil reflection of the sky on the water, text overlay – “Find your oasis within.”"
-      ]
-    },
-    "cta": "Ready for your own desert oasis? Tap the link, book a dune‑buggy tour, and let Huacachina refresh your spirit today!",
-    "place": "Huacachina",
-    "image_url": "https://images.pexels.com/photos/17043687/pexels-photo-17043687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261208235738075227",
-    "status": "published",
-    "created_at": "2026-12-08T23:57:38.075263+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-08T23:57:42.268131+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134568229311662",
-          "post_id": "1135032983019547_122134568253311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0O1npsx_kIvvKXwNQXSdNY\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Mirror Magic: 4×4 Through the Infinite Salt Sea",
     "caption": "Step into the world's biggest reflection. From sunrise over endless white to night skies that double as a dreamscape, every turn on the Salar de Uyuni feels like a meditation in motion. 🌍✨\n\n#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #4x4Journey #NatureMirrors #WanderWithZen",
     "hashtags": "#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #4x4Journey #NatureMirrors #WanderWithZen",
@@ -2754,6 +2697,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APhAPinhyFIJdJa75kDEaIw\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Volcanic Serenity: Lake Atitlán Adventure",
+    "caption": "Glide across crystal waters, feel the pulse of three towering volcanoes, and let the Andes whisper calm into your soul. 🌋🚤 #MindfulTravel\n\n#LakeAtitlan #Guatemala #VolcanicLake #MindfulAdventure #TravelZen #BoatLife #NatureLovers",
+    "hashtags": "#LakeAtitlan #Guatemala #VolcanicLake #MindfulAdventure #TravelZen #BoatLife #NatureLovers",
+    "video_idea": {
+      "mood": "Tranquil yet awe‑inspiring, with a gentle rhythmic flow",
+      "shot_list": [
+        "Opening drone sweep over the lake at sunrise, revealing the three volcano silhouettes",
+        "Close‑up of a wooden boat cutting through shimmering water from Panajachel’s dock",
+        "Slow‑motion of mist rising from the lake as the sun hits the volcano peaks",
+        "Hand‑held glimpse of locals greeting travelers with a warm smile",
+        "Time‑lapse of clouds drifting around Volcán Atitlán while a soft breath‑in breath‑out mantra overlays",
+        "Closing wide shot pulling back to show the lake’s full circle, ending with the Wanderwithzen logo"
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to download our free 3‑day mindful itinerary for Lake Atitlán 🌿",
+    "place": "Lake Atitlán",
+    "image_url": "https://images.pexels.com/photos/11733090/pexels-photo-11733090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261221070307408077",
+    "status": "published",
+    "created_at": "2026-12-21T07:03:07.408124+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-21T07:03:12.645218+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136033435311662",
+          "post_id": "1135032983019547_122136033459311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwAVVgCuEAsOSpofk3UICjL\"}}"
       },
       "x": {
         "status": "skipped",
