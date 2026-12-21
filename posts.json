@@ -1,62 +1,6 @@
 [
   {
     "title": "Oasis in the Sands: Huacachina Adventure",
-    "caption": "From the dunes of Ica to a crystal‑blue lagoon—discover the serenity of Peru’s hidden desert oasis. 🌵💧✨\n\n#Huacachina #DesertOasis #MindfulTravel #WanderWithZen #AdventureAwaits #TravelPeru #Peru",
-    "hashtags": "#Huacachina #DesertOasis #MindfulTravel #WanderWithZen #AdventureAwaits #TravelPeru #Peru",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Aerial drone sweep over golden dunes at sunrise, revealing the emerald lagoon.",
-        "2️⃣ Close‑up of sand grains shifting under a buggy tire – the sound of adventure.",
-        "3️⃣ POV from the buggy’s seat, racing down a steep dune, wind whipping the hair.",
-        "4️⃣ Slow‑motion splash as the driver plunges into the oasis water, droplets catching the light.",
-        "5️⃣ Peaceful wide shot of the lagoon framed by palm shadows, a yogi meditating on a float.",
-        "6️⃣ Sunset timelapse over the dunes, colors melting into violet and amber."
-      ],
-      "mood": "Epic yet tranquil – a blend of adrenaline‑filled dune rides and mindful moments by the water."
-    },
-    "cta": "Ready to feel the desert’s pulse and the oasis’s calm? Drop a 🌊 in the comments and plan your Huacachina escape with us!",
-    "place": "Huacachina",
-    "image_url": "https://images.pexels.com/photos/17043687/pexels-photo-17043687.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261208114704785892",
-    "status": "published",
-    "created_at": "2026-12-08T11:47:04.785927+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-08T11:47:09.405158+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134512333311662",
-          "post_id": "1135032983019547_122134512357311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoBkTBbsCIR_wnkS00l5EQi\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
-    "title": "Oasis in the Sands: Huacachina Adventure",
     "caption": "From the roar of dune buggies to the hush of crystal‑clear waters—discover Peru’s hidden desert oasis and let every grain of sand remind you to breathe.\n\n#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
     "hashtags": "#Huacachina #DesertOasis #TravelPeru #MindfulAdventure #WanderWithZen #DuneBuggy #NatureLovers #Peru",
     "video_idea": {
@@ -2764,6 +2708,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As6aLXYyuT0tGeBQB2v_c0c\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Idea #1: Sunrise Serenity on Lake Atitlán",
+    "caption": "Glide across crystal waters, feel the pulse of three volcanoes, and let the sunrise awaken your soul 🌄🚤 #WanderwithZen\n\n#LakeAtitlan #Guatemala #VolcanicViews #MindfulTravel #AdventureAwaits",
+    "hashtags": "#LakeAtitlan #Guatemala #VolcanicViews #MindfulTravel #AdventureAwaits",
+    "video_idea": "Shot 1: Drone sweep over the lake at dawn, unveiling the three volcano silhouettes. Shot 2: Close‑up of a wooden boat pulling away from Panajachel dock. Shot 3: POV paddling, capturing the mirror‑like reflections of the volcanoes. Shot 4: Slow‑motion sunrise light spilling across the water, mist rising. Shot 5: Traveler stepping onto a lakeside village, inhaling deeply, eyes closed. Mood: tranquil, awe‑inspiring, meditative, set to soft ambient music with natural lake sounds.",
+    "cta": "Tap ‘Learn More’ to explore our 3‑day mindful retreat at Lake Atitlán and book your soul‑refreshing escape today!",
+    "place": "Lake Atitlán",
+    "image_url": "https://images.pexels.com/photos/15741038/pexels-photo-15741038.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261221000148465534",
+    "status": "published",
+    "created_at": "2026-12-21T00:01:48.465566+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-21T00:01:54.137077+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136002187311662",
+          "post_id": "1135032983019547_122136002211311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APhAPinhyFIJdJa75kDEaIw\"}}"
       },
       "x": {
         "status": "skipped",
