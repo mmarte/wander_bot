@@ -1,61 +1,5 @@
 [
   {
-    "title": "Sunrise Over Fairy Chimneys 🌅",
-    "caption": "Float above Göreme’s dreamscape as the world awakens. Feel the magic, breathe the wonder.\n\n#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
-    "hashtags": "#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ 2‑sec teaser: balloon envelope inflating against the pre‑dawn sky.",
-        "2️⃣ A rapid lift‑off shot from the basket, rising over the silhouette of fairy chimneys.",
-        "3️⃣ Wide aerial sweep: golden sunrise spilling over Göreme’s cave villages and rock formations.",
-        "4️⃣ Slow‑motion close‑up: sun rays glinting off stone caps, dust particles dancing in the air.",
-        "5️⃣ POV from the basket – gentle breeze, soft ambient music, a whispered mindful affirmation.",
-        "6️⃣ Landing scene: travelers sharing tea on a stone terrace, smiling, with text overlay “Discover your inner horizon.”"
-      ],
-      "mood": "Serene, awe‑inspiring, meditative – a gentle invitation to pause and breathe the landscape."
-    },
-    "cta": "Tap to watch the full journey and book your sunrise balloon adventure today!",
-    "place": "Cappadocia",
-    "image_url": "https://images.pexels.com/photos/6068242/pexels-photo-6068242.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261210090804289024",
-    "status": "published",
-    "created_at": "2026-12-10T09:08:04.289065+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-10T09:08:09.389587+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134726815311662",
-          "post_id": "1135032983019547_122134726839311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABqoWNQqIOFKu8tvF83NSmU\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunrise Over Cappadocia's Fairy Chimneys",
     "caption": "Float above ancient stone giants as the sun paints Göreme in gold. 🌅✨\n\n#Cappadocia #Göreme #BalloonRide #FairyChimneys #TravelMindfully #Wanderwithzen #Turkey",
     "hashtags": "#Cappadocia #Göreme #BalloonRide #FairyChimneys #TravelMindfully #Wanderwithzen #Turkey",
@@ -2744,6 +2688,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjFD0hL06bmrlIv2X4jm_QD\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Jungle Echoes: Tikal Unveiled",
+    "caption": "Step into the heartbeat of the Maya—where stone temples pierce the canopy and every footstep whispers history. 🌿✨ #Wanderwithzen\n\n#Tikal #Guatemala #MayaMagic #NatureAdventure #MindfulTravel",
+    "hashtags": "#Tikal #Guatemala #MayaMagic #NatureAdventure #MindfulTravel",
+    "video_idea": "Shot 1: Sunrise silhouette of Temple I over the misty canopy. Shot 2: Close‑up of moss‑covered glyphs and rain‑kissed stone. Shot 3: POV trek through the dense Petén trail—boots crunching, leaves brushing. Shot 4: Drone pull‑back revealing the temple complex emerging from the jungle. Shot 5: Quiet moment meditating on Temple IV steps, breath syncing with jungle sounds. Mood: Awe‑filled, serene, immersive; natural ambient sounds layered with a gentle, rhythmic melody.",
+    "cta": "Tap ‘Learn More’ to download our free Mindful Trekking Guide and start planning your own Tikal pilgrimage.",
+    "place": "Tikal",
+    "image_url": "https://images.pexels.com/photos/19254797/pexels-photo-19254797.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261222215255024616",
+    "status": "published",
+    "created_at": "2026-12-22T21:52:55.024665+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-22T21:52:58.871188+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136207969311662",
+          "post_id": "1135032983019547_122136207993311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ay0XUUIX6akPeq4mNhw02Fx\"}}"
       },
       "x": {
         "status": "skipped",
