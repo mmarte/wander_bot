@@ -1,18 +1,5 @@
 [
   {
-    "post_id": "reel_20261107",
-    "post_type": "reel",
-    "reel_path": "reels/reel_20261107.mp4",
-    "fb_reel_id": "1638522764424374",
-    "ig_reel_id": null,
-    "status": "published",
-    "errors": {
-      "facebook": null,
-      "instagram": "Missing IG_USER_ID"
-    },
-    "executed_at": "2026-11-07T13:56:05.028651+00:00"
-  },
-  {
     "post_id": "wander-20261107175852944711",
     "status": "published",
     "results": {
@@ -6647,5 +6634,41 @@
       }
     },
     "executed_at": "2026-12-22T02:29:30.524798+00:00"
+  },
+  {
+    "post_id": "wander-20261222072825069747",
+    "status": "published",
+    "results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136138681311662",
+          "post_id": "1135032983019547_122136138705311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN_Q1EfT6yjAQgswu7WzHAF\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    },
+    "executed_at": "2026-12-22T07:28:29.396327+00:00"
   }
 ]
