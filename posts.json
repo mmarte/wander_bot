@@ -1,62 +1,6 @@
 [
   {
     "title": "Sunrise Over Fairy Chimneys 🌅",
-    "caption": "Float above Cappadocia’s magical valleys as the sun paints the rock‑scapes gold. Feel the wonder, breathe the history, and let the clouds carry your dreams. #WanderWithZen\n\n#Cappadocia #Göreme #HotAirBalloon #TravelDreams #MindfulAdventure #NatureLovers #SunriseMagic #Turkey",
-    "hashtags": "#Cappadocia #Göreme #HotAirBalloon #TravelDreams #MindfulAdventure #NatureLovers #SunriseMagic #Turkey",
-    "video_idea": {
-      "shot_list": [
-        "0-2s: Close‑up of a balloon’s burner igniting, flame flickering.",
-        "3-6s: POV ascent – the balloon lifts, revealing the patchwork of fairy chimneys below.",
-        "7-10s: Wide aerial sweep over Göreme’s sunrise‑kissed valleys, soft pastel light.",
-        "11-13s: Slow‑motion of a lone dove soaring beside the basket, symbolizing freedom.",
-        "14-16s: Ground‑level glimpse of a cave‑carved village waking up – doors opening, tea steaming.",
-        "17-20s: Fade to a tranquil moment: a traveler meditating on the basket’s edge, breath syncing with the wind."
-      ],
-      "mood": "Serene awe‑inspired, gentle yet exhilarating – a mindful invitation to rise above the ordinary."
-    },
-    "cta": "Ready for your own sunrise escape? Click the link to book a balloon ride and share your first‑light experience with #WanderWithZen!",
-    "place": "Cappadocia",
-    "image_url": "https://images.pexels.com/photos/17373456/pexels-photo-17373456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261210064332532186",
-    "status": "published",
-    "created_at": "2026-12-10T06:43:32.532217+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-10T06:43:38.304886+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134712469311662",
-          "post_id": "1135032983019547_122134712493311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeenMv9NSVE5EqwiWYRCLTj\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
-    "title": "Sunrise Over Fairy Chimneys 🌅",
     "caption": "Float above Göreme’s dreamscape as the world awakens. Feel the magic, breathe the wonder.\n\n#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
     "hashtags": "#Cappadocia #BalloonAdventure #SunriseMagic #TravelMindfully #WanderwithZen #Turkey",
     "video_idea": {
@@ -2743,6 +2687,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN_Q1EfT6yjAQgswu7WzHAF\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Jungle Echoes: Trek to Tikal's Sunrise",
+    "caption": "Step off the beaten path and let the ancient Maya whispers guide you to sunrise over Tikal’s towering temples. 🌿✨ #MindfulTravel\n\n#Tikal #Guatemala #MayaMysteries #PeténJungle #EcoAdventure #WanderWithZen",
+    "hashtags": "#Tikal #Guatemala #MayaMysteries #PeténJungle #EcoAdventure #WanderWithZen",
+    "video_idea": {
+      "mood": "Mystical, tranquil, and awe‑inspiring",
+      "shot_list": [
+        "1. Early‑morning mist rolling over the jungle floor – handheld close‑up of dew‑kissed leaves.",
+        "2. Slow‑motion footfalls on the trail, boots crunching through leaf litter.",
+        "3. Drone rise revealing the dense canopy, then pulling back to reveal Tikal’s stone silhouettes.",
+        "4. Time‑lapse of sunrise breaking behind Temple I, golden light flooding the ruins.",
+        "5. Close‑up of ancient glyphs with a soft voice‑over sharing a mindful mantra.",
+        "6. Traveler pausing, breathing deeply, hands raised to the sky – moment of presence.",
+        "7. End card: map pin of Tikal with “Walk. Wonder. Awaken.” overlay."
+      ]
+    },
+    "cta": "Ready to walk into history? Pack your boots, join our guided trek, and share your sunrise story with #WanderWithZen!",
+    "place": "Tikal",
+    "image_url": "https://images.pexels.com/photos/19098429/pexels-photo-19098429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261222195049614334",
+    "status": "published",
+    "created_at": "2026-12-22T19:50:49.614372+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-22T19:50:55.518544+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136200079311662",
+          "post_id": "1135032983019547_122136200103311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjFD0hL06bmrlIv2X4jm_QD\"}}"
       },
       "x": {
         "status": "skipped",
