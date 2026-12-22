@@ -1,62 +1,5 @@
 [
   {
-    "title": "Mirror Magic: 4×4 Across the Infinite Salt Sea",
-    "caption": "Step into the world's biggest reflective canvas. Watch our 4×4 glide over the endless white of Salar de Uyuni as the sky and ground become one. 🌌🚙 #WanderWithZen\n\n#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #NatureLovers #4x4Explorers",
-    "hashtags": "#SalarDeUyuni #Bolivia #SaltFlatAdventure #MindfulTravel #NatureLovers #4x4Explorers",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone rise: sunrise over the salt flat, sky and ground blending.",
-        "2️⃣ Close‑up wheels kicking up salt crystals, 4×4 silhouette.",
-        "3️⃣ POV dash cam: driver’s hand on the wheel, horizon stretching infinitely.",
-        "4️⃣ Time‑lapse of clouds rolling over the mirror surface.",
-        "5️⃣ Slow‑motion splash of a water droplet reflecting the sky.",
-        "6️⃣ End frame: traveler sitting on the hood, meditating, with “Find your reflection” overlay."
-      ],
-      "mood": "Serene awe‑infused adventure – crisp, dreamy, and meditative.",
-      "duration": "15‑30 seconds, fast‑cut with ambient wind‑whisper soundscape."
-    },
-    "cta": "Ready to chase horizons? Book your Salar de Uyuni 4×4 experience now and let the earth mirror your soul. 🌍✨",
-    "place": "Salar de Uyuni",
-    "image_url": "https://images.pexels.com/photos/6097178/pexels-photo-6097178.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261209123153409020",
-    "status": "published",
-    "created_at": "2026-12-09T12:31:53.409063+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-09T12:31:59.489243+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134632447311662",
-          "post_id": "1135032983019547_122134632471311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlBb_1Yt9urwTOvDqn4omVK\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunrise Soars over Cappadocia's Fairy Chimneys",
     "caption": "Float above Göreme’s magical valleys as the first light paints the stone giants gold. 🌅✨\n\n#Cappadocia #BalloonRide #SunriseMagic #TravelMindfully #NatureLovers #Göreme #WanderWithZen #Turkey",
     "hashtags": "#Cappadocia #BalloonRide #SunriseMagic #TravelMindfully #NatureLovers #Göreme #WanderWithZen #Turkey",
@@ -2754,6 +2697,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Au2OYoZStMT1E0k3wptemZJ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Tikal Sunrise Trek 🌅",
+    "caption": "Step into the ancient Maya heartbeat—hike through Petén's emerald veil, watch Tikal awaken, and feel the pulse of history under your feet. 🌿✨\n\n['#WanderWithZen', '#TikalAdventure', '#MayaMagic', '#JungleJourney', '#MindfulTravel', '#ExploreGuatemala'] #Guatemala",
+    "hashtags": "['#WanderWithZen', '#TikalAdventure', '#MayaMagic', '#JungleJourney', '#MindfulTravel', '#ExploreGuatemala'] #Guatemala",
+    "video_idea": "Mood: Serene awe‑inspired, with a gentle, rhythmic soundtrack.\nShot List:\n1. Close‑up of boots crunching on leaf‑covered trail (5 s).\n2. Drone sweep over dense jungle canopy revealing the stone path (6 s).\n3. POV of hikers emerging onto the first towering temple silhouette at dawn (5 s).\n4. Slow‑motion of sunrise spilling golden light over Temple I (4 s).\n5. Hand‑held capture of ancient carvings, fingers tracing glyphs (4 s).\n6. Wide shot of the jungle chorus—birds, insects, distant monkey call (3 s).\n7. Final frame: traveler meditating atop the temple steps, breathing in the morning mist (5 s).",
+    "cta": "Ready to walk where legends were born? 🌍 Tap 'Learn More' to join our guided trek to Tikal and claim your early‑bird sunrise slot!",
+    "place": "Tikal",
+    "image_url": "https://images.pexels.com/photos/19098429/pexels-photo-19098429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261222022925827577",
+    "status": "published",
+    "created_at": "2026-12-22T02:29:25.827616+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-22T02:29:30.520951+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136114693311662",
+          "post_id": "1135032983019547_122136114717311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayob8qD4Pp_wu1JOeO_9quq\"}}"
       },
       "x": {
         "status": "skipped",
