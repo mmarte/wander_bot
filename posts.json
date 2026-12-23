@@ -1,63 +1,5 @@
 [
   {
-    "title": "Hallstatt Whisper: Lakeside Walk",
-    "caption": "From ferry to fairy‑tale—let the mountains echo your heartbeat. 🌊🏔️\n\n#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
-    "hashtags": "#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
-    "video_idea": {
-      "mood": "Serene, awe‑inspiring, meditative",
-      "shot_list": [
-        "1️⃣ Drone rise over Hallstatt, revealing the turquoise lake cradled by Dachstein peaks.",
-        "2️⃣ Close‑up of the ferry dock as a wooden boat glides away, ripples shimmering.",
-        "3️⃣ POV walk: steady‑cam follows footsteps along the stone promenade, hand brushing water.",
-        "4️⃣ Slow‑motion of sunrise light dancing on the lake’s surface, mist lifting.",
-        "5️⃣ Cut to a quiet bench under a linden tree; a journal opens, a pen hovers.",
-        "6️⃣ End frame: panoramic pull‑back to the village lights flickering at dusk."
-      ],
-      "duration": "45‑60 seconds",
-      "audio": "Gentle alpine piano with distant echo of church bells."
-    },
-    "cta": "Tap to explore the full Hallstatt trail and share your own lakeside moment with #WanderWithZen!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/12710527/pexels-photo-12710527.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261211104347885750",
-    "status": "published",
-    "created_at": "2026-12-11T10:43:47.885799+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-11T10:43:53.955981+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134873767311662",
-          "post_id": "1135032983019547_122134873791311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXCVfO6Q4U8DSZkTNRruM9E\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Hallstatt: A Lakeside Whisper",
     "caption": "Step off the ferry and let the crystal‑clear waters of Hallstätter See guide you through a mindful walk beneath the towering Dachstein. 🌄✨ #TravelMindfully\n\n#Hallstatt #Austria #LakeLife #MountainMagic #MindfulTravel #WanderWithZen",
     "hashtags": "#Hallstatt #Austria #LakeLife #MountainMagic #MindfulTravel #WanderWithZen",
@@ -2725,6 +2667,64 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQLXCy5g3N7sGqdZ_N9zpsv\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Dreams: Journey to Semuc Champey",
+    "caption": "Walk the jungle path, dive into crystal‑blue pools, and let the river’s lull soothe your soul. 🌿💧 #MindfulAdventure\n\n#SemucChampey #Guatemala #NatureLovers #MindfulTravel #WanderWithZen",
+    "hashtags": "#SemucChampey #Guatemala #NatureLovers #MindfulTravel #WanderWithZen",
+    "video_idea": {
+      "description": "A 45‑second short‑form video that captures the sensory journey from the forest trail to the iconic limestone bridge and its turquoise pools.",
+      "shot_list": [
+        "1️⃣ Opening: Drone swoop over dense canopy, revealing the narrow trail entrance.",
+        "2️⃣ Footstep POV: Boots crunching on leaf‑covered ground, mist rising.",
+        "3️⃣ Close‑up: Hands brushing moss, a hummingbird pauses.",
+        "4️⃣ Reveal: Wide shot of the limestone bridge emerging from the jungle, turquoise pools shimmering.",
+        "5️⃣ Slow‑motion dip: Swimmer plunges, water ripples in sun‑lit colors.",
+        "6️⃣ River flow: Underwater shot of Cahabón’s gentle current beneath the bridge.",
+        "7️⃣ Sunset fade: Golden light reflecting off the pools, silhouette of a traveler meditating on a rock."
+      ],
+      "mood": "Serene, awe‑inspiring, and meditative – inviting viewers to breathe, explore, and feel present."
+    },
+    "cta": "Ready for your own turquoise escape? Pack a daypack, hit the trail, and tag your journey with #WanderWithZen for a chance to be featured!",
+    "place": "Semuc Champey",
+    "image_url": "https://images.pexels.com/photos/21273787/pexels-photo-21273787.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261223215405609314",
+    "status": "published",
+    "created_at": "2026-12-23T21:54:05.609347+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-23T21:54:11.999587+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136302925311662",
+          "post_id": "1135032983019547_122136302955311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A47WhGKlt-bvmjEQs33ZTry\"}}"
       },
       "x": {
         "status": "skipped",
