@@ -1,63 +1,5 @@
 [
   {
-    "title": "Hallstatt Horizons: Walk the Lakeside Dream",
-    "caption": "From sunrise ferry to the echo of Dachstein, every step beside Hallstatt’s crystal waters whispers peace. 🌅🚤\n\n#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #WanderWithZen",
-    "hashtags": "#Hallstatt #Austria #LakeLife #Dachstein #MindfulAdventure #WanderWithZen",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over Hallstatt at dawn, mist hovering on the lake",
-        "Ferry gliding into the pier; close‑up of the foot stepping onto the wooden dock",
-        "Slow‑motion stride along the shoreline, water lapping at the shoes",
-        "Close‑up of ripples reflecting the towering Dachstein peaks",
-        "Pan up to the snow‑capped Dachstein, then back to the village rooftops",
-        "Hand brushing the historic wooden houses, capturing texture",
-        "Golden hour glow bathing the lake; silhouette of a lone kayaker",
-        "Wide pull‑back shot as the sun sets, painting the sky in pastel tones"
-      ],
-      "mood": "Serene, reflective, awe‑inspiring"
-    },
-    "cta": "Tap to discover how to make this mindful lakeside walk your next soul‑reset getaway!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/33474414/pexels-photo-33474414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261211082625699164",
-    "status": "published",
-    "created_at": "2026-12-11T08:26:25.699200+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-11T08:26:30.607351+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134861167311662",
-          "post_id": "1135032983019547_122134861191311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAoF1rpsL6OriOxHRKNnFIx\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Hallstatt Whisper: Lakeside Walk",
     "caption": "From ferry to fairy‑tale—let the mountains echo your heartbeat. 🌊🏔️\n\n#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
     "hashtags": "#Hallstatt #Austria #LakeWalk #MindfulTravel #NatureLovers #WanderWithZen",
@@ -2737,6 +2679,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVEjF0R4J29ZW95184aZyPJ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Turquoise Trails: Discover Semuc Champey",
+    "caption": "Journey through the jungle, dive into crystal‑blue pools, and let the river’s rhythm ground your spirit. 🌿💧\n\n#SemucChampey #Guatemala #NatureLovers #MindfulTravel #AdventureAwaits",
+    "hashtags": "#SemucChampey #Guatemala #NatureLovers #MindfulTravel #AdventureAwaits",
+    "video_idea": "Mood: serene, awe‑inspiring, adventurous.\\nShot List:\\n1. Drone fly‑over revealing the limestone bridge of turquoise pools.\\n2. Close‑up of water rippling, sunlight dancing on the surface.\\n3. POV footstep on the mossy trail, canopy sounds fading in.\\n4. Slow‑motion splash as a traveler steps into the pool.\\n5. Hand‑held shot of the Cahabón River rushing below the pools.\\n6. Sunset silhouette of the limestone terraces, gentle fade to night stars.",
+    "cta": "Tap ‘Learn More’ to start planning your mindful adventure to Semuc Champey today!",
+    "place": "Semuc Champey",
+    "image_url": "https://images.pexels.com/photos/23657775/pexels-photo-23657775.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261223193017891180",
+    "status": "published",
+    "created_at": "2026-12-23T19:30:17.891210+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-23T19:30:24.687969+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136291447311662",
+          "post_id": "1135032983019547_122136291471311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQLXCy5g3N7sGqdZ_N9zpsv\"}}"
       },
       "x": {
         "status": "skipped",
