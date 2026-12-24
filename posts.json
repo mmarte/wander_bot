@@ -1,63 +1,5 @@
 [
   {
-    "title": "Hallstatt: A Lakeside Whisper",
-    "caption": "Step off the ferry and let the crystal‑clear waters of Hallstätter See guide you through a mindful walk beneath the towering Dachstein. 🌄✨ #TravelMindfully\n\n#Hallstatt #Austria #LakeLife #MountainMagic #MindfulTravel #WanderWithZen",
-    "hashtags": "#Hallstatt #Austria #LakeLife #MountainMagic #MindfulTravel #WanderWithZen",
-    "video_idea": {
-      "shot_list": [
-        "0‑3s: Drone sweep over Dachstein peaks, descending to reveal Hallstatt’s pastel rooftops hugging the lake.",
-        "3‑6s: Close‑up of the ferry pier as a wooden boat glides away, ripples sparkling in the morning light.",
-        "6‑10s: First‑person POV stepping onto the stone path, shoes crunching on pebbles.",
-        "10‑14s: Slow‑motion of feet walking along the shoreline, water lapping at the ankles.",
-        "14‑18s: Pan up to the mirror‑like lake reflecting the mountains; a lone swan drifts by.",
-        "18‑22s: Hand‑held shot of a local café sign, steam rising from a cup of herbal tea.",
-        "22‑26s: Sunset timelapse – sky shifting from gold to violet, lanterns flickering in the village.",
-        "26‑30s: Closing aerial pull‑back, Hallstatt nestled like a jewel in the valley."
-      ],
-      "mood": "Serene, awe‑inspiring, gently uplifting – a visual meditation that invites viewers to breathe with the landscape."
-    },
-    "cta": "Ready for your own lakeside meditation? Click the link to explore mindful itineraries in Hallstatt and book your soulful escape today!",
-    "place": "Hallstatt",
-    "image_url": "https://images.pexels.com/photos/39101982/pexels-photo-39101982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261211161509145330",
-    "status": "published",
-    "created_at": "2026-12-11T16:15:09.145370+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-11T16:15:15.964929+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134904367311662",
-          "post_id": "1135032983019547_122134904391311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEzjYYcZx8G3TYxzq48IlSe\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Faroe Fjord & Cliff Quest 🌊🏞️",
     "caption": "From emerald‑green villages perched on the edge of the Atlantic to tunnels that carve through mist‑kissed cliffs – discover the raw, rhythmic heartbeat of the Faroe Islands in 60 seconds. 🌿✨\n\n#FaroeIslands #NorthAtlantic #SeaCliffs #GrassRoofed #TravelMindfully #WanderWithZen #Denmark",
     "hashtags": "#FaroeIslands #NorthAtlantic #SeaCliffs #GrassRoofed #TravelMindfully #WanderWithZen #Denmark",
@@ -2725,6 +2667,61 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A47WhGKlt-bvmjEQs33ZTry\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cobbled Dreams Under Agua",
+    "caption": "Step onto Antigua’s pastel cobblestones, feel the volcano’s gentle whisper, and discover calm in every footstep. 🌋✨\n\n#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "hashtags": "#AntiguaGuatemala #TravelMindfully #CobbledStreets #VolcanoViews #WanderWithZen #Guatemala",
+    "video_idea": {
+      "mood": "Serene, reflective, and lightly adventurous – a gentle invitation to pause and breathe.",
+      "shot_list": [
+        "1️⃣ Drone sweep over Agua Volcano at sunrise, golden light spilling over the city.",
+        "2️⃣ Slow‑motion close‑up of worn cobblestones as a pair of sandals glide across.",
+        "3️⃣ Hand‑held clip of a steaming cup of Guatemalan coffee being poured in a colonial courtyard.",
+        "4️⃣ Traveler sitting cross‑legged on a balcony, eyes closed, breathing with the volcano’s distant rumble.",
+        "5️⃣ Time‑lapse of the sun setting behind the Catedral de San José, casting warm hues on the rooftops."
+      ]
+    },
+    "cta": "Tap ‘Learn More’ to dive into our full Antigua guide and start planning your mindful adventure today!",
+    "place": "Antigua Guatemala",
+    "image_url": "https://images.pexels.com/photos/36041796/pexels-photo-36041796.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261224010015455301",
+    "status": "published",
+    "created_at": "2026-12-24T01:00:15.455336+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-24T01:00:21.080217+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136314295311662",
+          "post_id": "1135032983019547_122136314319311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-QwtsWcj5O124CYZXY8lGI\"}}"
       },
       "x": {
         "status": "skipped",
