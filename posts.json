@@ -1,61 +1,5 @@
 [
   {
-    "title": "Fjord & Fjord: Faroe Islands in 60 Seconds",
-    "caption": "From towering sea cliffs to pastel‑hued grass‑roofed villages, the Faroe Islands whisper adventure. 🌊🏞️ Feel the wind, hear the waves, and let your soul roam.\n\n#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoofs #WanderwithZen #Denmark",
-    "hashtags": "#FaroeIslands #NorthAtlantic #TravelMindfully #SeaCliffs #GrassRoofs #WanderwithZen #Denmark",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over dramatic sea cliffs at sunrise",
-        "Close‑up of waves crashing into basalt rocks",
-        "Tracking shot driving through a tunnel, emerging onto a fjord vista",
-        "Slow‑motion of a traditional grass‑roofed house with wind‑swaying grasses",
-        "Time‑lapse of clouds rolling over the hills",
-        "First‑person POV stepping onto a rocky path, breathing in the salty air"
-      ],
-      "mood": "Calm yet exhilarating – a meditative pulse with bursts of awe‑inspiring wonder."
-    },
-    "cta": "Tap ‘Watch More’ and start planning your mindful escape to the Faroe Islands today!",
-    "place": "Faroe Islands",
-    "image_url": "https://images.pexels.com/photos/5143662/pexels-photo-5143662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261212084217052775",
-    "status": "published",
-    "created_at": "2026-12-12T08:42:17.052813+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-12T08:42:21.693371+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122134968627311662",
-          "post_id": "1135032983019547_122134968651311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALVcwbFkZob8FH5HK6XT8Bi\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Faroese Fjord & Cliff Odyssey",
     "caption": "From wind‑kissed sea cliffs to pastel grass‑roofed villages, the Faroe Islands whisper adventure in every tunnel and fjord. 🌊🏞️ #MindfulTravel\n\n#FaroeIslands #Denmark #SeaCliffs #GrassRoof #NorthAtlantic #TravelWithZen #AdventureAwaits",
     "hashtags": "#FaroeIslands #Denmark #SeaCliffs #GrassRoof #NorthAtlantic #TravelWithZen #AdventureAwaits",
@@ -2731,6 +2675,61 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACOHhhQNCJvTlaKVTrudEjW\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cobbled Dreams Beneath Agua 🌋",
+    "caption": "Step into Antigua’s pastel streets, breathe the volcanic air, and let every step ground you. 🌿✨ #MindfulTravel\n\n#AntiguaGuatemala #CobbledStreets #VolcanoViews #TravelMindfully #WanderWithZen #Guatemala",
+    "hashtags": "#AntiguaGuatemala #CobbledStreets #VolcanoViews #TravelMindfully #WanderWithZen #Guatemala",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep over Agua volcano at sunrise, mist swirling.",
+        "2️⃣ Close‑up of hands feeling the uneven cobbles on a sun‑kissed alley.",
+        "3️⃣ Slow‑motion of colorful colonial façades as locals pass by with market baskets.",
+        "4️⃣ Over‑the‑shoulder view of a journal page being written on a stone bench.",
+        "5️⃣ Sunset timelapse from a rooftop café, city lights flickering on."
+      ],
+      "mood": "Calm curiosity with a hint of awe – warm tones, gentle ambient guitar, and natural sounds of bells and birds."
+    },
+    "cta": "Tap ‘Save’ for your next mindful adventure and drop a comment: what’s your favorite cobblestone memory?",
+    "place": "Antigua Guatemala",
+    "image_url": "https://images.pexels.com/photos/29269132/pexels-photo-29269132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261224192656960591",
+    "status": "published",
+    "created_at": "2026-12-24T19:26:56.960630+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-24T19:27:05.313367+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136388131311662",
+          "post_id": "1135032983019547_122136388155311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6qO1diddmc-fhhZUni-QeC\"}}"
       },
       "x": {
         "status": "skipped",
