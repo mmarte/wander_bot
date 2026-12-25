@@ -1,62 +1,5 @@
 [
   {
-    "title": "Milford Sound: From Tunnel to Turquoise",
-    "caption": "🚐💨 After the winding Homer Tunnel, the world opens up to towering cliffs, thundering waterfalls, and crystal‑clear fjord waters. Let the mist kiss your soul and the silence speak to your heart. 🌿✨ #MindfulTravel\n\n#MilfordSound #NewZealand #FjordAdventure #MindfulWander #TravelInspiration #NatureLovers",
-    "hashtags": "#MilfordSound #NewZealand #FjordAdventure #MindfulWander #TravelInspiration #NatureLovers",
-    "video_idea": {
-      "shot_list": [
-        "0-3s: Quick POV of the tunnel exit – sunlight bursts, car headlights fade.",
-        "4-7s: Drone sweep over the fjord’s turquoise water, catching the first waterfall.",
-        "8-12s: Close‑up of water cascading off sheer cliffs, mist glistening.",
-        "13-16s: Slow‑motion of a seagull soaring above the waterline.",
-        "17-20s: On‑deck shot of a cruise boat gliding, passengers breathing in the fresh air.",
-        "21-24s: Hand‑held clip of a traveler (silhouette) meditating on the deck, mountains reflected in the water.",
-        "25-30s: Sunset timelapse – sky shifting from gold to deep purple, cliffs silhouetted."
-      ],
-      "mood": "Serene yet awe‑inspiring, inviting viewers to pause, breathe, and feel the grandeur of nature."
-    },
-    "cta": "Ready for your own fjord meditation? 🌊 Click ‘Learn More’ to discover guided tours and book your mindful escape to Milford Sound today!",
-    "place": "Milford Sound",
-    "image_url": "https://images.pexels.com/photos/698396/pexels-photo-698396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261213050610220394",
-    "status": "published",
-    "created_at": "2026-12-13T05:06:10.220428+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-13T05:06:16.190143+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135075055311662",
-          "post_id": "1135032983019547_122135075079311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_jQhtCCn7FcrlV8TNla78h\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Fjord Bliss: Milford Sound After Homer Tunnel",
     "caption": "From the dark tunnel to towering waterfalls—experience the awe in 60 seconds. 🌊🗻\n\n#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderWithZen",
     "hashtags": "#MilfordSound #NewZealand #FjordAdventure #MindfulTravel #WanderWithZen",
@@ -2721,6 +2664,65 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_lVHqeNaq1jwfQm8Kb8bnm\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunrise Whisper at Machu Picchu",
+    "caption": "From the rhythmic click of the train to the mist‑kissed peaks, discover the soul‑soothing path to the lost city. 🌄✨\n\n#MachuPicchu #IncaTrail #MindfulTravel #WanderWithZen #AndesAdventure #TravelInspiration #Peru",
+    "hashtags": "#MachuPicchu #IncaTrail #MindfulTravel #WanderWithZen #AndesAdventure #TravelInspiration #Peru",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Quick cut of the train winding through emerald valleys – window frame with clouds passing.",
+        "2️⃣ Close‑up of ticket being stamped, hands holding a reusable water bottle (mindful travel cue).",
+        "3️⃣ Arrival in Aguas Calientes: bustling market sounds, smiling locals.",
+        "4️⃣ Boarding the bright orange bus – door closing, wheels turning uphill.",
+        "5️⃣ Drone sweep over the Andes as the bus climbs, clouds parting.",
+        "6️⃣ First glimpse of Machu Picchu’s terraces through mist – slow‑motion reveal.",
+        "7️⃣ Sunrise over the citadel, golden light bathing stone walls.",
+        "8️⃣ Footsteps on ancient stone, hands gently touching glyphs – a moment of quiet reflection.",
+        "9️⃣ Closing frame: traveler seated on a stone ledge, eyes closed, breathing in the mountain air."
+      ],
+      "mood": "tranquil yet awe‑inspiring, with a gentle, meditative rhythm that invites viewers to breathe alongside the journey."
+    },
+    "cta": "Tap to watch the full journey and start planning your mindful escape to Machu Picchu today!",
+    "place": "Machu Picchu",
+    "image_url": "https://images.pexels.com/photos/16973651/pexels-photo-16973651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261225073239959809",
+    "status": "published",
+    "created_at": "2026-12-25T07:32:39.959852+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-25T07:32:46.123529+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136442815311662",
+          "post_id": "1135032983019547_122136442839311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ao9KWNbx6eqwQQg7Kp7S77G\"}}"
       },
       "x": {
         "status": "skipped",
