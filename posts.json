@@ -1,51 +1,5 @@
 [
   {
-    "title": "Milford Sound: Fjord of Whispering Waterfalls 🌊",
-    "caption": "From the darkness of Homer Tunnel to the luminous cliffs of Milford Sound—watch nature’s masterpiece unfold in just 45 seconds. Breathe in the mist, feel the awe, and let your wanderlust rise.\n\n#MilfordSound #NZAdventure #MindfulTravel #WaterfallWonders #FjordLife #TravelInspiration #NewZealand",
-    "hashtags": "#MilfordSound #NZAdventure #MindfulTravel #WaterfallWonders #FjordLife #TravelInspiration #NewZealand",
-    "video_idea": "Shot 1: Drone swoop over sheer cliffs as sunrise paints the fjord in gold.  Shot 2: Quick cut inside Homer Tunnel—headlights flicker, rhythmic hum.  Shot 3: Slow‑motion close‑up of cascading waterfalls, mist catching the light.  Shot 4: Small cruise boat gliding, passengers in quiet meditation, gentle piano overlay.  Shot 5: Wide panoramic reveal from the deck at golden hour, clouds drifting over the water.  Mood: Awe‑inspiring, tranquil, meditative with a soft ambient soundscape.",
-    "cta": "Tap ‘Learn More’ to download our free Mindful‑Travel Guide for Milford Sound and start planning your soul‑renewing adventure today!",
-    "place": "Milford Sound",
-    "image_url": "https://images.pexels.com/photos/237260/pexels-photo-237260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261213085707142970",
-    "status": "published",
-    "created_at": "2026-12-13T08:57:07.143008+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-13T08:57:12.132679+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135093205311662",
-          "post_id": "1135032983019547_122135093229311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1DZRXgOJCiCJgMtkCmgcq1\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Fjord Whisper: From Tunnel to Tide",
     "caption": "Drive through the dark heart of Homer Tunnel, then let Milford Sound’s waterfalls and cliffs awaken your senses. 🌊✨\n\n#MilfordSound #FjordLife #MindfulTravel #WanderWithZen #NZAdventure #NewZealand",
     "hashtags": "#MilfordSound #FjordLife #MindfulTravel #WanderWithZen #NZAdventure #NewZealand",
@@ -2723,6 +2677,64 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJXJLHWyJ0H4xvmSxGJ7_VP\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Machu Picchu Sunrise: From Train to Temple",
+    "caption": "Ride the rails, feel the mist, and greet the ancient citadel as the first light paints the Andes gold. 🌄✨ #MindfulAdventure\n\n#MachuPicchu #IncaTrail #MindfulTravel #WanderWithZen #AndesAdventure #TravelMindfully #Peru",
+    "hashtags": "#MachuPicchu #IncaTrail #MindfulTravel #WanderWithZen #AndesAdventure #TravelMindfully #Peru",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Train departure: close‑up of ticket & rolling wheels against mountain backdrop.",
+        "2️⃣ Window view: clouds swirling over the Andes, soft sunrise glow.",
+        "3️⃣ Arrival in Aguas Calientes: bustling market sounds, quick street stroll.",
+        "4️⃣ Bus ascent: winding road climbing steep cliffs, rhythmic engine hum.",
+        "5️⃣ Sunrise reveal: drone pull‑up over Machu Picchu as golden light hits stone terraces.",
+        "6️⃣ Detail focus: hand‑run over a perfectly cut Inca stone, whisper of history.",
+        "7️⃣ Mindful breath: traveler pauses, inhales deep, eyes closed, mountains behind.",
+        "8️⃣ Closing wide: panoramic sweep of the citadel with ambient flute music."
+      ],
+      "mood": "Awe‑filled, serene, and gently adventurous – inviting viewers to feel the pulse of the Andes while staying grounded in the moment."
+    },
+    "cta": "Tap ‘Learn More’ to start planning your own mindful pilgrimage to Machu Picchu today! 🌿🚂",
+    "place": "Machu Picchu",
+    "image_url": "https://images.pexels.com/photos/17030795/pexels-photo-17030795.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261225215529086396",
+    "status": "published",
+    "created_at": "2026-12-25T21:55:29.086417+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-25T21:55:34.776399+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136532719311662",
+          "post_id": "1135032983019547_122136532743311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARKRKHybuGGvvMJsRrbg2S3\"}}"
       },
       "x": {
         "status": "skipped",
