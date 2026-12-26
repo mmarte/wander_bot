@@ -1,62 +1,5 @@
 [
   {
-    "title": "Jeju’s Secret Trails: From Lava Tubes to Hallasan Peaks",
-    "caption": "Feel the pulse of Jeju’s volcanic heart—wander hidden lava caves, chase waterfalls, and summit Hallasan. 🌋✨ Let the island’s rhythm guide your next mindful adventure.\n\n#JejuIsland #VolcanicVoyage #MindfulTravel #NatureLovers #Hallasan #LavaTube #WaterfallWander #SouthKorea",
-    "hashtags": "#JejuIsland #VolcanicVoyage #MindfulTravel #NatureLovers #Hallasan #LavaTube #WaterfallWander #SouthKorea",
-    "video_idea": {
-      "shot_list": [
-        "Opening drone sweep over the emerald coastline at sunrise.",
-        "Close‑up of steam rising from Manjanggul lava tube entrance.",
-        "Hand‑held walk through the glowing basalt tunnel.",
-        "Slow‑motion splash of Jeongbang waterfall from a low angle.",
-        "Time‑lapse of clouds racing over Hallasan’s summit.",
-        "Driving along the coastal road with the wind in the hair—window‑shot of a smiling traveler.",
-        "Final wide shot of the island’s silhouette at golden hour."
-      ],
-      "mood": "Calm yet adventurous – a blend of awe‑inspiring wonder and gentle mindfulness, set to a soft ambient track with subtle Korean instruments."
-    },
-    "cta": "Pack your curiosity and share your own Jeju moments with #WanderwithZen!",
-    "place": "Jeju Island",
-    "image_url": "https://images.pexels.com/photos/34350149/pexels-photo-34350149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261214152756042537",
-    "status": "published",
-    "created_at": "2026-12-14T15:27:56.042577+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-14T15:28:01.793463+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135234025311662",
-          "post_id": "1135032983019547_122135234049311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUycT7Y45EF8XqMJqKm86UM\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Turquoise Dreams: Bora Bora Lagoon Escape",
     "caption": "Glide into the heart of Bora Bora’s crystal lagoon, where Mount Otemanu watches over every ripple. 🌊✨ #MindfulTravel\n\n['#BoraBora', '#TurquoiseLagoon', '#MountOtemanu', '#MindfulTravel', '#WanderWithZen', '#AdventureAwaits'] #FrenchPolynesia",
     "hashtags": "['#BoraBora', '#TurquoiseLagoon', '#MountOtemanu', '#MindfulTravel', '#WanderWithZen', '#AdventureAwaits'] #FrenchPolynesia",
@@ -2733,6 +2676,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbUKmGAFN4K0V4lgPWkxRky\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Towering Dreams: Patagonia’s W Trek",
+    "caption": "From sunrise on the Torres to the mirror‑still lakes, every step whispers adventure. 🌄✨\n\n#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #Chile",
+    "hashtags": "#TorresDelPaine #Patagonia #WTrek #MindfulTravel #NatureLovers #Chile",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep over the granite towers at golden hour",
+        "Close‑up of turquoise lake reflections with gentle ripples",
+        "Boots crunching on the trail as mist rolls in",
+        "Traveler pausing for a mindful breath on a ridge",
+        "Campfire glow under a star‑filled sky"
+      ],
+      "mood": "Epic yet tranquil – awe‑inspiring scenery paired with calm, mindful moments",
+      "duration": "≈60 seconds, fast‑cut with smooth transitions"
+    },
+    "cta": "Tap ‘Learn More’ to download our free W‑Trek mindfulness guide and start planning your Patagonia escape!",
+    "place": "Torres del Paine",
+    "image_url": "https://images.pexels.com/photos/28551773/pexels-photo-28551773.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261226204532862069",
+    "status": "published",
+    "created_at": "2026-12-26T20:45:32.862105+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-26T20:45:38.480735+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136624381311662",
+          "post_id": "1135032983019547_122136624405311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1hImlyas9X2mzXzSvrkexz\"}}"
       },
       "x": {
         "status": "skipped",
