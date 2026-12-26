@@ -1,61 +1,5 @@
 [
   {
-    "title": "Jeju’s Volcanic Heartbeat 🌋",
-    "caption": "From sunrise on Hallasan’s summit to hidden lava tubes and misty waterfalls—experience Jeju’s wild, mindful rhythm in 60 seconds. 🌿✨\n\n#JejuIsland #Hallasan #LavaTubeAdventure #MindfulTravel #NatureLovers #TravelInspo #WanderWithZen #SouthKorea",
-    "hashtags": "#JejuIsland #Hallasan #LavaTubeAdventure #MindfulTravel #NatureLovers #TravelInspo #WanderWithZen #SouthKorea",
-    "video_idea": {
-      "mood": "Calm‑yet‑invigorating, with a touch of awe‑inspired wonder",
-      "shot_list": [
-        "1️⃣ Drone sweep over the emerald coastline at golden hour",
-        "2️⃣ Close‑up of sunrise breaking over Hallasan’s peak",
-        "3️⃣ Steadicam glide through the cool, glowing interior of Manjanggul Lava Tube",
-        "4️⃣ Slow‑motion splash of Cheonjiyeon waterfall with mist catching the light",
-        "5️⃣ POV footstep shots on the coastal road, wind in hair, seashells on the path",
-        "6️⃣ Final wide‑angle sunset over the island’s volcanic silhouette, text overlay: \"Breathe. Explore. Return renewed.\""
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to download the mindful Jeju trail guide and start planning your soul‑refreshing adventure today!",
-    "place": "Jeju Island",
-    "image_url": "https://images.pexels.com/photos/34350262/pexels-photo-34350262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261214091525239880",
-    "status": "published",
-    "created_at": "2026-12-14T09:15:25.239921+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-14T09:15:29.913048+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135181789311662",
-          "post_id": "1135032983019547_122135181813311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMFSyb_bonjBA9Jw-8YcjG7\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Jeju’s Secret Trails: From Lava Tubes to Hallasan Peaks",
     "caption": "Feel the pulse of Jeju’s volcanic heart—wander hidden lava caves, chase waterfalls, and summit Hallasan. 🌋✨ Let the island’s rhythm guide your next mindful adventure.\n\n#JejuIsland #VolcanicVoyage #MindfulTravel #NatureLovers #Hallasan #LavaTube #WaterfallWander #SouthKorea",
     "hashtags": "#JejuIsland #VolcanicVoyage #MindfulTravel #NatureLovers #Hallasan #LavaTube #WaterfallWander #SouthKorea",
@@ -2730,6 +2674,65 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsT3k45YMBgVHJi9bLwbBpZ\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Torres del Paine: Granite Giants & Turquoise Waters",
+    "caption": "Feel the pulse of Patagonia as towering granite spires rise above crystal‑blue lagoons. One step on the W Trek, and the wilderness writes its own meditation.\n\n['#WanderWithZen', '#TorresDelPaine', '#Patagonia', '#WTrek', '#NatureTherapy', '#TravelMindfully'] #Chile",
+    "hashtags": "['#WanderWithZen', '#TorresDelPaine', '#Patagonia', '#WTrek', '#NatureTherapy', '#TravelMindfully'] #Chile",
+    "video_idea": {
+      "duration": "60 seconds (vertical)",
+      "mood": "Epic yet contemplative – sunrise gold, crisp air, soft ambient sound of wind and distant wildlife.",
+      "shot_list": [
+        "0–5s: Drone sweep over the three granite towers at sunrise, golden light glinting on the peaks.",
+        "5–12s: Close‑up of turquoise water rippling in Lago Nordenskjöld, reflected sky.",
+        "12–20s: Hiker’s boots stepping onto the trail, POV of the path winding between the towers.",
+        "20–30s: Slow‑motion of a lone condor soaring, then a quick cut to a hand touching a smooth stone.",
+        "30–40s: Pan across the W‑trek ridge, mist rolling over the valleys, breath visible.",
+        "40–50s: Sunset timelapse – colors shifting over the mountains, firelight of a campfire flickering.",
+        "50–58s: Traveler sitting on a rock, eyes closed, inhaling; overlay of a gentle mantra text: “Breathe in wonder, exhale gratitude.”",
+        "58–60s: Wanderwithzen logo + soft fade to CTA."
+      ]
+    },
+    "cta": "Ready to walk the wonder? Tap ‘Learn More’ and join our guided W‑Trek adventure today!",
+    "place": "Torres del Paine",
+    "image_url": "https://images.pexels.com/photos/30359266/pexels-photo-30359266.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261226175745743827",
+    "status": "published",
+    "created_at": "2026-12-26T17:57:45.743862+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-26T17:57:52.018007+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136612747311662",
+          "post_id": "1135032983019547_122136612771311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbUKmGAFN4K0V4lgPWkxRky\"}}"
       },
       "x": {
         "status": "skipped",
