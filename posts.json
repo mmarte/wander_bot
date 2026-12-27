@@ -1,60 +1,5 @@
 [
   {
-    "title": "Turquoise Dream: Bora Bora’s Hidden Lagoon",
-    "caption": "From Vaitape’s dock to the heart of the lagoon, watch Mount Otemanu rise in turquoise splendor. 🌊✨\n\n#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulAdventure #WanderWithZen #FrenchPolynesia",
-    "hashtags": "#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulAdventure #WanderWithZen #FrenchPolynesia",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone lift‑off over Vaitape at sunrise, revealing the calm harbor.",
-        "2️⃣ Close‑up of the wooden boat skimming crystal‑blue water.",
-        "3️⃣ POV glide toward Mount Otemanu, gentle waves lapping the hull.",
-        "4️⃣ Aerial 360° sweep around the lagoon, catching coral reefs and reflections.",
-        "5️⃣ Sunset silhouette of Mount Otemanu, soft pastel sky and whispering breeze."
-      ],
-      "mood": "Serene, awe‑inspiring, meditative – a gentle invitation to breathe with the sea."
-    },
-    "cta": "Ready to drift into bliss? Book your mindful escape now and tag @Wanderwithzen on your journey!",
-    "place": "Bora Bora",
-    "image_url": "https://images.pexels.com/photos/1536428/pexels-photo-1536428.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261215151136960476",
-    "status": "published",
-    "created_at": "2026-12-15T15:11:36.960516+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-15T15:11:43.128366+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135333493311662",
-          "post_id": "1135032983019547_122135333517311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6oVktoIbC0ZQdeeNylbYct\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Lagoon Whisper: Bora Bora’s Turquoise Dream 🌊",
     "caption": "Sail from Vaitape into the crystal‑blue embrace of Mount Otemanu’s lagoon. Feel the hush of waves, the pulse of the island, and let the horizon call you home. 🌺✨\n\n#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulTravel #WanderWithZen #OceanEscape #TravelInspo #FrenchPolynesia",
     "hashtags": "#BoraBora #TurquoiseLagoon #MountOtemanu #MindfulTravel #WanderWithZen #OceanEscape #TravelInspo #FrenchPolynesia",
@@ -2731,6 +2676,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUdG2NM6bbCf5C1FJ8d8Vp2\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Ride the Icefields Parkway: Turquoise Dreams 🌊🏔️",
+    "caption": "From emerald waters to sky‑piercing peaks, Banff’s Icefields Parkway is a moving meditation. Let the road guide your breath and your soul.\n\n#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
+    "hashtags": "#Banff #IcefieldsParkway #TurquoiseLakes #RockyMountains #MindfulTravel #WanderWithZen #BanffNationalPark #Canada",
+    "video_idea": {
+      "shot_list": [
+        "0-3s: Drone rise over Lake Louise at sunrise, turquoise surface shimmering.",
+        "4-7s: Close‑up of a hand gently touching the water, ripples forming.",
+        "8-12s: POV driving shot on the Parkway, mountains framing the road.",
+        "13-16s: Slow‑motion pan of the Bow River cutting through pine forests.",
+        "17-20s: Time‑lapse of clouds racing over Mt. Fairview.",
+        "21-24s: Sunset silhouette of a lone hiker on a ridge, breathing deeply.",
+        "25-30s: Fade to logo with gentle ambient music ending on a soft chime."
+      ],
+      "mood": "Calm yet adventurous – a blend of awe‑inspiring grandeur and quiet mindfulness."
+    },
+    "cta": "Tap ‘Share’ if you feel the call of the Rockies, and tag a friend you'd love to explore this serenity with!",
+    "place": "Banff National Park",
+    "image_url": "https://images.pexels.com/photos/13579476/pexels-photo-13579476.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261227182333598389",
+    "status": "published",
+    "created_at": "2026-12-27T18:23:33.598426+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-27T18:23:40.104701+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136773157311662",
+          "post_id": "1135032983019547_122136773181311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW6IlLA8cI8eFJsJVZrfW20\"}}"
       },
       "x": {
         "status": "skipped",
