@@ -1,61 +1,5 @@
 [
   {
-    "title": "Blue Whisper: A Day in Chefchaouen",
-    "caption": "Stroll the sapphire streets of Chefchaouen, where every corner hums a calming melody of color and culture. 🌿💙 #MindfulTravel\n\n#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #Morocco",
-    "hashtags": "#Chefchaouen #BlueCity #RifMountains #TravelMindfully #WanderwithZen #Morocco",
-    "video_idea": {
-      "mood": "Serene, reflective, uplifting",
-      "shot_list": [
-        "Opening drone sweep over the blue rooftops at sunrise",
-        "Close‑up of a hand tracing a hand‑painted door",
-        "Slow‑motion walk through winding alleys, sun filtering through arches",
-        "Local artisan pouring mint tea, steam swirling in the cool air",
-        "Panoramic view from the Kasbah overlooking the town",
-        "Sunset fade‑out with a gentle guitar strum"
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to explore our mindful adventure package in Chefchaouen and book your serene escape today!",
-    "place": "Chefchaouen",
-    "image_url": "https://images.pexels.com/photos/34679946/pexels-photo-34679946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261216075800172682",
-    "status": "published",
-    "created_at": "2026-12-16T07:58:00.172710+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-16T07:58:04.974407+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135404317311662",
-          "post_id": "1135032983019547_122135404341311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AB17XeGySFdvEjVXGh2gmf6\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Blue Bliss in Chefchaouen 🌿💙",
     "caption": "Wander the turquoise alleys of Morocco’s hidden gem. Every turn feels like a breath of calm. 🌌✨ #MindfulTravel\n\n#Chefchaouen #BlueCity #RifMountains #TravelWithZen #NatureTherapy #Wanderlust #Morocco",
     "hashtags": "#Chefchaouen #BlueCity #RifMountains #TravelWithZen #NatureTherapy #Wanderlust #Morocco",
@@ -2730,6 +2674,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AX8l56jcUFEJs6QF6zHRJ2D\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Plitvice Lakes: Nature’s Turquoise Symphony",
+    "caption": "Step onto the wooden pathways and let the cascading waterfalls of Plitvice guide your breath. 🌊✨ Feel the earth’s pulse in every turquoise ripple. #MindfulTravel\n\n#PlitviceLakes #Croatia #NatureLovers #TravelMindfully #WaterfallWander #EcoAdventure",
+    "hashtags": "#PlitviceLakes #Croatia #NatureLovers #TravelMindfully #WaterfallWander #EcoAdventure",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Opening aerial drone sweep over the terraced lakes at sunrise, golden light glimmering on turquoise water.",
+        "2️⃣ Close‑up of water droplets falling from a waterfall, captured in slow‑motion.",
+        "3️⃣ POV walk on the wooden boardwalk, camera gliding past moss‑covered rocks and mist.",
+        "4️⃣ Time‑lapse of clouds drifting over the lake’s surface, highlighting the ever‑changing colors.",
+        "5️⃣ Mindful pause: a traveler sitting on a rock, eyes closed, inhaling the fresh forest air.",
+        "6️⃣ Final wide shot pulling back to reveal the full cascade network, ending with a sunrise glow."
+      ],
+      "mood": "Serene, awe‑inspiring, and gently meditative – a visual meditation that invites viewers to breathe with the landscape."
+    },
+    "cta": "Ready to wander with Zen? 🌍 Click ‘Learn More’ to plan your mindful escape to Plitvice Lakes today!",
+    "place": "Plitvice Lakes",
+    "image_url": "https://images.pexels.com/photos/34939190/pexels-photo-34939190.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261228075515970421",
+    "status": "published",
+    "created_at": "2026-12-28T07:55:15.970448+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-28T07:55:20.963561+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136829353311662",
+          "post_id": "1135032983019547_122136829377311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXannA7U1gIlwjdjSm7OPTw\"}}"
       },
       "x": {
         "status": "skipped",
