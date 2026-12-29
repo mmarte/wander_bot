@@ -1,62 +1,5 @@
 [
   {
-    "title": "Cloud‑Kissed Pillars: Zhangjiajie's Skyward Adventure",
-    "caption": "Walk among mist‑wrapped sandstone giants, stride the glass bridge, and let the mountain trails awaken your senses. 🌥️🗺️ #MindfulTravel\n\n['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
-    "hashtags": "['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
-    "video_idea": {
-      "mood": "Ethereal, uplifting, and meditative – sunrise light filtering through clouds, gentle ambient soundscape with distant wind chimes.",
-      "shot_list": [
-        "1️⃣ Opening aerial drone sweep over the sea of sandstone pillars at sunrise, clouds rolling beneath.",
-        "2️⃣ Close‑up of mist curling around a single pillar, slow focus pull to reveal texture.",
-        "3️⃣ POV step onto the glass bridge – feet, trembling glass, vast drop below, breath audible.",
-        "4️⃣ Slow‑motion pan of the bridge swaying lightly in the wind, sun glinting off the glass.",
-        "5️⃣ Trail view: hiker’s boots crunching on mossy path, hands brushing ancient stone, sunrise rays breaking through trees.",
-        "6️⃣ Meditative pause – a traveler sitting on a rock, eyes closed, taking a deep inhale as clouds drift overhead.",
-        "7️⃣ Closing shot: silhouette of the pillars against a glowing sky, text overlay: “Find your higher ground.”"
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to start planning your mindful journey to Zhangjiajie today!",
-    "place": "Zhangjiajie",
-    "image_url": "https://images.pexels.com/photos/13195716/pexels-photo-13195716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261217014026154345",
-    "status": "published",
-    "created_at": "2026-12-17T01:40:26.154383+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-17T01:40:31.297845+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135486943311662",
-          "post_id": "1135032983019547_122135486967311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As2G46X4_L28D4P6o-yslxV\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Above the Clouds: Zhangjiajie's Sky‑High Adventure",
     "caption": "Step onto the glass, wander among ancient stone giants, and breathe the misty wonder of Zhangjiajie. 🌥️✨ #MindfulTravel\n\n#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
     "hashtags": "#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
@@ -2760,6 +2703,77 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7kIJsPJEnnVDjQcPQKKXlP\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sun‑Kissed Steps: From Fira to Oia 🌊🏛️",
+    "caption": "Feel the wind, hear the waves, and watch the white villages rise above the blue caldera. One cliff‑side walk, endless inspiration. ✨ #MindfulTravel\n\n#Santorini #FiraToOia #VolcanicViews #TravelWithZen #NatureLovers #WanderWithZen #Greece",
+    "hashtags": "#Santorini #FiraToOia #VolcanicViews #TravelWithZen #NatureLovers #WanderWithZen #Greece",
+    "video_idea": [
+      {
+        "shot": "Opening drone sweep over the caldera at sunrise, golden light spilling over white rooftops.",
+        "duration": "3s"
+      },
+      {
+        "shot": "Close‑up of feet stepping on the stone path, sand and pebbles shifting with each step.",
+        "duration": "2s"
+      },
+      {
+        "shot": "Slow‑motion pan of the cliff edge, turquoise sea crashing below.",
+        "duration": "3s"
+      },
+      {
+        "shot": "Mid‑shot of a traveler pausing at a viewpoint, inhaling deeply – breath visible in cool air.",
+        "duration": "2s"
+      },
+      {
+        "shot": "Time‑lapse of clouds drifting over Oia’s iconic blue domes as the sun climbs.",
+        "duration": "4s"
+      },
+      {
+        "shot": "Closing frame: silhouette of the traveler against the sunset, text overlay “Walk the wonder. Be present.”",
+        "duration": "3s"
+      }
+    ],
+    "cta": "Tap ‘Learn More’ for our guided mindful‑hike itinerary and bring serenity to your next adventure!",
+    "place": "Santorini",
+    "image_url": "https://images.pexels.com/photos/37844509/pexels-photo-37844509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261229204026699491",
+    "status": "published",
+    "created_at": "2026-12-29T20:40:26.699517+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-29T20:40:31.548228+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136981855311662",
+          "post_id": "1135032983019547_122136981879311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A86KSG-GSyQK7Nv6blzD2Rx\"}}"
       },
       "x": {
         "status": "skipped",
