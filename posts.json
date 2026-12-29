@@ -1,61 +1,5 @@
 [
   {
-    "title": "Above the Clouds: Zhangjiajie's Sky‑High Adventure",
-    "caption": "Step onto the glass, wander among ancient stone giants, and breathe the misty wonder of Zhangjiajie. 🌥️✨ #MindfulTravel\n\n#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
-    "hashtags": "#Zhangjiajie #GlassBridge #NatureTherapy #TravelMindfully #WanderWithZen #China",
-    "video_idea": {
-      "shot_list": [
-        "Drone sweep over sunrise‑kissed sandstone pillars shrouded in clouds",
-        "First‑person POV stepping onto the glass bridge – heart‑racing moment",
-        "Close‑up of hand on glass, clouds swirling below",
-        "Slow‑mo trek along a winding mountain trail, leaves whispering",
-        "Sunset silhouette of pillars, pause for a mindful breath",
-        "Pull‑back wide shot revealing the valley’s endless mist"
-      ],
-      "mood": "Ethereal, awe‑inspiring, calm adventure"
-    },
-    "cta": "Tap ‘Learn More’ to explore our guided mindful trek and book your next sky‑high escape!",
-    "place": "Zhangjiajie",
-    "image_url": "https://images.pexels.com/photos/39014255/pexels-photo-39014255.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261217070110403568",
-    "status": "published",
-    "created_at": "2026-12-17T07:01:10.403604+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-17T07:01:15.416598+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135508915311662",
-          "post_id": "1135032983019547_122135508939311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtQpMpfbYjiQ9Fo9qrOTF8Q\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cloud‑Kissed Pillars: Zhangjiajie Adventure",
     "caption": "From mist‑wrapped sandstone giants to the thrill of walking on glass above the abyss—discover a journey that lifts the spirit and grounds the soul. 🌥️✨\n\n#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderwithZen #China",
     "hashtags": "#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderwithZen #China",
@@ -2774,6 +2718,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A86KSG-GSyQK7Nv6blzD2Rx\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunset Trail: From Fira to Oia",
+    "caption": "Walk the white‑washed cliffs, feel the volcanic pulse, and watch the Aegean turn gold. 🌊✨\n\n#Santorini #FiraToOia #VolcanicVibes #TravelMindfully #WanderWithZen #Greece",
+    "hashtags": "#Santorini #FiraToOia #VolcanicVibes #TravelMindfully #WanderWithZen #Greece",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone lift‑off over the blue caldera at sunrise – reveal the island’s silhouette.",
+        "2️⃣ Close‑up of feet on the uneven cobblestones, dust kicking up with each step.",
+        "3️⃣ Slow pan across white villages clinging to the cliff edge, white doors and blue domes.",
+        "4️⃣ Gentle breeze rustling bougainvillea – capture petals in slow‑motion.",
+        "5️⃣ Time‑lapse of the sun sinking behind Oia’s iconic windmills.",
+        "6️⃣ Traveler pauses, inhales deeply, eyes closed – a moment of mindful presence.",
+        "7️⃣ End card: Wanderwithzen logo + “Find your calm on the trail.”"
+      ],
+      "mood": "Calm, awe‑inspiring, meditative"
+    },
+    "cta": "Tap ‘Follow’ for more mindful adventures and drop a 🌅 if you’d walk this trail too!",
+    "place": "Santorini",
+    "image_url": "https://images.pexels.com/photos/14712767/pexels-photo-14712767.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261229224058290589",
+    "status": "published",
+    "created_at": "2026-12-29T22:40:58.290627+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-29T22:41:04.192332+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136987711311662",
+          "post_id": "1135032983019547_122136987735311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjqnLtn9tqvOW0b7XIaqKUH\"}}"
       },
       "x": {
         "status": "skipped",
