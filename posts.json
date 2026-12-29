@@ -1,62 +1,5 @@
 [
   {
-    "title": "Blue Dreams in Chefchaouen 🌿💙",
-    "caption": "Step into the living watercolor of Chefchaouen’s blue alleys. Feel the mountain breeze, hear the gentle hum of locals, and let every shade remind you to breathe deeper. 🌍✨ #WanderWithZen\n\n#Chefchaouen #BlueCity #RifMountains #MindfulTravel #NatureLovers #ExploreMorocco #TravelInspiration #Morocco",
-    "hashtags": "#Chefchaouen #BlueCity #RifMountains #MindfulTravel #NatureLovers #ExploreMorocco #TravelInspiration #Morocco",
-    "video_idea": {
-      "mood": "Calm yet uplifting – a blend of serene blues and soft ambient sounds.",
-      "shot_list": [
-        "1. Opening drone sweep over the Rif mountains, descending into the blue‑washed town.",
-        "2. Close‑up of a hand brushing past a sun‑worn blue door, revealing intricate tilework.",
-        "3. Slow‑motion walk through a winding alley, sunlight filtering through blue walls.",
-        "4. Quick cut to a local tea stall – steam rising, a friendly smile exchanged.",
-        "5. Time‑lapse of clouds drifting over the town at golden hour, the blues deepening.",
-        "6. Final wide shot from a hilltop, the town a splash of blue against the horizon."
-      ],
-      "duration": "30‑45 seconds"
-    },
-    "cta": "Ready to paint your own adventure? Click ‘Learn More’ for a guided mindfulness trek in Chefchaouen and book your blue‑hued escape today!",
-    "place": "Chefchaouen",
-    "image_url": "https://images.pexels.com/photos/5472518/pexels-photo-5472518.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261216232444657025",
-    "status": "published",
-    "created_at": "2026-12-16T23:24:44.657064+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-16T23:24:50.482301+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135476899311662",
-          "post_id": "1135032983019547_122135476923311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArjvNPyGg5IHbGEM2yA7DyI\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cloud‑Kissed Pillars: Zhangjiajie's Skyward Adventure",
     "caption": "Walk among mist‑wrapped sandstone giants, stride the glass bridge, and let the mountain trails awaken your senses. 🌥️🗺️ #MindfulTravel\n\n['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
     "hashtags": "['#Zhangjiajie', '#NatureTherapy', '#GlassBridge', '#MindfulAdventure', '#TravelChina', '#WanderWithZen'] #China",
@@ -2761,6 +2704,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3FIoKzi6ENr_qfHc2-80CC\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunset Trail: Fira ➜ Oia 🌅",
+    "caption": "Walk the white‑washed cliff path, feel the volcanic breeze, and watch Santorini’s sky ignite. Every step is a breath of mindful adventure. 🌊🏛️\n\n#Santorini #GreekIsles #MindfulTravel #CliffWalk #SunsetChasers #WanderWithZen #Greece",
+    "hashtags": "#Santorini #GreekIsles #MindfulTravel #CliffWalk #SunsetChasers #WanderWithZen #Greece",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone opening: sweeping aerial view of the blue caldera and white villages at golden hour.",
+        "2️⃣ Close‑up of feet on the limestone path, gentle steps echoing the sea below.",
+        "3️⃣ Slow‑motion of wind fluttering a traditional blue door, capturing texture.",
+        "4️⃣ POV turn: panoramic sweep from Fira’s bustling streets to Oia’s quiet cliffs.",
+        "5️⃣ Time‑lapse of the sun dipping behind the caldera, colors shifting from amber to violet.",
+        "6️⃣ Final frame: silhouette of a traveler meditating on the edge, waves whispering."
+      ],
+      "mood": "Serene, awe‑inspiring, and gently uplifting – a blend of adventure and mindfulness that invites viewers to breathe with the island."
+    },
+    "cta": "Ready to feel the island’s heartbeat? Pack your sandals, hit play, and join us on the cliff walk. 🌍✨ Share your own Santorini sunrise in the comments!",
+    "place": "Santorini",
+    "image_url": "https://images.pexels.com/photos/37844509/pexels-photo-37844509.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261229080047745508",
+    "status": "published",
+    "created_at": "2026-12-29T08:00:47.745542+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-29T08:00:53.505073+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136924165311662",
+          "post_id": "1135032983019547_122136924189311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7kIJsPJEnnVDjQcPQKKXlP\"}}"
       },
       "x": {
         "status": "skipped",
