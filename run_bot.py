@@ -24,8 +24,9 @@ def main():
 
     if args.action == "generate":
         # Posts must be about real places people can travel to. The workflow
-        # passes a generic theme, so rotate one real place per day and write
-        # about that; a specific --location passed by hand is used as-is.
+        # passes a generic theme, so rotate one real place per 6-hour slot
+        # and write about that; a specific --location passed by hand is
+        # used as-is.
         generic = args.location in ("travel, nature, hidden places, and mindful adventure", "a mountain lake")
         ideas = []
         places = []

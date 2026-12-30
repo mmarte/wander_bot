@@ -95,11 +95,23 @@ REAL_PLACES = [
 
 
 def pick_place(offset: int = 0) -> Dict[str, str]:
-    """One real, visitable place per UTC day (rotates through REAL_PLACES)."""
+    """One real, visitable place per 6-hour UTC slot (rotates through
+    REAL_PLACES), so the day's four posts are not all about the same place
+    (2026-12-29: four Santorini posts in a row)."""
     from datetime import datetime, timezone
 
-    day_index = int(datetime.now(timezone.utc).timestamp() // 86400)
-    return REAL_PLACES[(day_index + offset) % len(REAL_PLACES)]
+    slot_index = int(datetime.now(timezone.utc).timestamp() // (6 * 3600))
+    return REAL_PLACES[(slot_index + offset) % len(REAL_PLACES)]
+
+
+def _normalize_hashtags(value) -> str:
+    """Hashtags as a plain space-joined string. The model sometimes returns
+    a JSON list; str(list) would publish "['#Bali', ...]" verbatim
+    (2026-12-30 Bali post)."""
+    if isinstance(value, (list, tuple)):
+        tags = [str(tag).strip() for tag in value if str(tag).strip()]
+        return " ".join(tags)
+    return str(value or "").strip()
 
 
 def _normalize(text: str) -> str:
@@ -249,7 +261,7 @@ class SocialContentGenerator:
                     payload = None
         if isinstance(payload, dict):
             caption = str(payload.get("caption") or "Discover the next adventure!").strip()
-            hashtags = str(payload.get("hashtags") or "#travel #adventure").strip()
+            hashtags = _normalize_hashtags(payload.get("hashtags")) or "#travel #adventure"
             if hashtags and hashtags not in caption:
                 caption = f"{caption}\n\n{hashtags}"
             return {
