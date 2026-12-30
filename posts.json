@@ -1,63 +1,6 @@
 [
   {
     "title": "Cloud‑Kissed Pillars: Zhangjiajie Adventure",
-    "caption": "From mist‑wrapped sandstone giants to the thrill of walking on glass above the abyss—discover a journey that lifts the spirit and grounds the soul. 🌥️✨\n\n#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderwithZen #China",
-    "hashtags": "#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderwithZen #China",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over towering sandstone pillars at sunrise, clouds swirling below.",
-        "2️⃣ Close‑up of mist rolling over the tops, sunlight piercing like ribbons.",
-        "3️⃣ POV step onto the glass bridge – the world drops away.",
-        "4️⃣ Slow‑motion footfall on the transparent floor, echoing heartbeat.",
-        "5️⃣ Wide pan of the canyon from the bridge, birds soaring.",
-        "6️⃣ Trail‑run through forested ridges, leaves rustling, breath visible.",
-        "7️⃣ Moment of pause: traveler meditating on a cliff edge, clouds below."
-      ],
-      "mood": "Ethereal awe meets grounded mindfulness – a blend of awe‑inspiring vistas and quiet, present‑moment reflection."
-    },
-    "cta": "Tap ‘Learn More’ to start planning your own cloud‑high escape and join the mindful adventure with WanderwithZen!",
-    "place": "Zhangjiajie",
-    "image_url": "https://images.pexels.com/photos/14023046/pexels-photo-14023046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261217181531636128",
-    "status": "published",
-    "created_at": "2026-12-17T18:15:31.636162+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-17T18:15:36.829475+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135562315311662",
-          "post_id": "1135032983019547_122135562345311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6ti6X-qCs7jxi2mcr4YB6h\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
-    "title": "Cloud‑Kissed Pillars: Zhangjiajie Adventure",
     "caption": "From mist‑shrouded sandstone giants to stepping on glass above the abyss—feel the height, breathe the wonder. 🌄✨\n\n#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
     "hashtags": "#Zhangjiajie #GlassBridge #MindfulTravel #NatureLovers #WanderWithZen #China",
     "video_idea": {
@@ -2775,6 +2718,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjqnLtn9tqvOW0b7XIaqKUH\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Scooter Serenity: Bali’s Green & Blue Escape",
+    "caption": "From sunrise over Ubud’s emerald terraces to the roar of waves at Kuta—join our scooter‑soul ride across Bali’s heart. 🌾🏄‍♀️✨\n\n#BaliAdventure #ScooterJourney #RiceTerraceMagic #TempleVibes #SurfDreams #MindfulTravel #Indonesia",
+    "hashtags": "#BaliAdventure #ScooterJourney #RiceTerraceMagic #TempleVibes #SurfDreams #MindfulTravel #Indonesia",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep over Tegallalang rice terraces at golden hour",
+        "Close‑up of scooter wheels rolling down a winding road",
+        "Quick cut: rider stopping at a quiet temple, incense smoke swirling",
+        "Hand‑held POV riding through lush jungle path",
+        "Sunset surf session at Kuta Beach – wave carving",
+        "Slow‑motion sip of coconut water with Bali sunset backdrop"
+      ],
+      "mood": "Calm yet exhilarating, vibrant colors, ambient nature sounds + soft acoustic guitar"
+    },
+    "cta": "Tap ‘Learn More’ to download our free 3‑day Bali scooter itinerary and start your mindful ride!",
+    "place": "Bali",
+    "image_url": "https://images.pexels.com/photos/35219409/pexels-photo-35219409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261230014441096786",
+    "status": "published",
+    "created_at": "2026-12-30T01:44:41.096824+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-30T01:44:46.228652+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122136999531311662",
+          "post_id": "1135032983019547_122136999555311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHdtrNNqqsY3BQqa3nMIixQ\"}}"
       },
       "x": {
         "status": "skipped",
