@@ -1,61 +1,5 @@
 [
   {
-    "title": "Sunset Sojourn: Amalfi Coast Cliff Cruise",
-    "caption": "Glide past pastel cliff villages, feel the sea breeze, and let the horizon whisper calm. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #Amalfi #TravelMeditation #CliffsideViews #WanderWithZen #Italy",
-    "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelMeditation #CliffsideViews #WanderWithZen #Italy",
-    "video_idea": {
-      "mood": "Serene yet adventurous, with soft golden light and gentle ambient waves.",
-      "shot_list": [
-        "1️⃣ Drone sweep over Positano’s pastel houses at sunrise.",
-        "2️⃣ Close‑up of hands steering a small boat, water glistening.",
-        "3️⃣ Slow‑motion of the sun dipping behind cliff‑side villas.",
-        "4️⃣ POV drive along the winding coastal road, windows framing the sea.",
-        "5️⃣ Quick cut to a mindful pause: a traveler sipping espresso on a terrace, eyes on the horizon.",
-        "6️⃣ Final wide shot of Amalfi town lights twinkling as night falls."
-      ]
-    },
-    "cta": "Tap to watch the full journey and download our guided meditation route for your next Amalfi adventure!",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/17855614/pexels-photo-17855614.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261218000030692047",
-    "status": "published",
-    "created_at": "2026-12-18T00:00:30.692085+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-18T00:00:38.321303+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135586939311662",
-          "post_id": "1135032983019547_122135586963311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFi5XCeJ_fIa8PyoQdlwOo1\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Cliffside Dreams: Amalfi Coast",
     "caption": "Sun‑kissed cliffs, turquoise waves, and a heart‑opening ride from Positano to Amalfi. 🌊✨ #MindfulTravel\n\n#AmalfiCoast #Positano #Amalfi #TravelMindfully #WanderWithZen #SeaViews #AdventureAwaits #Italy",
     "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelMindfully #WanderWithZen #SeaViews #AdventureAwaits #Italy",
@@ -2776,6 +2720,61 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-TtRxcGvRjYEKdRQFFdR3H\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Cliffside Calm: Faroe Islands in 60 Seconds",
+    "caption": "From towering sea cliffs to whisper‑soft grass roofs, the Faroe Islands invite you to breathe, explore, and find stillness in the North Atlantic wild. 🌊🏞️\n\n#FaroeIslands #Travel #NatureLovers #MindfulAdventure #SeaCliffs #GrassRoofs #TunnelDrive #Denmark",
+    "hashtags": "#FaroeIslands #Travel #NatureLovers #MindfulAdventure #SeaCliffs #GrassRoofs #TunnelDrive #Denmark",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep over dramatic sea cliffs at sunrise, mist hugging the rock faces.",
+        "2️⃣ Slow‑pan across a pastel‑green, grass‑roofed village (Gásadalur) perched on a fjord.",
+        "3️⃣ Inside‑car POV: driving through a dark tunnel, emerging into a breathtaking fjord vista.",
+        "4️⃣ Close‑up of waves crashing against basalt, captured in ultra‑slow motion.",
+        "5️⃣ Traveler seated on a cliff edge, eyes closed, meditating as the wind whistles."
+      ],
+      "mood": "Serene, awe‑inspiring, and gently reflective – a calm invitation to wander mindfully."
+    },
+    "cta": "Ready for your next mindful escape? Hit follow and let Wanderwithzen guide you to the world’s hidden horizons. 🌍✨",
+    "place": "Faroe Islands",
+    "image_url": "https://images.pexels.com/photos/37310693/pexels-photo-37310693.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261230200621195642",
+    "status": "published",
+    "created_at": "2026-12-30T20:06:21.195686+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-30T20:06:25.779928+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137080153311662",
+          "post_id": "1135032983019547_122137080177311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJMM5i9zQYw2E0qrn5FNs59\"}}"
       },
       "x": {
         "status": "skipped",
