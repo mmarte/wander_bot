@@ -1,61 +1,5 @@
 [
   {
-    "title": "Sunlit Spirals: Amalfi Coast Adventure",
-    "caption": "From Positano’s pastel cliffs to Amalfi’s historic harbor—feel the sea breeze, taste lemon zest, and let your soul wander. 🌊✨\n\n#AmalfiCoast #TravelMindfully #WanderwithZen #Positano #Amalfi #SeaRoad #Italy",
-    "hashtags": "#AmalfiCoast #TravelMindfully #WanderwithZen #Positano #Amalfi #SeaRoad #Italy",
-    "video_idea": {
-      "shots": [
-        "Drone sweep over cliff villages at sunrise, revealing turquoise Tyrrhenian Sea",
-        "Close‑up of lemon trees swaying in a gentle breeze",
-        "POV of a convertible cruising the winding coastal road between Positano and Amalfi",
-        "Boat cutting through crystal‑clear water, passing colorful houses perched on cliffs",
-        "Slow‑motion splash of waves against the rocky shoreline",
-        "Sunset toast on a terrace with a glass of limoncello, overlooking the glowing horizon"
-      ],
-      "mood": "Dreamy, uplifting, and meditative – a visual breath of fresh sea air"
-    },
-    "cta": "Tap to save this itinerary and start planning your mindful Amalfi escape!",
-    "place": "Amalfi Coast",
-    "image_url": "https://images.pexels.com/photos/26976122/pexels-photo-26976122.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261218210242640742",
-    "status": "published",
-    "created_at": "2026-12-18T21:02:42.640779+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-18T21:02:49.989213+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135692647311662",
-          "post_id": "1135032983019547_122135692671311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae2XBlyvhV6JZYsjpFCLQeJ\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Sunset Serenade: Amalfi Coast Cliff Villages",
     "caption": "From Positano’s pastel stairs to Amalfi’s historic harbor, ride the waves and wind for a soul‑refreshing escape. 🌊✨\n\n#AmalfiCoast #TravelMindfully #CliffsideAdventure #PositanoToAmalfi #WanderWithZen #Italy",
     "hashtags": "#AmalfiCoast #TravelMindfully #CliffsideAdventure #PositanoToAmalfi #WanderWithZen #Italy",
@@ -2751,6 +2695,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzZyhw7pFOyMyiR7GgqfQw_\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Jeju’s Volcanic Heartbeat 🌋",
+    "caption": "From sunrise on Hallasan’s summit to the hidden glow of Manjanggul lava tubes—follow our mindful trek across Jeju’s rugged coast. 🌊✨\n\n#JejuIsland #Hallasan #LavaTube #WaterfallWander #MindfulTravel #WanderWithZen #NatureLovers #Adventure #SouthKorea",
+    "hashtags": "#JejuIsland #Hallasan #LavaTube #WaterfallWander #MindfulTravel #WanderWithZen #NatureLovers #Adventure #SouthKorea",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep over Hallasan at sunrise, mist hugging the peak.",
+        "2️⃣ Close‑up of boots crunching volcanic ash on the trail.",
+        "3️⃣ POV walk into Manjanggul lava tube, lantern light flickering on basalt walls.",
+        "4️⃣ Slow‑motion drop of Cheonjiyeon waterfall, mist catching the sun.",
+        "5️⃣ Car gliding the coastal road, cliffs and turquoise sea framing the frame.",
+        "6️⃣ Sunset silhouette at Seopjikoji, waves crashing below.",
+        "7️⃣ Final breath‑in/out meditation on a cliff edge, camera pulling back to reveal the island’s outline."
+      ],
+      "mood": "Calm awe with a pulse of adventure—earthy tones, soft ambient music, gentle rhythmic editing."
+    },
+    "cta": "Tap ‘Save’ for the full Jeju itinerary and join our next mindful adventure! 🌿",
+    "place": "Jeju Island",
+    "image_url": "https://images.pexels.com/photos/34350149/pexels-photo-34350149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261231075019793820",
+    "status": "published",
+    "created_at": "2026-12-31T07:50:19.793856+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-31T07:50:24.129573+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137117947311662",
+          "post_id": "1135032983019547_122137117971311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACSNRGzoKSwAr9U9Bf8cTFz\"}}"
       },
       "x": {
         "status": "skipped",
