@@ -1,63 +1,5 @@
 [
   {
-    "title": "Skye's Whispering Peaks & Fairy Waters",
-    "caption": "From wind‑kissed cliffs to crystal‑clear pools, chase the magic of the Isle of Skye on a single‑track adventure 🌊🏔️✨\n\n#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #WanderWithZen #Scotland",
-    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #WanderWithZen #Scotland",
-    "video_idea": {
-      "mood": "Ethereal, uplifting, and meditative – a breath‑taking slice of nature that invites calm curiosity.",
-      "shot_list": [
-        "1️⃣ Drone sweep over the dramatic sea cliffs at sunrise, waves crashing below.",
-        "2️⃣ Close‑up of mist rising from the Fairy Pools, water rippling in slow‑motion.",
-        "3️⃣ POV dash‑cam of the single‑track road winding through heather‑dotted hills.",
-        "4️⃣ Hand‑held step‑by‑step into a pool, splash captured in ultra‑slow motion.",
-        "5️⃣ Time‑lapse of clouds racing over the Cuillin ridge as the sun climbs.",
-        "6️⃣ Sunset silhouette of the ridge, a lone hiker pausing for a mindful breath.",
-        "7️⃣ Quick cut to a map overlay highlighting the route, ending on the Wanderwithzen logo."
-      ],
-      "duration": "≈45 seconds – perfect for Facebook’s short‑form feed."
-    },
-    "cta": "Tap ‘Learn More’ to grab our FREE Skye Mindfulness Itinerary and start your own enchanted journey today!",
-    "place": "Isle of Skye",
-    "image_url": "https://images.pexels.com/photos/9267607/pexels-photo-9267607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261219060145003612",
-    "status": "published",
-    "created_at": "2026-12-19T06:01:45.003643+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-19T06:01:50.547457+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135752125311662",
-          "post_id": "1135032983019547_122135752149311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ac16cI3YsiZklPfL_XtbO37\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Skye’s Edge: From Sea Cliffs to Fairy Pools",
     "caption": "Chasing sunrise over the Old Man of Storr, winding single‑track roads, plunging into crystal fairy pools, and summiting the Cuillin ridge—all in one epic day. 🌊🏞️✨\n\n#IsleOfSkye #SeaCliffs #FairyPools #CuillinRidge #SingleTrackDrive #TravelMindfully #WanderwithZen #Scotland",
     "hashtags": "#IsleOfSkye #SeaCliffs #FairyPools #CuillinRidge #SingleTrackDrive #TravelMindfully #WanderwithZen #Scotland",
@@ -2752,6 +2694,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATrLx_x0NG020PyJMNNIjyg\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Blue Dreams in Chefchaouen",
+    "caption": "Step into the sapphire streets of Morocco’s most magical mountain town—where every alley whispers calm and color. 🌿💙\n\n#Chefchaouen #BlueCity #MindfulTravel #WanderwithZen #RifMountains #Morocco",
+    "hashtags": "#Chefchaouen #BlueCity #MindfulTravel #WanderwithZen #RifMountains #Morocco",
+    "video_idea": {
+      "shot_list": [
+        "0-3s: Drone sweep over the Rif mountains, revealing the sea‑of‑blue town below.",
+        "4-6s: Close‑up of a hand turning a bright blue door knob.",
+        "7-12s: Slow‑motion walk through winding blue alleys, feet crunching on cobblestones.",
+        "13-16s: Quick cuts of market stalls—spices, woven textiles, locals smiling.",
+        "17-20s: Sunlight catching the turquoise walls at golden hour.",
+        "21-24s: Pan up to the panoramic view of the town against the mountain backdrop.",
+        "25-30s: End with a peaceful moment—sitting on a balcony, sipping mint tea, looking out."
+      ],
+      "mood": "Serene, reflective, and uplifting – a gentle invitation to wander mindfully."
+    },
+    "cta": "Tap to discover the full guide and plan your own blue‑hued adventure today!",
+    "place": "Chefchaouen",
+    "image_url": "https://images.pexels.com/photos/34679946/pexels-photo-34679946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20261231223558273971",
+    "status": "published",
+    "created_at": "2026-12-31T22:35:58.274009+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2026-12-31T22:36:04.310748+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137196805311662",
+          "post_id": "1135032983019547_122137196829311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0zxfO1kzEENBDsyXA1pXRD\"}}"
       },
       "x": {
         "status": "skipped",
