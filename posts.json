@@ -1,62 +1,5 @@
 [
   {
-    "title": "Red Horizons: A Night Under Wadi Rum’s Stars",
-    "caption": "Step into the crimson canyons, ride the whispering dunes, and fall asleep to a sky ablaze with constellations. 🌌✨ Let the Bedouin spirit guide your soul.\n\n['#WadiRum', '#RedDesertDream', '#MindfulTravel', '#StarlitCamping', '#BedouinGuides', '#AdventureAwaits', '#WanderWithZen'] #Jordan",
-    "hashtags": "['#WadiRum', '#RedDesertDream', '#MindfulTravel', '#StarlitCamping', '#BedouinGuides', '#AdventureAwaits', '#WanderWithZen'] #Jordan",
-    "video_idea": {
-      "mood": "Epic yet meditative – sweeping awe meets quiet reflection.",
-      "shot_list": [
-        "1️⃣ Opening drone sweep over towering sandstone arches at sunrise (5 s).",
-        "2️⃣ Close‑up of sand flowing between fingers – tactile sound design (3 s).",
-        "3️⃣ Quick cuts of a Bedouin guide lighting a traditional lantern, smiling, and offering tea (4 s).",
-        "4️⃣ POV ride on a camel crossing a golden dune, wind in hair (5 s).",
-        "5️⃣ Time‑lapse of the sky darkening, stars exploding across the horizon (6 s).",
-        "6️⃣ Campfire glow: hands passing dates, laughter, soft oud music (4 s).",
-        "7️⃣ Final wide shot of the camp silhouetted against the Milky Way, text overlay: “Find your stillness in the desert.” (5 s)."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to book your guided starlit trek in Wadi Rum today!",
-    "place": "Wadi Rum",
-    "image_url": "https://images.pexels.com/photos/36721973/pexels-photo-36721973.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261220060043468912",
-    "status": "published",
-    "created_at": "2026-12-20T06:00:43.468944+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-20T06:00:49.508121+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135903475311662",
-          "post_id": "1135032983019547_122135903511311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArbADzMxo7UEvnmcqgzV1Tq\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Red Horizons: Nightfall in Wadi Rum",
     "caption": "From sunrise over towering canyons to a Bedouin‑lit dinner under a galaxy of stars—experience the soul‑soothing magic of Jordan’s Red Desert. 🌌✨ #WanderwithZen\n\n#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNight #BedouinLife #TravelInspiration",
     "hashtags": "#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNight #BedouinLife #TravelInspiration",
@@ -2783,6 +2726,52 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5gqy_9ZtpGJ1E_nRt93xG9\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Red Horizons: Night in Wadi Rum",
+    "caption": "From sunrise over crimson canyons to starlit Bedouin tales, discover the soul‑soothing magic of Jordan’s desert. 🌅✨\n\n#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNights #BedouinLife",
+    "hashtags": "#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNights #BedouinLife",
+    "video_idea": "Shot list: 1️⃣ Drone sweep at sunrise over towering sandstone arches; 2️⃣ Close‑up of golden dunes rippling in the wind; 3️⃣ Walking with a Bedouin guide, hands tracing ancient petroglyphs; 4️⃣ Silhouette of a camel against a fiery sunset; 5️⃣ Timelapse of the Milky Way unfolding over a cozy campfire; 6️⃣ Warm tea and laughter around lantern‑lit tents. Mood: ethereal, reflective, grounded – start with warm amber tones that fade into deep indigo night, paired with a gentle, ambient score.",
+    "cta": "Tap ‘Learn More’ to book your mindful desert retreat today!",
+    "place": "Wadi Rum",
+    "image_url": "https://images.pexels.com/photos/10560652/pexels-photo-10560652.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20270101223959807594",
+    "status": "published",
+    "created_at": "2027-01-01T22:39:59.807620+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2027-01-01T22:40:04.855133+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137301493311662",
+          "post_id": "1135032983019547_122137301541311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaRgwNXdkWj0wXzE3kji3Dn\"}}"
       },
       "x": {
         "status": "skipped",
