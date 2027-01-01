@@ -1,51 +1,5 @@
 [
   {
-    "title": "Skye’s Whispering Peaks",
-    "caption": "From sea‑cliff sunrise to mist‑kissed Fairy Pools, follow the single‑track road that leads to the Cuillin’s crown. 🌊🏞️✨\n\n#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #NatureLovers #Scotland",
-    "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #RoadTrip #MindfulTravel #NatureLovers #Scotland",
-    "video_idea": "Shot List: 1️⃣ Drone sweep over dramatic sea cliffs at sunrise. 2️⃣ Close‑up of turquoise Fairy Pools with gentle ripple. 3️⃣ POV drive on narrow single‑track road winding through heather. 4️⃣ Time‑lapse of sunset behind the Cuillin ridge. 5️⃣ Slow‑motion of a traveler breathing in mist. Mood: ethereal, adventurous, meditative.",
-    "cta": "Tap to watch the full journey and share your own Skye story in the comments!",
-    "place": "Isle of Skye",
-    "image_url": "https://images.pexels.com/photos/34392363/pexels-photo-34392363.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261219201154452206",
-    "status": "published",
-    "created_at": "2026-12-19T20:11:54.452247+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-19T20:12:01.720264+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135840667311662",
-          "post_id": "1135032983019547_122135840691311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjEKNJ4GUgoQZnBoMsQvRRt\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Skye’s Hidden Wonders in 60 Seconds",
     "caption": "From towering sea cliffs to crystal fairy pools and the rugged Cuillin ridge—experience the magic of Isle of Skye on a single‑track adventure. 🌊🏞️\n\n#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackRoads #MindfulTravel #NatureLovers #Scotland",
     "hashtags": "#IsleOfSkye #FairyPools #CuillinRidge #SeaCliffs #SingleTrackRoads #MindfulTravel #NatureLovers #Scotland",
@@ -2761,6 +2715,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Agjr6H-ajY3UA2DP7LiCCbf\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Sunset Drift: Amalfi Coast Cliffside Escape",
+    "caption": "From the winding cliff road to the sparkling Tyrrhenian waves, discover why Positano & Amalfi feel like a living postcard. 🌊✨ #WanderwithZen\n\n#AmalfiCoast #Positano #Amalfi #TravelItaly #MindfulAdventure #CliffsideViews #SeaBreeze #TravelVideo #Italy",
+    "hashtags": "#AmalfiCoast #Positano #Amalfi #TravelItaly #MindfulAdventure #CliffsideViews #SeaBreeze #TravelVideo #Italy",
+    "video_idea": {
+      "shot_list": [
+        "1️⃣ Drone sweep over pastel cliff villages at golden hour.",
+        "2️⃣ Close‑up of a winding road sign: ‘Positano → Amalfi’.",
+        "3️⃣ POV drive: hands on steering wheel, sea glimmering beside the road.",
+        "4️⃣ Switch to boat: gentle rocking, sunrise reflecting on water.",
+        "5️⃣ Slow‑motion of lemon blossoms swaying in the sea breeze.",
+        "6️⃣ Sunset timelapse from a terrace, glasses clinked in the background.",
+        "7️⃣ Final frame: footprints disappearing into the sand with the text ‘Your next mindful escape?’"
+      ],
+      "mood": "Dreamy, uplifting, and meditative – a blend of adventure and calm that invites viewers to breathe in the sea‑air serenity."
+    },
+    "cta": "Tap ‘Watch More’ to explore our full Amalfi itinerary and start planning your mindful getaway today!",
+    "place": "Amalfi Coast",
+    "image_url": "https://images.pexels.com/photos/37204452/pexels-photo-37204452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20270101080043842159",
+    "status": "published",
+    "created_at": "2027-01-01T08:00:43.842204+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2027-01-01T08:00:50.066799+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137233777311662",
+          "post_id": "1135032983019547_122137233801311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdzCwmelJeOssfKARD5uhj1\"}}"
       },
       "x": {
         "status": "skipped",
