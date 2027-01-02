@@ -1,62 +1,5 @@
 [
   {
-    "title": "Discover Wadi Rum",
-    "caption": "Discover Wadi Rum, Jordan. A red desert of canyons and dunes, camped under the stars with Bedouin guides. Slow down, look around, and let the place do the talking. #WadiRum #Jordan",
-    "hashtags": "#WadiRum #JordanAdventure #MindfulTravel #DesertDreams #BedouinGuides #StarlitCamping",
-    "video_idea": {
-      "shot_list": [
-        "1️⃣ Drone sweep over towering red canyons at golden hour.",
-        "2️⃣ Close‑up of footprints disappearing into soft sand.",
-        "3️⃣ Bedouin guide lighting a lantern, sharing a smile.",
-        "4️⃣ Travelers unfurling a traditional Bedouin‑style tent.",
-        "5️⃣ Time‑lapse of the night sky exploding with stars.",
-        "6️⃣ Campfire circle: storytelling, tea, and soft acoustic guitar.",
-        "7️⃣ Sunrise over the dunes, silhouettes of camels walking away."
-      ],
-      "mood": "Tranquil, awe‑inspiring, soulful – a blend of adventure and inner calm."
-    },
-    "cta": "Ready to wander? 🌟 Tap ‘Learn More’ and book your mindful desert escape today!",
-    "place": "Wadi Rum",
-    "image_url": "https://images.pexels.com/photos/18717295/pexels-photo-18717295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261220203246558111",
-    "status": "published",
-    "created_at": "2026-12-20T20:32:46.558175+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-20T20:32:51.723552+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135987709311662",
-          "post_id": "1135032983019547_122135987733311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"As6aLXYyuT0tGeBQB2v_c0c\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Idea #1: Sunrise Serenity on Lake Atitlán",
     "caption": "Glide across crystal waters, feel the pulse of three volcanoes, and let the sunrise awaken your soul 🌄🚤 #WanderwithZen\n\n#LakeAtitlan #Guatemala #VolcanicViews #MindfulTravel #AdventureAwaits",
     "hashtags": "#LakeAtitlan #Guatemala #VolcanicViews #MindfulTravel #AdventureAwaits",
@@ -2770,6 +2713,63 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALFzzYwst0BY_IXiYZhwA0s\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Echoes of the Maya: Trek to Tikal",
+    "caption": "Step into the heartbeat of the jungle where ancient pyramids rise from the mist. Every footstep is a meditation, every vista a reminder of timeless wonder. 🌿✨\n\n#Tikal #MayaMagic #JungleJourney #WanderWithZen #TravelMindfully #Guatemala",
+    "hashtags": "#Tikal #MayaMagic #JungleJourney #WanderWithZen #TravelMindfully #Guatemala",
+    "video_idea": {
+      "shot_list": [
+        "Drone sweep over the dense Petén canopy at sunrise",
+        "Close‑up of boots crunching leaf litter on the winding trail",
+        "Sunlight piercing vines onto Temple I’s summit",
+        "Slow‑motion mist swirling around the stone staircase",
+        "Traveler pausing, eyes closed, taking a mindful breath",
+        "Pan across the full plaza at golden hour, shadows dancing",
+        "Silhouette walking away from the ruins as jungle sounds fade"
+      ],
+      "mood": "Mystical, reverent, and serene with a pulse of adventure"
+    },
+    "cta": "Ready to walk history? Tap “Learn More” and start your Tikal trek today!",
+    "place": "Tikal",
+    "image_url": "https://images.pexels.com/photos/19254797/pexels-photo-19254797.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20270102073936001381",
+    "status": "published",
+    "created_at": "2027-01-02T07:39:36.001417+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2027-01-02T07:39:41.623967+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137342545311662",
+          "post_id": "1135032983019547_122137342569311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZSp0xmU3frpN4jn_qUVrJD\"}}"
       },
       "x": {
         "status": "skipped",
