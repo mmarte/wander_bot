@@ -1,63 +1,5 @@
 [
   {
-    "title": "Red Horizons: Nightfall in Wadi Rum",
-    "caption": "From sunrise over towering canyons to a Bedouin‑lit dinner under a galaxy of stars—experience the soul‑soothing magic of Jordan’s Red Desert. 🌌✨ #WanderwithZen\n\n#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNight #BedouinLife #TravelInspiration",
-    "hashtags": "#WadiRum #JordanAdventure #DesertDreams #MindfulTravel #StarryNight #BedouinLife #TravelInspiration",
-    "video_idea": {
-      "mood": "Serene, awe‑inspiring, and gently adventurous",
-      "shot_list": [
-        "1️⃣ Drone sweep at golden hour revealing sweeping red dunes and sandstone arches.",
-        "2️⃣ Close‑up of a Bedouin guide lighting a traditional lantern, hands steady and smiling.",
-        "3️⃣ Slow‑motion of sand slipping through fingers – tactile connection to the earth.",
-        "4️⃣ Time‑lapse of the sun dipping behind cliffs, colors shifting from amber to deep crimson.",
-        "5️⃣ Camp setup: canvas tents, woven rugs, and a crackling fire; cozy, inviting vibes.",
-        "6️⃣ Night sky timelapse: Milky Way unfolding over the desert, stars swirling above the tents.",
-        "7️⃣ Short interview clip – guide sharing a 5‑second whisper of Bedouin lore about the desert’s heart.",
-        "8️⃣ Closing shot: traveler lying back, eyes closed, breathing in the night air, with a faint echo of a oud melody."
-      ]
-    },
-    "cta": "Tap ‘Learn More’ to download our free 3‑day Wadi Rum itinerary and start planning your mindful desert escape today!",
-    "place": "Wadi Rum",
-    "image_url": "https://images.pexels.com/photos/13806469/pexels-photo-13806469.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "id": "wander-20261220173907133007",
-    "status": "published",
-    "created_at": "2026-12-20T17:39:07.133042+00:00",
-    "brand": "Wanderwithzen",
-    "page_id": "1135032983019547",
-    "published_at": "2026-12-20T17:39:11.723893+00:00",
-    "publish_results": {
-      "facebook": {
-        "status": "ok",
-        "platform": "facebook",
-        "response": {
-          "id": "122135978139311662",
-          "post_id": "1135032983019547_122135978163311662"
-        }
-      },
-      "instagram": {
-        "status": "error",
-        "message": "Instagram API request failed.",
-        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnB3iug1LDAh1w4qpUMKZA9\"}}"
-      },
-      "x": {
-        "status": "skipped",
-        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
-      },
-      "threads": {
-        "status": "error",
-        "message": "Threads auth token or user ID is missing."
-      },
-      "tiktok": {
-        "status": "error",
-        "message": "TikTok access token or open_id is missing."
-      },
-      "youtube": {
-        "status": "skipped",
-        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
-      }
-    }
-  },
-  {
     "title": "Discover Wadi Rum",
     "caption": "Discover Wadi Rum, Jordan. A red desert of canyons and dunes, camped under the stars with Bedouin guides. Slow down, look around, and let the place do the talking. #WadiRum #Jordan",
     "hashtags": "#WadiRum #JordanAdventure #MindfulTravel #DesertDreams #BedouinGuides #StarlitCamping",
@@ -2772,6 +2714,62 @@
         "status": "error",
         "message": "Instagram API request failed.",
         "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaRgwNXdkWj0wXzE3kji3Dn\"}}"
+      },
+      "x": {
+        "status": "skipped",
+        "message": "X user token is missing. Set X_USER_TOKEN (OAuth user token); an app-only bearer token cannot post."
+      },
+      "threads": {
+        "status": "error",
+        "message": "Threads auth token or user ID is missing."
+      },
+      "tiktok": {
+        "status": "error",
+        "message": "TikTok access token or open_id is missing."
+      },
+      "youtube": {
+        "status": "skipped",
+        "message": "YouTube OAuth access token is missing. Set YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN, or a fresh YOUTUBE_ACCESS_TOKEN."
+      }
+    }
+  },
+  {
+    "title": "Volcanic Serenity: Lake Atitlán in 60 Seconds",
+    "caption": "Sail from Panajachel into the heart of Guatemala’s jewel—where three volcanoes cradle a crystal‑blue lake. Feel the calm, hear the whispers of the wind, and let adventure rise.\n\n#LakeAtitlan #Guatemala #VolcanoViews #MindfulTravel #WanderWithZen #BoatRide",
+    "hashtags": "#LakeAtitlan #Guatemala #VolcanoViews #MindfulTravel #WanderWithZen #BoatRide",
+    "video_idea": {
+      "mood": "tranquil yet uplifting",
+      "shots": [
+        "Drone sweep over the lake at sunrise, revealing the three volcano silhouettes.",
+        "Close‑up of hands lowering a wooden boat into the water at Panajachel dock.",
+        "Glide through misty waters, capturing reflections of the volcanoes rippling.",
+        "Slow‑motion of a local fisherman waving, smiling.",
+        "Pan up to sunrise lighting the volcano peaks.",
+        "End frame: a meditative pause on the lake’s glassy surface with a subtle quote overlay."
+      ]
+    },
+    "cta": "Tap 'Learn More' to plan your mindful lake escape and download our free Atitlán meditation guide!",
+    "place": "Lake Atitlán",
+    "image_url": "https://images.pexels.com/photos/11733097/pexels-photo-11733097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "id": "wander-20270102014622803610",
+    "status": "published",
+    "created_at": "2027-01-02T01:46:22.803643+00:00",
+    "brand": "Wanderwithzen",
+    "page_id": "1135032983019547",
+    "published_at": "2027-01-02T01:46:27.363770+00:00",
+    "publish_results": {
+      "facebook": {
+        "status": "ok",
+        "platform": "facebook",
+        "response": {
+          "id": "122137311933311662",
+          "post_id": "1135032983019547_122137311957311662"
+        }
+      },
+      "instagram": {
+        "status": "error",
+        "message": "Instagram API request failed.",
+        "details": "400 Client Error: Bad Request for url: https://graph.facebook.com/v25.0/17841469923565579/media — {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALFzzYwst0BY_IXiYZhwA0s\"}}"
       },
       "x": {
         "status": "skipped",
